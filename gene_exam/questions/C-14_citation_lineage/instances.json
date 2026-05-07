@@ -1,0 +1,560 @@
+[
+  {
+    "instance_id": "C-14_citation_lineage_0015",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"For long-horizon scenarios, recent frameworks such as SUPO (Lu et al., 2025) and FoldGRPO (Sun et al., 2025) learn to manage history through reinforcement learning, while others like COMPASS (Wan et al., 2025), ACON (Kang et al., 2025), AgentDiet (Xiao et al., 2025), and AgentFold (Ye et al., 2025) introduce hierarchical oversight or proactive folding policies.\"\n\nSubfield: LLM-based Autonomous Agents\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "tool_use",
+      "is_lineage": false,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0042",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"Other benchmarks measure using broader APIs or general software engineering tasks, such as JuICe (Agashe et al., 2019), APIBench (Patil et al., 2023), RepoBench (Liu et al., 2023c), ODEX (Wang et al., 2022b), SWE-Bench (Jimenez et al., 2023), GoogleCodeRepo (Shrivastava et al., 2023), RepoEval (Zhang et al., 2023a), and Cocomic-Data (Ding et al., 2022).\"\n\nSubfield: Tool Use and Function Calling\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "dataset_or_benchmark_use",
+      "is_lineage": false,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0026",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"Nemotron Nano 2 was then post-trained through a combination of Supervised Fine-Tuning (SFT), Group Relative Policy Optimization (GRPO) (Shao et al., 2024), Paper X (DPO) (Rafailov et al., 2023), and Reinforcement Learning from Human Feedback (RLHF) (Ouyang et al., 2022; Christiano et al., 2017).\"\n\nSubfield: RLHF and Preference Optimization\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "limitation_or_mutation_pressure",
+      "is_lineage": true,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0020",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\" [text omitted]al., 2024) fuse flight and hotel APIs with visa and weather services to assemble feasible itineraries and resolve constraints; and education agents (Chu et al., 2025; Zhang et al., 2024b) retrieve curriculum materials, generate adaptive exercises, grade against rubrics, and track progress across [text omitted]\"\n\nSubfield: AI for Automated Research\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "idea_inheritance",
+      "is_lineage": true,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0032",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\" [text omitted]include question-answering tasks based on the Wikipedia engine [Yao et al. , 2022] (such as HotPotQA [Yang et al. , 2018] and Fever [Thorne et al. , 2018]) and web browsing tasks to find specific information, including WebShop, Mind2Web [Deng et al. , 2023], and WebArena [Zhou et al. , 2023].\"\n\nSubfield: Web Agents and Computer Use\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "methodological_dependency",
+      "is_lineage": true,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0019",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\" [text omitted]: Replaces the bucket sampling strategy with simple random sampling of exemplars • island sampling : Adopts an island-based sampling strategy [18], where examples are distributed across different islands, prompts are constructed using exemplars from the same island, and newly generated [text omitted]\"\n\nSubfield: Multi-Agent Collaboration\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "idea_inheritance",
+      "is_lineage": true,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0059",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"ESMFold competes with AlphaFold2 (not RFDiffusion) by occupying the fast-inference niche: sacrifices some accuracy for 60× speedup via language model pretraining; targets different use cases (proteome-scale vs. precision design) rather than improving RFDiffusion.\"\n\nSubfield: Computational Biology / Protein Structure & Design\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "biology",
+      "gold_role": "baseline_or_comparison",
+      "is_lineage": false,
+      "source": "science_supplement",
+      "domain": "biology",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0031",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"As the typical open source studies, OWL and Openmanus extend their pipelines to include interactions with platforms such as GitHub, Notion and Google Maps and to leverage numerical libraries such as Sympy and Excel for combined data analysis and multimodal media processing [12, 60].\"\n\nSubfield: Multi-Agent Collaboration\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "idea_inheritance",
+      "is_lineage": true,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0036",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"Another line of work, mechanistic interpretability (Merullo et al., 2023; Wu et al., 2023; Nanda et al., 2023; Stolfo et al., 2023; Bayazit et al., 2023), directly analyzes the parameters of LMs, which can be easily extended to different tasks.\"\n\nSubfield: Interpretability and Mechanistic Understanding\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "idea_inheritance",
+      "is_lineage": true,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0021",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"Recent studies on how LMs process arithmetic prompts (Stolfo et al., 2023; Zhang et al., 2024) reveal the general structure of arithmetic circuits, but do not fully explain how they combine operand information to produce correct answers.\"\n\nSubfield: Interpretability and Mechanistic Understanding\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "background",
+      "is_lineage": false,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0022",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"There are many use cases being explored, such as automatically editing code to improve performance 13 , automatically debugging code 9,10 , generating code from natural language descriptions 69–71 and doing so to solve problems in code competitions 11,12 .\"\n\nSubfield: AI for Automated Research\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "methodological_dependency",
+      "is_lineage": true,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0052",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"Fault-tolerant QAOA/HHL execution crosses the threshold from demonstrating QEC memory to actually running fault-tolerant algorithms on logical qubits — the qualitative shift from storing quantum states to computing with them.\"\n\nSubfield: Quantum Computing / Superconducting Qubits\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "physics",
+      "gold_role": "idea_inheritance",
+      "is_lineage": true,
+      "source": "science_supplement",
+      "domain": "physics",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0018",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"Implementation Details We implement IKE with multi-hop question-answering demonstrations and chain-of-thought (COT) (Wei et al., 2022; Li et al., 2024) prompting to enhance its in-context editing performance.\"\n\nSubfield: Interpretability and Mechanistic Understanding\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "methodological_dependency",
+      "is_lineage": true,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0014",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"A first line of work focuses on tool evolution, where agents autonomously master, create, and utilize tools to extend their capabilities, such as Toolformer [112], ReAct [38], Voyager [113], CREATOR [27], and ALITA [28].\"\n\nSubfield: LLM-based Autonomous Agents\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "idea_inheritance",
+      "is_lineage": true,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0047",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"Furthermore, LLMs have demonstrated strong role-playing abilities (Li et al., 2023a; Park et al., 2023; Hua et al., 2023; Chan et al., 2023; Zhou et al., 2023b; Chen et al., 2023b,a; Cohen et al., 2023; Li et al., 2023b).\"\n\nSubfield: Multi-Agent Collaboration\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "background",
+      "is_lineage": false,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0027",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"For instance, ToolFormer [119] is an LLM-based tool transformation system that can automatically convert a given tool into another one with different functionalities or formats based on natural language instructions.\"\n\nSubfield: Tool Use and Function Calling\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "tool_use",
+      "is_lineage": false,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0050",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"The depth-level performance was evaluated by the NIAH test (Kamradt, 2023) and recent works such as LV-Eval (Yuan et al., 2024) and can be effective in revealing the lost-in-the-middle (Liu et al., 2024d) phenomenon.\"\n\nSubfield: Tool Use and Function Calling\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "baseline_or_comparison",
+      "is_lineage": false,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0028",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"These knowledge-intensive, multi-hop datasets are built from challenging and up-to-date knowledge transformed into QA pairs, as exemplified by methods such as WebSailor [235], WebDancer [358], and AgentFounder [227].\"\n\nSubfield: LLM-based Autonomous Agents\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "dataset_or_benchmark_use",
+      "is_lineage": false,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_0038",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Paper X cites Paper Y. Based on the citation context below, determine whether this citation represents idea lineage (Paper X inherits core ideas from Paper Y) or merely an ecological/peripheral relationship.\n\nCitation context:\n\"It combines data from multiple sources, where training data predate the evaluation problems, adds additional tests for accuracy, and has the evaluation of submissions done in a competitive programming-like setting.\"\n\nSubfield: Web Agents and Computer Use\n\nPart 1: Does this citation represent idea lineage?\n  Yes — Paper X inherits or builds on Paper Y's core mechanism/idea\n  No — the relationship is ecological (background, tool use, dataset, baseline)\n  Lineage | Convergent | Foundation | Non-homologous\n\n--- Relation Label Definitions ---\nLineage: Direct ancestor–descendant inheritance of the driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "baseline_or_comparison",
+      "is_lineage": false,
+      "original_task_type": "C2_citation_lineage",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_900",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Citing paper: CodeBERT: A Pre-Trained Model for Programming and Natural Languages\nCited paper: Language Models are Unsupervised Multitask Learners\n\nCiting paper genome:\n  Mechanism: \"CodeBERT is an encoder-only Transformer jointly pre-trained on paired code-documentation data and unpaired code corpora using masked language modeling plus ELECTRA-style replaced token detection with a lightweight generator to learn shared code-text embeddings.\"\n  Niche: \"This paper targets learning general-purpose representations for source code and natural-language descriptions to support code understanding tasks such as code search, documentation matching, and code classification.\"\n  Limitation: \"Because the model is encoder-only and trained mainly on token sequences with limited explicit structural supervision, it is less suited to generative tasks and may underuse deeper program structure beyond surface token patterns.\"\n\nCited paper genome:\n  Mechanism: \"A large autoregressive Transformer decoder with causal masked self-attention is trained on massive web text using next-token prediction, and downstream tasks are performed by formatting inputs and desired outputs as a single text prompt for conditional generation without parameter updates.\"\n  Niche: \"This paper targets general-purpose zero-shot transfer across many NLP tasks using only raw text pretraining and no task-specific supervision.\"\n  Limitation: \"The approach relies entirely on zero-shot prompting without task-specific fine-tuning or calibrated output heads, so performance remains inconsistent and often below supervised systems on many benchmarks.\"\n\nIs the cited paper part of the citing paper's intellectual lineage\n(i.e., did the citing paper inherit or build upon a core idea from the cited paper)?\n\n--- Relation Label Definitions ---\nLineage: Direct intellectual descent; the target directly inherits or transforms a driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": null,
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "level": "medium",
+      "capability": "Lineage Verification",
+      "source_domain": "information_science",
+      "gold_role": "lineage",
+      "is_lineage": true,
+      "original_task_type": "C-14_citation_lineage",
+      "source": "supplement_v1",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_901",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Citing paper: Envisioning the Future, One Step at a Time\nCited paper: The Indra Representation Hypothesis for Multimodal Alignment\n\nCiting paper genome:\n  Mechanism: \"A progressive future-envisioning method models long-range visual change as a rollout of small temporally coherent latent transitions, where each step conditions on the current state, accumulated memory, and uncertainty-aware context before a conditional decoder synthesizes the next visual state.\"\n  Niche: \"This paper targets long-horizon future visual transformation or synthesis, aiming to generate plausible future states of a scene or image sequence over extended time horizons.\"\n  Limitation: \"Because the method relies on iterative rollout of its own prior predictions, it still faces residual drift and error accumulation over many steps despite explicit regularization and memory mechanisms.\"\n\nCited paper genome:\n  Mechanism: \"The Indra Representation Hypothesis introduces a factorized multimodal latent space in which encoders decompose inputs into modality-agnostic semantic factors and modality-specific surface factors, trained with reconstruction, cross-modal agreement, and topology-preserving alignment regularization over latent units and their relations.\"\n  Niche: \"This paper targets principled semantic alignment and compositional reasoning across heterogeneous modalities such as text, vision, and audio.\"\n  Limitation: \"Because the work is framed primarily as a theoretical representation hypothesis, it leaves open how the latent factorization and topology constraints can be robustly identified and optimized in large-scale practical systems.\"\n\nIs the cited paper part of the citing paper's intellectual lineage\n(i.e., did the citing paper inherit or build upon a core idea from the cited paper)?\n\n--- Relation Label Definitions ---\nLineage: Direct intellectual descent; the target directly inherits or transforms a driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": null,
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "level": "medium",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "lineage",
+      "is_lineage": true,
+      "original_task_type": "C-14_citation_lineage",
+      "source": "supplement_v1",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_902",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Citing paper: Grokking as a Phase Transition between Competing Basins: a Singular Learning Theory Approach\nCited paper: Including Node Textual Metadata in Laplacian-constrained Gaussian Graphical Models\n\nCiting paper genome:\n  Mechanism: \"It applies Singular Learning Theory and the local learning coefficient to characterize competing near-zero-loss basins and track training dynamics as a phase transition between them.\"\n  Niche: \"The paper addresses grokking in quadratic neural networks trained on modular arithmetic tasks by analyzing the transition from memorization to generalization.\"\n  Limitation: \"The study is limited by its focus on quadratic networks and modular arithmetic settings, leaving unclear how broadly the LLC-based explanation extends to more realistic architectures and tasks.\"\n\nCited paper genome:\n  Mechanism: \"The paper formulates a Laplacian-constrained GGM that jointly incorporates node signal data and text-derived metadata and solves the resulting optimization with a majorization-minimization algorithm using closed-form updates.\"\n  Niche: \"Graph structure learning in Gaussian Graphical Models when each node has both observed signals and auxiliary textual metadata.\"\n  Limitation: \"The evidence is limited to a real-world financial setting and focuses mainly on clustering gains, leaving generalization to other domains and tasks insufficiently validated.\"\n\nIs the cited paper part of the citing paper's intellectual lineage\n(i.e., did the citing paper inherit or build upon a core idea from the cited paper)?\n\n--- Relation Label Definitions ---\nLineage: Direct intellectual descent; the target directly inherits or transforms a driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": null,
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "level": "medium",
+      "capability": "Lineage Verification",
+      "source_domain": "statistics",
+      "gold_role": "ecology",
+      "is_lineage": false,
+      "original_task_type": "C-14_citation_lineage",
+      "source": "supplement_v1",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_903",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Citing paper: Betting Around the Clock: Time Change and Long Term Model Risk\nCited paper: Geopolitical and Institutional Constraints on Adaptive Market Efficiency -- A Feasibility Diagnostic for Robust Portfolio Construction\n\nCiting paper genome:\n  Mechanism: \"The paper analyzes Kelly-rule growth optimality by modeling returns with a stochastic clock and comparing the resulting average growth rate and ruin thresholds to less aggressive leverage choices.\"\n  Niche: \"Long-term portfolio sizing under time-changed return dynamics in a general semimartingale setting.\"\n  Limitation: \"The work is primarily theoretical and illustrative, relying on literature-based stochastic clock variance examples rather than broad empirical validation on real investment data.\"\n\nCited paper genome:\n  Mechanism: \"It introduces the Geopolitical-Adaptive Efficiency Ratio (GAER), a descriptive cross-sectional indicator that measures how much adaptive-efficiency-supporting economic and institutional mass is concentrated in institutionally enforced and geopolitically central assets.\"\n  Niche: \"The paper addresses how to diagnose where adaptive market efficiency is informationally feasible across global equity markets under differing institutional quality and geopolitical centrality so that robust portfolio construction methods are only applied in suitable domains.\"\n  Limitation: \"A main limitation is that GAER is presented as a conceptual diagnostic illustrated on a public global equity snapshot rather than validated through extensive out-of-sample tests linking the diagnostic to realized portfolio robustness or market behavior.\"\n\nIs the cited paper part of the citing paper's intellectual lineage\n(i.e., did the citing paper inherit or build upon a core idea from the cited paper)?\n\n--- Relation Label Definitions ---\nLineage: Direct intellectual descent; the target directly inherits or transforms a driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": null,
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "level": "medium",
+      "capability": "Lineage Verification",
+      "source_domain": "economics",
+      "gold_role": "ecology",
+      "is_lineage": false,
+      "original_task_type": "C-14_citation_lineage",
+      "source": "supplement_v1",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_904",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Citing paper: Fairness without Demographics in Repeated Loss Minimization\nCited paper: Mitigating Unwanted Biases with Adversarial Learning\n\nCiting paper genome:\n  Mechanism: \"The method replaces empirical risk minimization with a distributionally robust optimization objective that minimizes worst-case group loss over divergence-bounded reweightings of the empirical distribution, using high-loss examples as a proxy for latent underserved subgroups.\"\n  Niche: \"This paper targets fairness in continuously retrained prediction systems where demographic group labels are unavailable and training data evolve through user retention and disengagement.\"\n  Limitation: \"Because the approach infers latent groups only through elevated loss and a chosen divergence radius, it may misidentify which examples correspond to persistent disadvantaged subpopulations and depends on robustness hyperparameters that are not directly tied to true group structure.\"\n\nCited paper genome:\n  Mechanism: \"It uses adversarial debiasing: a predictor is trained jointly with an auxiliary discriminator that tries to infer the protected attribute from the model’s representation or outputs, while gradient reversal or negation makes the predictor learn features that are useful for the main task but uninformative about the sensitive variable.\"\n  Niche: \"The paper targets reducing unwanted dependence of supervised model predictions on protected attributes in order to improve fairness without sacrificing too much predictive utility.\"\n  Limitation: \"The method depends on access to protected-attribute labels during training and on a manually chosen trade-off weight and adversary attachment point, making results sensitive to these design choices.\"\n\nIs the cited paper part of the citing paper's intellectual lineage\n(i.e., did the citing paper inherit or build upon a core idea from the cited paper)?\n\n--- Relation Label Definitions ---\nLineage: Direct intellectual descent; the target directly inherits or transforms a driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": null,
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "level": "medium",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "ecology",
+      "is_lineage": false,
+      "original_task_type": "C-14_citation_lineage",
+      "source": "supplement_v1",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-14_citation_lineage_905",
+    "task_type": "C-14_citation_lineage",
+    "prompt": "Citing paper: Vi-TacMan: Articulated Object Manipulation via Vision and Touch\nCited paper: What Is The Best 3D Scene Representation for Robotics? From Geometric to Foundation Models\n\nCiting paper genome:\n  Mechanism: \"Vi-TacMan is a multimodal closed-loop manipulation framework that maintains an explicit 3D structured scene model of articulated geometry and fuses vision with proprioceptive and tactile feedback during execution to infer joint state and local contact conditions for control.\"\n  Niche: \"This paper targets contact-rich manipulation of articulated objects such as opening, closing, and repositioning movable parts under partial observability.\"\n  Limitation: \"The approach appears to depend on an explicit 3D articulated scene representation whose construction and online updating may be difficult for highly complex or poorly modeled objects and is not clearly shown to generalize beyond the targeted articulated tasks.\"\n\nCited paper genome:\n  Mechanism: \"It introduces a unified comparative evaluation framework that categorizes geometric, neural implicit, radiance-based, and foundation-model scene representations and assesses them against robotics-specific criteria including geometric fidelity, semantic richness, updateability, decision support, computational cost, and real-time compatibility.\"\n  Niche: \"This paper targets the problem of determining which 3D scene representation is most suitable for robotics tasks such as manipulation, navigation, and long-horizon planning.\"\n  Limitation: \"Because the paper is primarily an evaluative taxonomy rather than a new representation or integrated benchmarked system, its conclusions depend on the chosen criteria and comparative framing rather than demonstrating a universally superior practical pipeline.\"\n\nIs the cited paper part of the citing paper's intellectual lineage\n(i.e., did the citing paper inherit or build upon a core idea from the cited paper)?\n\n--- Relation Label Definitions ---\nLineage: Direct intellectual descent; the target directly inherits or transforms a driver gene from source to target.\nFoundation: The source provides a foundational framework, paradigm, or key building block that the target builds upon broadly.\nConvergent: Papers independently developed similar approaches without direct inheritance — parallel evolution.\nNon-homologous: Superficially similar methods from unrelated origins; no shared ancestry or evolutionary connection.\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": null,
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "level": "medium",
+      "capability": "Lineage Verification",
+      "source_domain": "cs",
+      "gold_role": "lineage",
+      "is_lineage": true,
+      "original_task_type": "C-14_citation_lineage",
+      "source": "supplement_v1",
+      "display_title": "Citation Lineage"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  }
+]

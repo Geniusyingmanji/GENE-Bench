@@ -1,0 +1,299 @@
+{
+  "trace_id": "agriculture_SoilRemoteSensing",
+  "domain": "agriculture",
+  "direction": "SoilRemoteSensing",
+  "subfield": "Soil Science / Agricultural Remote Sensing",
+  "frontier_justification": "AI-driven soil property prediction has evolved from lab-based spectroscopy CNNs to geospatial foundation models integrating satellite imagery, climate data, and self-supervised learning. The 2025 frontier features Fourier neural operators for image-based SOC mapping, spatiotemporal random forests for continental-scale 3D+T soil carbon monitoring, and 600M-parameter foundation models pre-trained on global satellite time series for multi-task geospatial applications.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "Using Deep Learning to Predict Soil Properties from Regional Spectral Data",
+      "authors": [
+        "Jose Padarian",
+        "Budiman Minasny",
+        "Alex B. McBratney"
+      ],
+      "year": 2019,
+      "venue": "Geoderma Regional",
+      "arxiv_id": null,
+      "paper_type": "research",
+      "key_contribution": "First demonstration that 1D CNNs can predict multiple soil properties directly from raw Vis-NIR spectra on the LUCAS database, outperforming traditional PLSR and eliminating manual spectral preprocessing.",
+      "idea_genome": {
+        "problem_genome": "Traditional soil spectroscopy relies on hand-engineered preprocessing (derivatives, continuum removal) and linear models (PLSR) that cannot capture non-linear spectral-property relationships.",
+        "mechanism_genome": "Apply 1D convolutional neural networks to raw absorbance spectra from the LUCAS soil database (~20,000 European topsoil samples); learn spectral features automatically without manual preprocessing.",
+        "observation_genome": "CNN outperforms PLSR for predicting soil organic carbon, clay, and other properties from Vis-NIR spectra; automatic feature learning captures complex non-linear spectral patterns.",
+        "limitation_genome": "Single-task prediction (one model per soil property); no spatial context beyond the spectral measurement; limited to lab-measured spectra without transfer to field or remote sensing data."
+      }
+    },
+    {
+      "title": "Multi-source Data Integration for Soil Mapping Using Deep Learning",
+      "authors": [
+        "Alexandre M. J.-C. Wadoux",
+        "Jose Padarian",
+        "Budiman Minasny"
+      ],
+      "year": 2019,
+      "venue": "SOIL",
+      "arxiv_id": null,
+      "paper_type": "research",
+      "key_contribution": "Introduced spatial CNN for digital soil mapping that uses local patches of environmental covariates as input, integrating multi-source spatial data for contextual soil property prediction.",
+      "idea_genome": {
+        "problem_genome": "Point-based spectroscopy models ignore spatial context; neighboring pixels in remote sensing carry information about landscape processes that determine soil properties.",
+        "mechanism_genome": "Use 2D CNN on local patches of environmental covariates (DEM, remote sensing, climate) centered on each observation; the CNN automatically learns spatial features from the neighborhood context.",
+        "observation_genome": "CNN with spatial patches outperforms point-based random forest and kriging for soil organic carbon mapping; spatial context captures landscape-scale processes relevant to soil formation.",
+        "limitation_genome": "Requires co-located ground truth samples; single time-point environmental data ignores temporal dynamics; no uncertainty quantification for predictions."
+      }
+    },
+    {
+      "title": "Simultaneous Prediction of Soil Properties from VNIR-SWIR Spectra Using a Localized Multi-channel 1-D Convolutional Neural Network",
+      "authors": [
+        "Nikolaos L. Tsakiridis",
+        "Konstantinos D. Keramaris",
+        "John B. Theocharis",
+        "George C. Zalidis"
+      ],
+      "year": 2020,
+      "venue": "Geoderma",
+      "arxiv_id": null,
+      "paper_type": "research",
+      "key_contribution": "Proposed multi-task multi-channel 1D CNN that simultaneously predicts 10 soil properties from VNIR-SWIR spectra, demonstrating that shared representations across soil properties improve prediction accuracy.",
+      "idea_genome": {
+        "problem_genome": "Single-task models train separate networks per soil property, missing correlations between properties (e.g., organic carbon correlates with CEC, texture with water retention).",
+        "mechanism_genome": "Multi-channel 1D CNN uses original absorbance spectra and multiple preprocessing transforms as parallel input channels; multi-task learning head simultaneously predicts 10 soil properties with shared feature representations.",
+        "observation_genome": "Multi-task CNN reduces error by 87% vs PLSR and 62% vs Cubist for soil organic carbon on LUCAS database; shared features capture cross-property correlations.",
+        "limitation_genome": "Still limited to lab spectral data; localized approach requires geographic partitioning; no temporal modeling for dynamic soil properties like moisture."
+      }
+    },
+    {
+      "title": "SoilGrids 2.0: producing soil information for the globe with quantified spatial uncertainty",
+      "authors": [
+        "Laura Poggio",
+        "Luis M. de Sousa",
+        "Niels H. Batjes",
+        "Gerard B. M. Heuvelink",
+        "Bas Kempen",
+        "Eloi Ribeiro",
+        "David Rossiter"
+      ],
+      "year": 2021,
+      "venue": "SOIL",
+      "arxiv_id": null,
+      "paper_type": "research",
+      "key_contribution": "Produced global 250m-resolution soil property maps using machine learning (quantile random forests) trained on ~240,000 soil observations and 400+ environmental covariates, with quantified spatial uncertainty.",
+      "idea_genome": {
+        "problem_genome": "No global soil mapping system existed that combined massive multi-source soil observations with modern ML at scale while providing spatially explicit uncertainty quantification.",
+        "mechanism_genome": "Train quantile random forest models on ~240,000 soil profile observations worldwide using 400+ global environmental covariates (vegetation, terrain, climate, geology, hydrology) to predict soil properties at 250m resolution for six standard depths up to 200cm.",
+        "observation_genome": "Produced global maps of soil organic carbon, nitrogen, pH, CEC, bulk density, texture, and coarse fragments with quantified 90% prediction intervals; significant improvement over SoilGrids 1.0 using ensemble ML.",
+        "limitation_genome": "250m resolution too coarse for field-level management; random forest does not capture spatial dependencies or temporal dynamics; uneven global sampling density leads to regional accuracy disparities; no deep learning used."
+      }
+    },
+    {
+      "title": "Soil Properties: Their Prediction and Feature Extraction from the LUCAS Spectral Library Using Deep Convolutional Neural Networks",
+      "authors": [
+        "Liang Zhong",
+        "Xi Guo",
+        "Zhe Xu",
+        "Meng Ding"
+      ],
+      "year": 2021,
+      "venue": "Geoderma",
+      "arxiv_id": null,
+      "paper_type": "research",
+      "key_contribution": "Developed deep 16-layer 1D DCNNs for soil property prediction with interpretable feature extraction, revealing which spectral regions drive predictions for different soil properties.",
+      "idea_genome": {
+        "problem_genome": "Deep CNNs for soil spectroscopy are black boxes; practitioners need to understand which spectral bands are informative for each soil property to trust and improve models.",
+        "mechanism_genome": "Train 16-layer deep 1D DCNNs on LUCAS Vis-NIR spectra; extract learned features via gradient-based attribution and filter visualization to identify property-specific spectral regions.",
+        "observation_genome": "DCNNs outperform shallow CNNs and traditional methods for 7 soil properties; feature extraction reveals property-specific spectral attention consistent with known soil chemistry.",
+        "limitation_genome": "Deeper networks require more training data; still operates on single-point lab spectra; interpretability is post-hoc and does not influence the learning process."
+      }
+    },
+    {
+      "title": "Image-Based Soil Organic Carbon Remote Sensing from Satellite Images with Fourier Neural Operator and Structural Similarity",
+      "authors": [
+        "Ken C. L. Wong",
+        "Levente Klein",
+        "Ademir Ferreira da Silva",
+        "Hongzhi Wang",
+        "Jitendra Singh",
+        "Tanveer Syeda-Mahmood"
+      ],
+      "year": 2023,
+      "venue": "IGARSS 2023",
+      "arxiv_id": "2311.13016",
+      "paper_type": "research",
+      "key_contribution": "Proposed FNO-DenseNet combining Fourier neural operators with DenseNet for image-based SOC mapping from satellite imagery, outperforming pixel-based random forest by 18% in MAPE with hundreds of times fewer parameters than standard FNO.",
+      "idea_genome": {
+        "problem_genome": "Pixel-based soil mapping models ignore spatial frequency patterns in satellite imagery; Fourier neural operators can capture global spectral-spatial patterns but are parameter-heavy.",
+        "mechanism_genome": "Combine the Fourier neural operator (FNO) for capturing global spectral-spatial patterns with DenseNet's dense connectivity for parameter efficiency; apply structural similarity loss to enforce spatial coherence in SOC maps from satellite images.",
+        "observation_genome": "FNO-DenseNet outperforms pixel-based random forest by 18% in MAPE for SOC mapping and achieves comparable accuracy to standard FNO with hundreds of times fewer parameters; spatial coherence of predicted maps is improved.",
+        "limitation_genome": "Evaluated at relatively coarse resolution; requires paired satellite images and ground truth SOC measurements; does not model temporal dynamics of SOC change; limited to a single region."
+      }
+    },
+    {
+      "title": "SSL-SoilNet: A Hybrid Transformer-based Framework with Self-Supervised Learning for Large-scale Soil Organic Carbon Prediction",
+      "authors": [
+        "Nafiseh Kakhani",
+        "Moien Rangzan",
+        "Ali Jamali",
+        "Sara Attarchi",
+        "Seyed Kazem Alavipanah",
+        "Michael Mommert",
+        "Nikolaos Tziolas",
+        "Thomas Scholten"
+      ],
+      "year": 2024,
+      "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+      "arxiv_id": "2308.03586",
+      "paper_type": "research",
+      "key_contribution": "Introduced self-supervised contrastive pre-training on large unlabeled remote sensing and climate data, combined with Vision Transformers, for continental-scale soil organic carbon prediction with minimal labeled samples.",
+      "idea_genome": {
+        "problem_genome": "Labeled soil samples are expensive and sparse; existing supervised models cannot leverage the vast amounts of unlabeled satellite imagery; lab spectroscopy does not scale to continental mapping.",
+        "mechanism_genome": "Phase 1: self-supervised contrastive learning on unlabeled multi-modal data (Sentinel-2 imagery, climate variables) to learn geographic representations; Phase 2: fine-tune pre-trained Vision Transformers on sparse ground truth SOC samples.",
+        "observation_genome": "Self-supervised pre-training dramatically reduces labeled data requirements for continental-scale SOC mapping across Europe; Vision Transformers capture long-range spatial dependencies that CNNs miss.",
+        "limitation_genome": "Pre-training is computationally expensive; temporal dynamics of SOC are not explicitly modeled; model uncertainty calibration under distribution shift (new regions) remains challenging."
+      }
+    },
+    {
+      "title": "Prithvi-EO-2.0: A Versatile Multi-Temporal Foundation Model for Earth Observation Applications",
+      "authors": [
+        "Daniela Szwarcman",
+        "Sujit Roy",
+        "Paolo Fraccaro",
+        "Benedikt Blumenstiel",
+        "Rinki Ghosal",
+        "Sizhe Wang",
+        "Carlos Gomes",
+        "Hamed Alemohammad",
+        "Manil Maskey",
+        "Rahul Ramachandran",
+        "Juan Bernabe Moreno"
+      ],
+      "year": 2024,
+      "venue": "arXiv",
+      "arxiv_id": "2412.02732",
+      "paper_type": "research",
+      "key_contribution": "Released a 600M-parameter geospatial foundation model pre-trained on 4.2 million global time series from NASA's Harmonized Landsat-Sentinel data, achieving SOTA on GEO-bench including crop and soil tasks.",
+      "idea_genome": {
+        "problem_genome": "Task-specific models require large labeled datasets for each application; no general-purpose pre-trained model exists that can be cheaply fine-tuned for diverse geospatial tasks including soil and crop mapping.",
+        "mechanism_genome": "Pre-train a 600M-parameter masked autoencoder on 4.2M global multi-temporal satellite image time series from HLS at 30m resolution; incorporate temporal and location embeddings; fine-tune for downstream tasks.",
+        "observation_genome": "8% improvement over Prithvi-EO-1.0 on GEO-bench; SOTA on multi-temporal crop classification, burn scar mapping, and flood detection; fine-tuning requires minimal labeled data.",
+        "limitation_genome": "30m resolution limits field-scale soil mapping; pre-training on optical data is affected by cloud cover; soil-specific tasks not yet extensively benchmarked; large compute footprint."
+      }
+    },
+    {
+      "title": "Spatiotemporal prediction of soil organic carbon density in Europe (2000-2022) using earth observation and machine learning",
+      "authors": [
+        "Xuemeng Tian",
+        "Sytze de Bruin",
+        "Rolf Simoes",
+        "Mustafa Serkan Isik",
+        "Robert Minarik",
+        "Yu-Feng Ho",
+        "Murat Sahin",
+        "Martin Herold",
+        "Davide Consoli",
+        "Tomislav Hengl"
+      ],
+      "year": 2025,
+      "venue": "PeerJ",
+      "arxiv_id": null,
+      "paper_type": "research",
+      "key_contribution": "Produced 30m-resolution 3D+T soil organic carbon density maps for Europe from 2000-2022 using spatiotemporal random forest with 45,616 observations and Landsat-derived spectral indices, enabling monitoring of SOC change over two decades.",
+      "idea_genome": {
+        "problem_genome": "Existing global soil maps (e.g., SoilGrids 2.0) are static snapshots at 250m resolution; monitoring SOC change over time requires spatiotemporal modeling at higher resolution with temporal Earth observation data.",
+        "mechanism_genome": "Train spatiotemporal random forest and quantile regression forests on 45,616 SOCD observations using Landsat-based spectral indices, climate, terrain, and land cover as features; produce 30m maps for EU at four-year intervals (2000-2022) for four soil depth intervals with per-pixel 95% prediction intervals.",
+        "observation_genome": "First continental-scale 3D+T SOCD product at 30m resolution; captures temporal trends in European SOC from 2000-2022; quantified uncertainty via per-pixel prediction intervals and extrapolation risk probabilities.",
+        "limitation_genome": "Random forest is not end-to-end deep learning and cannot capture complex spatial dependencies; temporal granularity is four-year intervals rather than continuous; limited to Europe; optical-only features affected by cloud cover."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "Extends the CNN approach from single-point lab spectroscopy to spatial digital soil mapping; same deep learning paradigm diversifies from spectral domain to geospatial domain with multi-source environmental covariates."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "Adds multi-task learning and multi-channel input to the CNN spectroscopy approach; shared feature representations across soil properties improve efficiency without changing the fundamental architecture."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "Scales ML-based soil mapping from lab spectroscopy on LUCAS to a global system with 240,000 observations and 400+ covariates; radiates from European lab spectra to worldwide environmental covariates using ensemble random forests at 250m resolution."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "Deepens the CNN architecture from shallow to 16 layers and adds interpretable feature extraction; same multi-property prediction paradigm with improved depth and explainability."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "Fundamentally shifts from single-point lab spectroscopy to image-based SOC mapping from satellite imagery using Fourier neural operators; replaces 1D spectral models with 2D spatial-spectral models that capture global frequency patterns."
+    },
+    {
+      "from_idx": 5,
+      "to_idx": 6,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "Extends the satellite-based spatial SOC mapping paradigm by adding self-supervised contrastive pre-training on unlabeled data and Vision Transformers; incremental improvement through pre-training that reduces labeled data requirements."
+    },
+    {
+      "from_idx": 6,
+      "to_idx": 7,
+      "taxonomy_type": "Hybridization",
+      "evolution_focus": "Merges the domain-specific soil/geospatial SSL approach with the large-scale foundation model paradigm from general computer vision; combines massive pre-training on global satellite data with task-specific fine-tuning for soil and crop applications."
+    },
+    {
+      "from_idx": 7,
+      "to_idx": 8,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "Mutates the SoilGrids global soil mapping approach from static 250m snapshots to spatiotemporal 30m products with four-year intervals; same random forest methodology enhanced with Landsat time-series features and temporal modeling for SOC change monitoring."
+    }
+  ],
+  "open_question": "Prithvi-EO-2.0 provides a powerful general-purpose geospatial foundation, and spatiotemporal ML enables SOC change monitoring, but soil-specific properties require integration of subsurface information (spectroscopy, in-situ sensors) that satellite imagery alone cannot capture. How can foundation models be extended to fuse above-ground remote sensing with below-ground soil spectroscopy and sensor networks for a unified soil digital twin that tracks carbon dynamics at field scale?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in Soil Science / Agricultural Remote Sensing."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 9 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2025,
+  "dynamics_distribution": {
+    "Adaptive Radiation": 2,
+    "Mutation": 4,
+    "Speciation": 1,
+    "Hybridization": 1
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "Spatiotemporal prediction of soil organic carbon density in Europe (2000-2022) using earth observation and machine learning",
+      "year": 2025,
+      "venue": "PeerJ",
+      "identifier": "not_recorded",
+      "unresolved_gap": "Random forest is not end-to-end deep learning and cannot capture complex spatial dependencies; temporal granularity is four-year intervals rather than continuous; limited to Europe; optical-only features affected by cloud cover.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a limitation that remains unresolved at the endpoint of this lineage."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: task-pool trace excluded from the current main arena configuration has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

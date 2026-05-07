@@ -1,0 +1,198 @@
+{
+  "trace_id": "cs_MixtureOfExperts",
+  "domain": "cs",
+  "direction": "MixtureOfExperts",
+  "subfield": "Efficient LLM Architecture / Scaling",
+  "frontier_justification": "MoE LLMs (Mixtral, DeepSeek-V3, Qwen3-MoE) dominate the efficiency frontier in 2025-2026. The open question is how to eliminate load imbalance, reduce communication overhead, and enable expert specialization at scales >1T parameters.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+      "authors": [
+        "Noam Shazeer",
+        "Azalia Mirhoseini",
+        "Krzysztof Maziarz",
+        "Andy Davis",
+        "Quoc Le",
+        "Geoffrey Hinton",
+        "Jeff Dean"
+      ],
+      "year": 2017,
+      "venue": "ICLR 2017",
+      "arxiv_id": "1701.06538",
+      "paper_type": "research",
+      "key_contribution": "Sparsely-gated MoE: conditionally activate top-k of E expert FFN layers per token; capacity factor and auxiliary load balancing loss.",
+      "idea_genome": {
+        "problem_genome": "Dense neural networks activate all parameters for every input; scaling to very large models requires proportionally more compute per token.",
+        "mechanism_genome": "Router network selects top-k experts per token; only selected experts' FFN weights are computed; auxiliary loss to balance expert utilization.",
+        "observation_genome": "1000x capacity increase over dense models with 6x compute increase at same performance; capacity-compute disentanglement.",
+        "limitation_genome": "Expert load balancing instability; expert capacity limit causes token dropping; inter-device communication overhead for expert parallelism."
+      }
+    },
+    {
+      "title": "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
+      "authors": [
+        "William Fedus",
+        "Barret Zoph",
+        "Noam Shazeer"
+      ],
+      "year": 2022,
+      "venue": "JMLR 2022",
+      "arxiv_id": "2101.03961",
+      "paper_type": "research",
+      "key_contribution": "Switch Transformer: simplifies MoE to top-1 routing; eliminates auxiliary complexity; scales to 1.6T parameters; demonstrates 7x pre-training speedup.",
+      "idea_genome": {
+        "problem_genome": "Shazeer MoE's top-k routing (k>1) complicates load balancing and increases communication overhead.",
+        "mechanism_genome": "Top-1 expert routing per token; capacity factor C defines max tokens per expert; simplified auxiliary loss; expert parallelism across TPU/GPU cores.",
+        "observation_genome": "Switch-C (1.6T parameters) achieves 7x pre-training speedup over T5-XXL at same FLOP budget; linear scaling with number of experts.",
+        "limitation_genome": "Top-1 routing limits model expressiveness; expert routing collapses to few dominant experts; fine-tuning instability; expert collapse problem."
+      }
+    },
+    {
+      "title": "Mixtral of Experts",
+      "authors": [
+        "Albert Q. Jiang",
+        "Alexandre Sablayrolles",
+        "Antoine Roux",
+        "Arthur Mensch",
+        "Blanche Savary",
+        "Chris Bamford",
+        "Devendra Singh Chaplot",
+        "Diego de las Casas",
+        "Emma Bou Hanna",
+        "et al."
+      ],
+      "year": 2024,
+      "venue": "arXiv 2024",
+      "arxiv_id": "2401.04088",
+      "paper_type": "research",
+      "key_contribution": "Mixtral 8×7B: MoE with top-2 routing among 8 experts; outperforms LLaMA 2 70B with 5x fewer active parameters; open-source frontier.",
+      "idea_genome": {
+        "problem_genome": "Open-source dense LLMs (LLaMA 2) require all 70B parameters active; high inference cost; MoE benefits not available open-source.",
+        "mechanism_genome": "8 experts per FFN layer; top-2 routing; 56B total parameters, 12.9B active per token; sliding window attention for long context.",
+        "observation_genome": "Mixtral 8×7B matches LLaMA 2 70B quality at 5x less compute; outperforms on coding and math; 100% open weights.",
+        "limitation_genome": "Expert specialization not interpretable; routing not optimized to minimize communication; no fine-grained expert segmentation."
+      }
+    },
+    {
+      "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+      "authors": [
+        "DeepSeek-AI"
+      ],
+      "year": 2024,
+      "venue": "arXiv 2024",
+      "arxiv_id": "2405.04434",
+      "paper_type": "research",
+      "key_contribution": "DeepSeek-V2: combines fine-grained expert segmentation (top-6 of 160 experts) with MLA for KV compression; 236B total, 21B active; 42.5% cheaper than DeepSeek 67B.",
+      "idea_genome": {
+        "problem_genome": "Mixtral uses coarse expert granularity (8 experts); routing to few large experts limits specialization flexibility.",
+        "mechanism_genome": "Fine-grained MoE: 160 smaller experts per layer, route to top-6; shared expert to prevent collapse; MLA for KV compression; auxiliary-free load balancing.",
+        "observation_genome": "DeepSeek-V2 achieves DeepSeek 67B quality with 42.5% less compute; fine-grained experts show better task specialization.",
+        "limitation_genome": "All-to-all communication across 160 experts increases inter-device overhead; device-limited routing to minimize communication complexity."
+      }
+    },
+    {
+      "title": "DeepSeek-V3 Technical Report",
+      "authors": [
+        "DeepSeek-AI"
+      ],
+      "year": 2025,
+      "venue": "arXiv 2025",
+      "arxiv_id": "2412.19437",
+      "paper_type": "research",
+      "key_contribution": "DeepSeek-V3: 671B total / 37B active MoE with auxiliary-loss-free load balancing and multi-token prediction; achieves frontier quality at 2.788M H800 GPU-hours.",
+      "idea_genome": {
+        "problem_genome": "Auxiliary load balancing loss interferes with main training objective; multi-token prediction training efficiency not fully exploited.",
+        "mechanism_genome": "Auxiliary-loss-free balancing via dynamic bias adjustment; MTP head predicts next 2 tokens simultaneously; device-limited routing for communication efficiency.",
+        "observation_genome": "DeepSeek-V3 achieves GPT-4o-level performance on coding/math; trained in ~2.8M H800 GPU-hours (vs ~10M for comparable dense models).",
+        "limitation_genome": "MTP gains limited to 0.1% speedup; open-source weights but not full training recipe; communication overhead at trillion-parameter scale."
+      }
+    },
+    {
+      "title": "Kimi K2.5: Visual Agentic Intelligence",
+      "authors": [
+        "Kimi Team"
+      ],
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "arxiv_id": "2602.02276",
+      "paper_type": "research",
+      "key_contribution": "1.04T parameter MoE with 384 experts (32B active); adds native visual MoE via MoonViT-3D; introduces Agent Swarm for parallel agentic task execution reducing latency by up to 4.5×; extends DeepSeek-V3's MoE+MLA design to multimodal and agentic domains.",
+      "idea_genome": {
+        "problem_genome": "DeepSeek-V3's MoE is text-only; no unified framework combining MoE scaling with native multimodal and agentic execution at trillion-parameter scale.",
+        "mechanism_genome": "Joint text-vision pre-training and zero-vision SFT followed by joint text-vision RL; Agent Swarm dynamically decomposes complex tasks into heterogeneous sub-problems and executes concurrently; MoonViT-3D visual encoder for native vision MoE.",
+        "observation_genome": "State-of-the-art on coding, vision, reasoning, and agentic benchmarks; Agent Swarm reduces latency by up to 4.5× over single-agent; released post-trained checkpoint publicly.",
+        "limitation_genome": "Agent Swarm coordination relies on ad-hoc orchestration without principled expert specialization; individual experts do not self-organize into task-specialized sub-networks for long-horizon agentic workflows."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "Switch Transformer simplifies Shazeer MoE from top-k to top-1 routing, eliminates auxiliary complexity; same sparsely-gated FFN paradigm, cleaner implementation."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "Mixtral applies Switch Transformer's MoE concept to a practical open-source decoder LLM with top-2 routing; scales to the Llama-class instruction-following setting."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Hybridization",
+      "evolution_focus": "DeepSeek-V2 hybridizes fine-grained expert segmentation (evolution of Mixtral MoE) with MLA (orthogonal KV compression lineage) into a unified efficient LLM."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "DeepSeek-V3 mutates V2's MoE with auxiliary-loss-free load balancing and multi-token prediction; same fine-grained MoE + MLA paradigm, improved training stability."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Hybridization",
+      "evolution_focus": "Kimi K2.5 hybridizes DeepSeek-V3's MoE+MLA architecture with native multimodal capability and agentic execution framework; fuses sparse MoE scaling with vision MoE and Agent Swarm coordination."
+    }
+  ],
+  "open_question": "Kimi K2.5 scales MoE to agentic multimodal tasks but Agent Swarm coordination relies on ad-hoc orchestration. What mechanism would enable principled expert specialization in MoE — where individual experts self-organize into task-specialized sub-networks for long-horizon agentic workflows?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in Efficient LLM Architecture / Scaling."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 6 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2026,
+  "dynamics_distribution": {
+    "Mutation": 3,
+    "Hybridization": 2
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "Kimi K2.5: Visual Agentic Intelligence",
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "identifier": "2602.02276",
+      "unresolved_gap": "Agent Swarm coordination relies on ad-hoc orchestration without principled expert specialization; individual experts do not self-organize into task-specialized sub-networks for long-horizon agentic workflows.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a limitation that remains unresolved at the endpoint of this lineage."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: active arena trace has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

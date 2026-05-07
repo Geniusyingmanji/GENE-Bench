@@ -1,0 +1,643 @@
+[
+  {
+    "instance_id": "C-11_diff_hallucination_0041",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"It develops proof-theoretically tame logical systems and general proof-mining metatheorems, plus an intensional treatment of infinite unions and a transfer principle for convergence modes, to formalize probabilistic reasoning and extract uniform computational bounds.\"\n\nSuccessor genome:\n Mechanism: \"It extends the existing survey table by collecting, verifying, and organizing graph constructions and best-known lower-bound examples reported since the 2013 Miller and Siran survey.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] CHANGED: \"Develops proof-theoretically tame logical systems,\" → \"Extends and updates a survey table by collecting, \"\n [2] CHANGED: \"Extracting effective quantitative bounds from non-\" → \"Compiling updated records for the degree-diameter \"\n [3] NEW: \"Introduces an explicit update over the 2013 Miller-Siran survey by adding post-2\"\n [4] NEW: \"Adds the task of collecting, verifying, and organizing published graph construct\"\n [5] REMOVED: \"The foundational proof-mining scope restriction to probabilistic arguments encod\"\n Summary: \"Paper B represents a sharp speciation from foundational proof mining in probability to curated recor\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "math.LO",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0064",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"The authors build or use a global patent citation network to quantify the bias from missing cross-border citations and adjust country-level CD index estimates accordingly.\"\n\nSuccessor genome:\n Mechanism: \"It links All of Us electronic health records with continuous Fitbit step counts across a four-year perioperative window and applies piecewise linear mixed-effects models plus Kaplan-Meier and Cox models under remote and immediate preoperative baseline definitions to estimate decline, recovery, and predictors.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Both papers study financial market behavior with the goal of improving portfolio\"\n [2] KEPT: \"Both assess methods in terms of investment consequences such as growth rate, rui\"\n [3] CHANGED: \"Analytical stochastic-process modeling of Kelly-ru\" → \"Data-driven LSTM architecture forecasting of next-day differenc\"\n [4] CHANGED: \"Long-run average growth optimality and ruin thresh\" → \"Next-day trend-difference forecasts for individual\"\n [5] NEW: \"Paper B introduces forecasting on differenced trend targets Δ_t with an explicit\"\n [6] NEW: \"It adds recurrent deep learning via LSTM architecture to capture nonlinear temporal dependenc\"\n [7] REMOVED: \"The explicit concern with Kelly leverage sizing, aggressiveness, and ruin thresh\"\n Summary: \"Paper B branches away from Paper A's theoretical stochastic-clock Kelly optimality analysis into an \"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "B"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "q-fin.PM",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0037",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"It uses large-scale mining of GitHub repository metadata, pull request histories, and discussion traces combined with statistical modeling that treats pull request acceptance and integration latency as separate dependent variables and relates them to technical, social, contributor-level, and project-level factors.\"\n\nSuccessor genome:\n Mechanism: \"It uses a large-scale repository-mining before/after observational design that identifies the point of continuous integration adoption in many projects and compares longitudinal changes in commit behavior, pull requests, issue handling, and testing activity around that event.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Both papers rely on large-scale empirical mining of software repository traces t\"\n [2] KEPT: \"Both papers use observational data and quantitative comparison/modeling rather t\"\n [3] CHANGED: \"It uses large-scale mining of GitHub repository me\" → \"It uses a large-scale repository-mining before/aft\"\n [4] CHANGED: \"This paper targets understanding what determines w\" → \"This paper targets understanding how the adoption \"\n [5] NEW: \"B introduces identification of the continuous integration adoption point as the \"\n [6] NEW: \"B introduces a longitudinal before/after design that treats CI adoption as a nat\"\n [7] REMOVED: \"B discards A's specific separation of pull request acceptance versus integration\"\n Summary: \"Paper B inherits the large-scale observational repository-mining style of Paper A but redirects it f\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "Software Engineering",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0058",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"It uses atomistic simulations of a generic uncharged linear polymer in water with non-specific van der Waals polymer-water and polymer-ion interactions while varying NaSCN or NaI concentration at fixed Na2SO4 background to analyze ion accumulation, depletion, and polymer conformational changes.\"\n\nSuccessor genome:\n Mechanism: \"The paper proposes a hybrid sampler that alternates a Gibbs update for Pólya-Gamma latent variables with a NUTS step that uses Kalman filtering to marginalize latent states exactly.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] CHANGED: \"A composite-likelihood EM procedure with importanc\" → \"Atomistic molecular simulations of a generic uncha\"\n [2] CHANGED: \"Parameter inference for multivariate count data un\" → \"Explaining mixed-anion effects on polymer coil-glo\"\n [3] NEW: \"A chemically generic uncharged linear polymer in water is introduced as the syst\"\n [4] NEW: \"The work newly varies NaSCN or NaI concentration at fixed Na2SO4 background to p\"\n [5] REMOVED: \"The focus on thermoresponsive polymers, ion-specific solvation, coil-globule tra\"\n Summary: \"Paper B represents a sharp speciation event from molecular simulation of ion-specific polymer behavi\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "stat.CO",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0046",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"It applies a one-class SVM to sparse text features, learning a maximum-margin boundary around positive documents by separating them from the origin while permitting a controlled fraction of outliers via regularization.\"\n\nSuccessor genome:\n Mechanism: \"It introduces the one-class SVM, which maps data into an RKHS with a positive definite kernel and solves a convex maximum-margin optimization that separates the samples from the origin with slack controlled by a parameter nu to estimate a high-density support region.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] NEW: \"B introduces a variational autoencoder: a jointly trained encoder-decoder latent\"\n [2] NEW: \"B targets scalable learning and inference for continuous latent-variable probabi\"\n [3] REMOVED: \"Random subsampled axis-aligned isolation trees with uniformly random feature/thr\"\n Summary: \"The lineage shifts completely from isolation-based anomaly detection to a hybrid neural variational-\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "B"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "Machine Learning",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0028",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"FLUSH+RELOAD repeatedly flushes a chosen shared last-level-cache line with a cross-core invalidating instruction and then reloads the same shared address while timing the access, so fast reloads reveal that the victim accessed that exact cache line in the interim.\"\n\nSuccessor genome:\n Mechanism: \"It introduces a Prime+Probe-style last-level cache attack that builds eviction sets for shared LLC cache sets, primes them with unprivileged memory accesses, and infers victim activity by probing latency changes caused by cross-core contention and evictions.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Both papers target cross-core last-level-cache side-channel monitoring to extrac\"\n [2] CHANGED: \"RIDL triggers faulting, assisted, or otherwise tra\" → \"CacheOut repeatedly evicts chosen last-level-cache\"\n [3] CHANGED: \"This paper targets the problem of extracting secre\" → \"This paper targets unauthorized extraction of data\"\n [4] NEW: \"B introduces repeated eviction of selected LLC lines as the active primitive tha\"\n [5] NEW: \"B adds the insight that cache-line displacement through the hierarchy can system\"\n [6] REMOVED: \"B discards A's dependence on attacker-victim shared physical pages or shared cac\"\n Summary: \"Paper B preserves the cross-core LLC side-channel niche of Paper A but replaces shared-line Flush+Re\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "Computer Security",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0048",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"Variational Autoencoder (Auto-Encoding Variational Bayes): jointly train an encoder network that amortizes variational posterior inference and a decoder generative network by maximizing the ELBO, using the reparameterization trick to express latent sampling as a differentiable transformation of fixed noise.\"\n\nSuccessor genome:\n Mechanism: \"Generative Adversarial Networks train a generator that maps simple random noise to data samples and a discriminator that classifies real versus generated inputs, with both optimized jointly through a minimax adversarial objective so the generator implicitly matches the data distribution without explicit likelihoods.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Both papers address unsupervised generative modeling of complex high-dimensional\"\n [2] CHANGED: \"A general Model-GAN trained via a generator-discriminato\" → \"A Model-GAN trained only on normal data, then used at in\"\n [3] CHANGED: \"Unsupervised generative modeling of complex high-d\" → \"Unsupervised anomaly detection and abnormal-region\"\n [4] NEW: \"Paper B introduces iterative optimization of a latent code for each test sample \"\n [5] NEW: \"Paper B adds an anomaly metric that combines pixel/input-space residual error wi\"\n [6] REMOVED: \"The VAE machinery of encoder-decoder latent-variable modeling, ELBO maximization\"\n Summary: \"Paper B keeps the broad generative-modeling niche of Paper A but replaces explicit likelihood-based \"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "Machine Learning",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0035",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"An empirical repository-mining analysis operationalizes build maintenance effort by identifying and measuring version-history changes to build scripts, configuration files, dependency declarations, and related metadata, then comparing their evolution over time with general development activity.\"\n\nSuccessor genome:\n Mechanism: \"Continuous integration is a development practice in which developers merge small changes into a single shared mainline frequently, and every merge triggers an automated build and broad regression test suite with immediate repair of any broken build.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Paper B retains the continuous-integration setting from Paper A as the surroundi\"\n [2] CHANGED: \"Continuous integration is a development practice i\" → \"An empirical repository-mining analysis operationa\"\n [3] CHANGED: \"This paper targets the problem of reducing softwar\" → \"This paper targets the problem of quantifying the \"\n [4] NEW: \"Paper B introduces a concrete empirical method for measuring build maintenance t\"\n [5] NEW: \"Paper B newly frames build-system evolution and maintenance burden as a primary \"\n [6] REMOVED: \"Paper A's emphasis on frequent small merges into a shared mainline is not itself\"\n Summary: \"Paper B inherits the continuous-integration context from Paper A but radiates into a narrower empiri\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "C"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "Software Engineering",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0038",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"A structured continuous delivery capability model decomposes end-to-end release engineering into coordinated practices spanning automated build, test, packaging, deployment, release orchestration, version-controlled infrastructure, environment standardization, feedback loops, and risk-mitigation mechanisms such as staged rollout and rollback.\"\n\nSuccessor genome:\n Mechanism: \"The method mines CI and repository histories, repeatedly re-executes tests, and analyzes temporal failure patterns together with features from test code, execution traces, and build metadata to rank or classify tests as genuinely flaky rather than deterministic regressions.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Paper B retains the continuous-integration setting from Paper A as the surroundi\"\n [2] CHANGED: \"Continuous integration is a development practice i\" → \"An empirical repository-mining analysis operationa\"\n [3] CHANGED: \"This paper targets the problem of reducing softwar\" → \"This paper targets the problem of quantifying the \"\n [4] NEW: \"Paper B introduces a concrete empirical method for measuring build maintenance t\"\n [5] NEW: \"Paper B newly frames build-system evolution and maintenance burden as a primary \"\n [6] REMOVED: \"Paper A's emphasis on frequent small merges into a shared mainline is not itself\"\n Summary: \"Paper B inherits the continuous-integration context from Paper A but radiates into a narrower empiri\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "B"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "Software Engineering",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0033",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"The paper uses a Gaussian process surrogate and acquisition functions derived from the joint posterior of GP gradients to sequentially select new evaluations that improve Sobol' index and DGSM estimation.\"\n\nSuccessor genome:\n Mechanism: \"It decomposes calibration variance with a frequentist component analysis over 292 million trades and validates the structure with a Bayesian hierarchical model.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] CHANGED: \"Gaussian process surrogate with gradient-posterior\" → \"Frequentist variance decomposition over 292 millio\"\n [2] CHANGED: \"Active learning for global sensitivity analysis of\" → \"Empirical study of calibration dynamics in binary \"\n [3] NEW: \"Paper B introduces a structured decomposition of calibration variance into unive\"\n [4] NEW: \"Paper B adds analysis at the scale of 292 million trades from Kalshi and Polymar\"\n [5] REMOVED: \"The successor drops GP-surrogate-driven active learning and acquisition-based ev\"\n Summary: \"The successor speciates away from GP-based active sensitivity analysis for simulators into a large-s\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "stat.ML",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0040",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"The method starts from a pretrained sim-to-real walking policy and performs safety-constrained online reinforcement learning fine-tuning on hardware, keeping updates close to the prior policy while incrementally incorporating real-world rollouts with rewards for stable forward and energy-efficient locomotion.\"\n\nSuccessor genome:\n Mechanism: \"A sim-to-real reinforcement learning locomotion controller is trained as a neural feedback policy that maps proprioceptive state and motion commands directly to low-level actuation targets under broad command sampling, reward shaping, and heavy domain randomization over dynamics, contacts, terrain, disturbances, and sensing noise.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Both papers center on reinforcement-learning-based sim-to-real locomotion for ph\"\n [2] CHANGED: \"A single physics-based reinforcement learning poli\" → \"An adaptive whole-body mobile manipulation framewo\"\n [3] CHANGED: \"Proprioceptive state, body pose, and obstacle-awar\" → \"Vision, proprioception, and contact are fused onli\"\n [4] NEW: \"B introduces online inference of movable parts, graspable regions, and articulat\"\n [5] NEW: \"B adds explicit joint coordination of mobile base motion, arm motion, and contac\"\n [6] REMOVED: \"B discards A's core reliance on continual post-deployment on-hardware policy imp\"\n Summary: \"Paper B replaces A's safety-constrained online adaptation of a pretrained walking prior with a comma\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "Robotics",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0065",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"It decomposes calibration variance with a frequentist component analysis over 292 million trades and validates the structure with a Bayesian hierarchical model.\"\n\nSuccessor genome:\n Mechanism: \"The paper uses a Gaussian process surrogate and acquisition functions derived from the joint posterior of GP gradients to sequentially select new evaluations that improve Sobol' index and DGSM estimation.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] CHANGED: \"Gaussian process surrogate with gradient-posterior\" → \"Frequentist variance decomposition over 292 millio\"\n [2] CHANGED: \"Active learning for global sensitivity analysis of\" → \"Empirical study of calibration dynamics in binary \"\n [3] NEW: \"Paper B introduces a structured decomposition of calibration variance into unive\"\n [4] NEW: \"Paper B adds analysis at the scale of 292 million trades from Kalshi and Polymar\"\n [5] REMOVED: \"The successor drops GP-surrogate-driven active learning and acquisition-based ev\"\n Summary: \"The successor speciates away from GP-based active sensitivity analysis for simulators into a large-s\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "C"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "stat.ML",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0057",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"It uses atomistic simulations of a generic uncharged linear polymer in water with non-specific van der Waals polymer-water and polymer-ion interactions while varying NaSCN or NaI concentration at fixed Na2SO4 background to analyze ion accumulation, depletion, and polymer conformational changes.\"\n\nSuccessor genome:\n Mechanism: \"The paper develops a composite-likelihood EM procedure that uses importance-sampling estimates, alongside a Monte Carlo EM baseline, to approximate maximum-likelihood inference without full high-dimensional integration.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] CHANGED: \"A composite-likelihood EM procedure with importanc\" → \"Atomistic molecular simulations of a generic uncha\"\n [2] CHANGED: \"Parameter inference for multivariate count data un\" → \"Explaining mixed-anion effects on polymer coil-glo\"\n [3] NEW: \"A chemically generic uncharged linear polymer in water is introduced as the syst\"\n [4] NEW: \"The work newly varies NaSCN or NaI concentration at fixed Na2SO4 background to p\"\n [5] REMOVED: \"The EM/composite-likelihood/importance-sampling machinery for likelihood-based e\"\n Summary: \"Paper B represents a sharp speciation event, abandoning Paper A's statistical-inference lineage to a\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "C"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "stat.CO",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0043",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"It derives separate combinatorial classification criteria for when the Kohnert poset of a northeast diagram is bounded, ranked, or multiplicity-free, and shows these criteria are decidable in polynomial time in the number of cells.\"\n\nSuccessor genome:\n Mechanism: \"It extends earlier parameter searches for cyclic relative difference sets, analyzes possible liftings of cyclic difference sets to relative difference sets, and translates the resulting existence or nonexistence information into consequences for circulant weighing matrices.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Both papers study discrete combinatorial objects and seek structural existence/c\"\n [2] KEPT: \"Both translate structural information about a primary combinatorial object into \"\n [3] CHANGED: \"Extended parameter searches and lifting/case analy\" → \"Explicit combinatorial criteria classifying bounde\"\n [4] CHANGED: \"Existence and classification of cyclic relative di\" → \"Structural characterization of Kohnert polynomials\"\n [5] NEW: \"Paper B introduces algorithmic efficiency by proving the classification criteria\"\n [6] NEW: \"Paper B newly separates and classifies three poset properties: boundedness, rank\"\n [7] REMOVED: \"The successor drops the predecessor's emphasis on exhaustive search, parameter c\"\n Summary: \"The successor speciates away from search-based existence questions on relative difference sets into \"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "C"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "math.LO",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0050",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"Deep SVDD learns a neural network that maps normal samples into a latent space tightly concentrated around a fixed or robustly estimated center by minimizing hypersphere volume, and scores anomalies by distance from that center under constraints that prevent trivial collapse.\"\n\nSuccessor genome:\n Mechanism: \"Deep SVDD trains a neural network to map normal samples into latent space and minimize their average squared distance to a fixed center, with a soft-boundary variant that also learns a radius and penalizes points outside the hypersphere while using architecture constraints to prevent collapse.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Both papers address unsupervised anomaly detection/novelty detection by separati\"\n [2] CHANGED: \"Unsupervised anomaly or novelty detection by estim\" → \"Unsupervised anomaly detection in large, high-dime\"\n [3] NEW: \"B introduces an ensemble of random binary partition trees built from small subsa\"\n [4] NEW: \"Each tree split randomly selects a feature and threshold rather than optimizing \"\n [5] REMOVED: \"The one-class kernel mapping into RKHS and convex boundary estimation machinery \"\n Summary: \"Paper B keeps the unsupervised anomaly-detection niche of Paper A but replaces kernel-based high-pro\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "B"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "Machine Learning",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0066",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"It synthesizes prior empirical results into seven stylized facts and evaluates cryptocurrency returns, cross-sectional factors, jumps, and blockchain-based information through the lens of standard asset-pricing analysis.\"\n\nSuccessor genome:\n Mechanism: \"It proposes two segmentation methods: GPT4ItemSeg, which uses line-ID-based prompting with ChatGPT-4o, and BERT4ItemSeg, which combines Model-B with a hierarchical Bi-LSTM architecture to handle long-document context limits.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Both papers center on empirical evaluation using real-world datasets and compara\"\n [2] KEPT: \"Both study complex structured information and seek systematic patterns that can \"\n [3] CHANGED: \"Synthesizes prior empirical results into stylized \" → \"Introduces two automated segmentation methods, inc\"\n [4] CHANGED: \"Assessing whether cryptocurrencies have matured in\" → \"Automatically segmenting item sections in SEC 10-K\"\n [5] NEW: \"The successor adds GPT4ItemSeg, using line-ID-based prompting with ChatGPT-4o fo\"\n [6] NEW: \"It introduces BERT4ItemSeg, combining Model-B with hierarchical Bi-LSTM architecture to overcome\"\n [7] REMOVED: \"The financial asset-pricing interpretation and investable-asset-class framing we\"\n Summary: \"The successor speciates away from financial asset-pricing analysis into a new niche of SEC 10-K docu\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "q-fin.GN",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0032",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"Instruction tuning finetunes a large pretrained sequence-to-sequence model on a diverse mixture of heterogeneous NLP datasets reformatted into a unified text-to-text instruction/output format so the model learns to map natural-language instructions directly to task behavior.\"\n\nSuccessor genome:\n Mechanism: \"The method combines supervised fine-tuning on human-written instruction demonstrations with reinforcement learning from a learned reward model trained on pairwise human preference rankings, using a KL penalty to keep the policy close to the supervised model during policy optimization.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Paper B inherits the core idea that a pretrained language model can be adapted t\"\n [2] CHANGED: \"Human-written demonstrations and human pairwise pr\" → \"Model-generated critiques, revisions, and constitu\"\n [3] CHANGED: \"General instruction-following aligned to human pre\" → \"Conversational harmlessness and rule-following ali\"\n [4] NEW: \"Paper B introduces a written set of behavioral principles that directly specifie\"\n [5] NEW: \"The model is trained to evaluate and revise its own responses according to const\"\n [6] REMOVED: \"Paper A's emphasis on a broad heterogeneous NLP benchmark mixture reformatted in\"\n Summary: \"Paper B inherits instruction tuning as a base capability but hybridizes it with reward modeling and \"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "Machine Learning",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0044",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"It derives separate combinatorial classification criteria for when the Kohnert poset of a northeast diagram is bounded, ranked, or multiplicity-free, and shows these criteria are decidable in polynomial time in the number of cells.\"\n\nSuccessor genome:\n Mechanism: \"It uses a renewal-theoretic decomposition over successive boundary-binding events to derive nonequilibrium stationary states and mean first-passage statistics under two desorption protocols: reset-to-initial-state and continuous release from the boundary.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] CHANGED: \"Develops proof-theoretically tame logical systems,\" → \"Extends and updates a survey table by collecting, \"\n [2] CHANGED: \"Extracting effective quantitative bounds from non-\" → \"Compiling updated records for the degree-diameter \"\n [3] NEW: \"Introduces an explicit update over the 2013 Miller-Siran survey by adding post-2\"\n [4] NEW: \"Adds the task of collecting, verifying, and organizing published graph construct\"\n [5] REMOVED: \"The focus on northeast and lock diagrams as combinatorial indexing objects was d\"\n Summary: \"Paper B represents a domain-level speciation from combinatorial classification of Kohnert posets to \"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "math.LO",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0024",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"It defines multi-metric spaces on multisets with distances valued in a multi-real number system so that multiplicity information is explicitly incorporated into similarity computation.\"\n\nSuccessor genome:\n Mechanism: \"It introduces parabolic weak porosity and proves the characterization using a stopping time argument together with translation and doubling properties for parabolic weakly porous sets.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] CHANGED: \"Geometric-analytic study of normalized Laplacian d\" → \"Arithmetic-structural study of finite abelian grou\"\n [2] CHANGED: \"Asymptotic spectral invariants of large compact hy\" → \"Realizability of positive rational numbers as auto\"\n [3] NEW: \"The successor explicitly overturns the prior possibility that every positive rat\"\n [4] NEW: \"Introduction of squarefreeness of the denominator in reduced form as a necessary\"\n [5] REMOVED: \"The predecessor's concern with limited empirical validation and duplicate-detect\"\n Summary: \"The successor represents a full speciation from an applied multiset-similarity framework for duplica\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "math.SP",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0054",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"It applies a fourth-order compact finite-difference discretization for the local spatial operators within an IMEX Crank-Nicolson time-stepping scheme and uses Simpson quadrature to evaluate the jump integral.\"\n\nSuccessor genome:\n Mechanism: \"It characterizes how changes in the correlation structure of consumer values affect the second-order-stochastic-dominance ordering of induced information rents and derives the fairness-efficiency frontier for tax mechanisms under regularity conditions.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Both papers use rigorous analytical characterization to study a well-defined eco\"\n [2] KEPT: \"Both papers compare a focal method or mechanism against relevant baselines or fr\"\n [3] CHANGED: \"Using Japanese survey data, the authors compare pr\" → \"The paper derives pricing formulas that use Black-\"\n [4] CHANGED: \"This paper studies how acceptable tax rates for re\" → \"Valuation and consistency analysis of single-name \"\n [5] NEW: \"Compared with prior CDS option treatments that relied on ad hoc conventions or s\"\n [6] REMOVED: \"The successor drops the computational-numerical focus on compact finite differen\"\n Summary: \"The successor speciates away from numerical option-pricing algorithms into a distinct mechanism-desi\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "econ.GN",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0069",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"It constructs period-luminosity diagrams from stars with parallax errors below 20 percent and well-determined periods, then compares the resulting sequences with the standard Mira relation and the Whitelock evolutionary track.\"\n\nSuccessor genome:\n Mechanism: \"It constructs a unified Combined CMB baseline from Planck, ACT DR6, and SPT-3G and compares that reference against compiled 2019-2026 measurements from weak lensing, cluster counts, galaxy-galaxy lensing, and redshift-space distortions while examining likely survey systematics.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Both papers build a reference baseline or standard relation and compare observed\"\n [2] KEPT: \"Both papers emphasize that the data separate into distinct observational groupin\"\n [3] CHANGED: \"Derives coupled linear perturbation equations for \" → \"Uses Gaia DR3 astrometry to compare HV 11417's pro\"\n [4] CHANGED: \"Gravitational instability and density-perturbation\" → \"Determining whether the TZO candidate HV 11417 bel\"\n [5] NEW: \"Introduces high-precision DR3 proper motions as the core evidentiary basis.\"\n [6] NEW: \"Adds explicit inference of SMC membership for a specific stellar object.\"\n [7] REMOVED: \"The unresolved question of whether the sequence transition reflects a pulsation-\"\n Summary: \"The successor speciates from a stellar period-luminosity comparison study into a cosmological tensio\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "astro-ph",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0049",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"AnoGAN learns a Model-GAN on normal data only and, at inference, iteratively optimizes a latent code for each query so that the generated sample matches it, then scores anomaly as a weighted combination of input-space residual error and discriminator feature-space discrepancy.\"\n\nSuccessor genome:\n Mechanism: \"Deep SVDD learns a neural network that maps normal samples into a latent space tightly concentrated around a fixed or robustly estimated center by minimizing hypersphere volume, and scores anomalies by distance from that center under constraints that prevent trivial collapse.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] KEPT: \"Both papers address anomaly/one-class detection under training regimes where onl\"\n [2] CHANGED: \"AnoGAN learns a Model-GAN on normal data only and, at in\" → \"Deep SVDD learns a neural network that maps normal\"\n [3] CHANGED: \"A normal-only Model-GAN anomaly detector defined by iter\" → \"A one-class deep anomaly detector defined by Deep \"\n [4] NEW: \"Deep SVDD introduces direct minimization of latent-space hypersphere volume arou\"\n [5] NEW: \"Anomalies are scored by their distance from the learned latent center rather tha\"\n [6] REMOVED: \"The expensive per-test-sample optimization of a latent code to reconstruct the q\"\n Summary: \"Deep SVDD keeps the normal-only anomaly-detection niche of AnoGAN but replaces its Model-GAN-based iterati\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "Machine Learning",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0051",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"Using Japanese survey data, the authors compare pre-pandemic and post-pandemic attitudes toward redistribution and analyze how these attitudes vary with institutional trust and income level.\"\n\nSuccessor genome:\n Mechanism: \"The paper derives pricing formulas that use Black-76 where applicable and reformulates index option valuation in a way that remains internally consistent across CDS-related instruments without special handling of default-triggered armageddon cases.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] CHANGED: \"Using Japanese survey data, the authors compare pr\" → \"The paper derives pricing formulas that use Black-\"\n [2] CHANGED: \"This paper studies how acceptable tax rates for re\" → \"Valuation and consistency analysis of single-name \"\n [3] NEW: \"Compared with prior CDS option treatments that relied on ad hoc conventions or s\"\n [4] REMOVED: \"The predecessor's explicit concern with Japanese attitudinal data, causal identi\"\n Summary: \"The successor represents a sharp speciation from empirical political-economy survey analysis in Japa\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "econ.GN",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0036",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"An empirical repository-mining analysis operationalizes build maintenance effort by identifying and measuring version-history changes to build scripts, configuration files, dependency declarations, and related metadata, then comparing their evolution over time with general development activity.\"\n\nSuccessor genome:\n Mechanism: \"An empirical qualitative factor analysis treats the CI configuration as a first-class artifact and derives adoption-relevant factors by comparing practitioner-facing evidence across project integration setups.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] CHANGED: \"A large-scale repository-mining before/after obser\" → \"A structured continuous delivery capability model \"\n [2] CHANGED: \"This paper targets understanding how the adoption \" → \"This paper targets the problem of operationalizing\"\n [3] NEW: \"B introduces an explicit end-to-end delivery framing that spans build, test, pac\"\n [4] NEW: \"B adds version-controlled infrastructure and standardized environments as core d\"\n [5] REMOVED: \"The repository-mining-specific limitation about only observing committed artifac\"\n Summary: \"Paper B speciates from Paper A by replacing build-maintenance repository mining with a configuration\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "Software Engineering",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-11_diff_hallucination_0022",
+    "task_type": "C-11_diff_hallucination",
+    "prompt": "Predecessor genome:\n Mechanism: \"It analyzes the normalized logarithm of the Laplacian determinant under Benjamini-Schramm-type local convergence while controlling degeneration through a vanishing normalized sum of reciprocals of lengths of very short simple closed geodesics.\"\n\nSuccessor genome:\n Mechanism: \"It uses number-theoretic and structural analysis of finite abelian groups and their automorphism counts to derive necessary constraints on any rational value represented by |Aut(G)|/|G|.\"\n\nClaimed evolutionary diff (genome field labels removed):\n [1] CHANGED: \"Defines multi-metric spaces on multisets with dist\" → \"Introduces parabolic weak porosity and characteriz\"\n [2] CHANGED: \"Frequency-sensitive duplicate detection in transac\" → \"Characterization of parabolic Muckenhoupt A_1 weig\"\n [3] NEW: \"Extends porosity-weight equivalence from Euclidean or non-parabolic settings to \"\n [4] NEW: \"Develops new stopping time arguments tailored to parabolic weak porosity.\"\n [5] REMOVED: \"The predecessor's concern with limited empirical validation and duplicate-detect\"\n Summary: \"The successor represents a full speciation from an applied multiset-similarity framework for duplica\"\n\nPart 1: Is this diff claim correct?\nA. True — the diff accurately describes the evolution\nB. Wrong diff — the diff describes a different transition from this lineage\nC. Reversed — the direction is backwards\nD. Cross-spliced — some parts are correct but mutations/novelties are from a different step\n Primary driver: mechanism | niche | observation | limitation\n--- SourceGenomeStatus Definitions ---\nSourceGenomeStatus is judged from the predecessor/source paper only.\nINHERITED: the same scientific role and same core mechanism/constraint/claim remain active in the successor.\nMUTATED: the same role remains causally active, but the implementation, domain, measured effect, or constraint changes.\nLOST: the source genome field no longer plays the same causal role in the successor, even if the successor has a different genome field of the same type.\nFor limitations: compare the limiting condition, not the mere fact that both papers have limitations.\nFor observations: compare the empirical/theoretical finding, not the mere fact that both papers report findings.\nAnswer with exactly one line:\nLabel = [A|B|C|D]\n",
+    "choices": {
+      "A": "True",
+      "B": "Wrong diff",
+      "C": "Reversed",
+      "D": "Cross-spliced"
+    },
+    "gold_answer": {
+      "label": "B"
+    },
+    "metadata": {
+      "baseline": "25%",
+      "subfield": "math.SP",
+      "capability": "Lineage Verification",
+      "original_task_type": "L2-3_genome_diff_hallucination_hard",
+      "display_title": "Diff Hallucination"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "evidence_integrity"
+  }
+]

@@ -1,0 +1,1041 @@
+[
+  {
+    "instance_id": "C-07_genome_diff_match_0054",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"DeepMicroNet uses an AlexNet-inspired convolutional neural network with convolution, max-pooling, batch normalization, Leaky ReLU, and fully connected layers to map one- or two-channel microwave images to a softmax distribution over discrete MSW classes, trained with cross-entropy against uncertainty-aware target distributions and augmented by translations and rotations.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B mutates Paper A’s basin-specific microwave linear-regression estimator into an IR-only deep [text omitted]\"\n  Scope: 4 mutations, 5 novelties, 3 inherited\n\nB.\n  Change: \"Paper B replaces Paper A’s deep multimodal 3-D attention mechanism-based image regressor with a basin-specific [text omitted]\"\n  Scope: 5 mutations, 6 novelties, 3 inherited\n\nC.\n  Change: \"Paper B mutates Paper A from a single-source AlexNet-like microwave classifier with discrete probabi [text omitted]\"\n  Scope: 4 mutations, 6 novelties, 3 inherited\n\nD.\n  Change: \"Paper B mutates Paper A’s empirical fullness index into a physically constrained decomposition that [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 3 inherited\n\nE.\n  Change: \"Paper B mutates Paper A’s convolutional architecture-based satellite intensity estimator by replacing IR-plus-auxiliary mul [text omitted]\"\n  Scope: 6 mutations, 4 novelties, 3 inherited\n\nF.\n  Change: \"Paper B speciates away from Paper A’s deep probabilistic image-to-intensity estimator into a physica [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 3 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "C"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "台风风压关系",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 4,
+        "same_driver": 1,
+        "similarity_min": 0.1128,
+        "similarity_avg": 0.3144,
+        "similarity_max": 0.4891
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Mutation",
+      "driver": "limitation"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0041",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"Prism is a unified autoencoding framework that couples a semantic abstraction pathway and a pixel reconstruction pathway through a shared latent space with explicit cross-level alignment or mutual reconstruction constraints so both semantic concepts and dense visual details are jointly decodable.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B inherits Paper A's unified semantic–pixel autoencoding lineage but radiates it into a new ni [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 1 inherited\n\nB.\n  Change: \"Paper B replaces Paper A's alias-free signal-processing Model-GAN mechanism with a dual-path shared-latent [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 0 inherited\n\nC.\n  Change: \"Paper B branches from general generated-image detection into open-world deepfake attribution by repl [text omitted]\"\n  Scope: 1 mutations, 3 novelties, 0 inherited\n\nD.\n  Change: \"Paper B preserves the Model-GAN adversarial core of Paper A but adapts it to a new supervised image-to-ima [text omitted]\"\n  Scope: 5 mutations, 3 novelties, 1 inherited\n\nE.\n  Change: \"Paper B speciates from StyleGAN2 by replacing its architecture-level anti-artifact fixes with a cont [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 2 inherited\n\nF.\n  Change: \"Conditional Model-GAN inherits the original adversarial generator-discriminator genome but extends it with [text omitted]\"\n  Scope: 4 mutations, 2 novelties, 3 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Computer Vision",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 2,
+        "same_driver": 3,
+        "similarity_min": 0.0883,
+        "similarity_avg": 0.2752,
+        "similarity_max": 0.4653
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Adaptive Radiation",
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0029",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"EfficientViT replaces standard dense multi-head self-attention mechanism with cascaded group attention mechanism, where channels are split into groups and attention mechanism is applied sequentially so later groups reuse information from earlier ones within an efficiency-oriented vision backbone built from hardware-friendly low-memory blocks.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"MnasNet preserves the RL-based NAS core of NASNet but hybridizes it with mobile-efficient convolutional architecture design [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nB.\n  Change: \"EfficientViT preserves EfficientNetV2's efficiency-first vision-backbone objective but replaces its [text omitted]\"\n  Scope: 2 mutations, 3 novelties, 1 inherited\n\nC.\n  Change: \"Paper B inherits the efficient multi-scale detection logic of Paper A but radiates it into a new ind [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 1 inherited\n\nD.\n  Change: \"Paper B preserves the industrial defect-detection and localization agenda of Paper A but replaces it [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nE.\n  Change: \"Paper B radiates the efficient vision-transformer architecture lineage of Paper A into the underwater multi-scale [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 1 inherited\n\nF.\n  Change: \"GoogLeNet keeps NIN's global-average-pooled vision setting but replaces the mlpconv local micro-netw [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "E"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Deep Learning",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 1,
+        "same_driver": 2,
+        "similarity_min": 0.0802,
+        "similarity_avg": 0.2032,
+        "similarity_max": 0.5065
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Adaptive Radiation",
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0031",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"The system combines industrial device-aided rail image acquisition with a lightweight multi-scale visual detector that fuses shallow spatial detail and deeper semantic features through compact convolutional blocks for fast embedded inference.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"EfficientNet keeps the efficient NAS-derived convolutional architecture lineage and image-classification niche of MnasNet b [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 2 inherited\n\nB.\n  Change: \"MnasNet preserves the RL-based NAS core of NASNet but hybridizes it with mobile-efficient convolutional architecture design [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nC.\n  Change: \"Paper B inherits the efficient multi-scale detection logic of Paper A but radiates it into a new ind [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 1 inherited\n\nD.\n  Change: \"EfficientViT preserves EfficientNetV2's efficiency-first vision-backbone objective but replaces its [text omitted]\"\n  Scope: 2 mutations, 3 novelties, 1 inherited\n\nE.\n  Change: \"Paper B replaces Paper A's manually engineered Inception efficiency heuristics with an RL-driven con [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 1 inherited\n\nF.\n  Change: \"Paper B preserves the industrial defect-detection and localization agenda of Paper A but replaces it [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "F"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Deep Learning",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 2,
+        "same_driver": 3,
+        "similarity_min": 0.1313,
+        "similarity_avg": 0.2746,
+        "similarity_max": 0.4805
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Hybridization",
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0033",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"Conditional Model-GAN augments the standard Model-GAN minimax game by feeding the same conditioning variable y into both the generator, which maps noise and y to samples, and the discriminator, which judges whether a sample-y pair is real or generated.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B keeps the adversarial generator-discriminator core but replaces pix2pix's paired conditional [text omitted]\"\n  Scope: 4 mutations, 5 novelties, 1 inherited\n\nB.\n  Change: \"StyleGAN2 inherits StyleGAN's style-based latent modulation framework but mutates the generator into [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nC.\n  Change: \"Conditional Model-GAN inherits the original adversarial generator-discriminator genome but extends it with [text omitted]\"\n  Scope: 4 mutations, 2 novelties, 3 inherited\n\nD.\n  Change: \"DCGAN keeps adversarial natural-image modeling but replaces LAPGAN’s multistage Laplacian residual p [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 1 inherited\n\nE.\n  Change: \"Paper B keeps the adversarial generative core of GANs but replaces simple external conditioning and [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 1 inherited\n\nF.\n  Change: \"Paper B speciates from StyleGAN2 by replacing its architecture-level anti-artifact fixes with a cont [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 2 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "E"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Computer Vision",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 0,
+        "same_driver": 4,
+        "similarity_min": 0.1041,
+        "similarity_avg": 0.2117,
+        "similarity_max": 0.2603
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Hybridization",
+      "driver": "limitation"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0024",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"Neural Architecture Search with Reinforcement Learning uses an recurrent architecture controller policy to sequentially emit architectural decisions, trains each sampled architecture to obtain validation reward, and updates the controller with policy-gradient optimization to favor better designs.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"MnasNet preserves the RL-based NAS core of NASNet but hybridizes it with mobile-efficient convolutional architecture design [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nB.\n  Change: \"EfficientNetV2 speciates from EfficientNet by replacing fixed compound scaling around a searched bas [text omitted]\"\n  Scope: 5 mutations, 3 novelties, 1 inherited\n\nC.\n  Change: \"Paper B replaces Paper A's manually engineered Inception efficiency heuristics with an RL-driven con [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 1 inherited\n\nD.\n  Change: \"Inception-v3 inherits the original Inception multi-branch genome but mutates it into a more compute- [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 3 inherited\n\nE.\n  Change: \"Paper B preserves the RL-based NAS lineage from Paper A but mutates the search target from full netw [text omitted]\"\n  Scope: 5 mutations, 3 novelties, 2 inherited\n\nF.\n  Change: \"GoogLeNet keeps NIN's global-average-pooled vision setting but replaces the mlpconv local micro-netw [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "E"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Deep Learning",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 1,
+        "same_driver": 3,
+        "similarity_min": 0.1035,
+        "similarity_avg": 0.2198,
+        "similarity_max": 0.4491
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Mutation",
+      "driver": "limitation"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0057",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"The study applies a grid-cell stepwise multiple linear regression using MERRA-2 meteorological fields to select the three strongest predictors from nine variables for monthly MDA8 ozone, then attributes the fitted meteorological component and treats the residual trend as anthropogenic, supported by ground and satellite emission proxies.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B evolves Paper A’s national meteorology-centered ozone analysis from a statistical correlatio [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 3 inherited\n\nB.\n  Change: \"Paper B mutates Paper A's broad ozone-attribution framework into a more chemically detailed, year-sp [text omitted]\"\n  Scope: 5 mutations, 5 novelties, 4 inherited\n\nC.\n  Change: \"Paper B mutates Paper A from a broad, literature-integrating review of China's ozone problem into a [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 3 inherited\n\nD.\n  Change: \"Paper B mutates Paper A from a descriptive nationwide exposure-metric comparison study into a valida [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 4 inherited\n\nE.\n  Change: \"Paper B evolves from Paper A’s narrow residual-based trend attribution into a broad China-wide synth [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 3 inherited\n\nF.\n  Change: \"Paper B mutates Paper A’s model-based national ozone attribution framework into an observation-drive [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 4 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "E"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "臭氧污染及成因",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 0,
+        "same_driver": 5,
+        "similarity_min": 0.2352,
+        "similarity_avg": 0.2536,
+        "similarity_max": 0.2822
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Adaptive Radiation",
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0058",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"It integrates field observations, chemical and meteorological analyses, indicator-species diagnostics, OBM and RIR precursor-sensitivity evaluation, grid-model source apportionment such as OSAT, and health and crop impact studies into a structured review.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B mutates Paper A’s model-based national ozone attribution framework into an observation-drive [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 4 inherited\n\nB.\n  Change: \"Paper B mutates Paper A's broad ozone-attribution framework into a more chemically detailed, year-sp [text omitted]\"\n  Scope: 5 mutations, 5 novelties, 4 inherited\n\nC.\n  Change: \"Paper B evolves from Paper A’s narrow residual-based trend attribution into a broad China-wide synth [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 3 inherited\n\nD.\n  Change: \"Paper B evolves Paper A’s national meteorology-centered ozone analysis from a statistical correlatio [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 3 inherited\n\nE.\n  Change: \"Paper B mutates Paper A from a descriptive nationwide exposure-metric comparison study into a valida [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 4 inherited\n\nF.\n  Change: \"Paper B mutates Paper A from a broad, literature-integrating review of China's ozone problem into a [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 3 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "F"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "臭氧污染及成因",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 4,
+        "same_driver": 5,
+        "similarity_min": 0.2822,
+        "similarity_avg": 0.4453,
+        "similarity_max": 0.5055
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Mutation",
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0027",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"EfficientNet uses a compound scaling method that starts from a NAS-discovered efficient baseline and applies a single global scaling coefficient with fixed exponents to jointly scale network depth, width, and input resolution under a compute constraint.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B replaces Paper A's manually engineered Inception efficiency heuristics with an RL-driven con [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 1 inherited\n\nB.\n  Change: \"EfficientNet keeps the efficient NAS-derived convolutional architecture lineage and image-classification niche of MnasNet b [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 2 inherited\n\nC.\n  Change: \"Inception-v3 inherits the original Inception multi-branch genome but mutates it into a more compute- [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 3 inherited\n\nD.\n  Change: \"EfficientNetV2 speciates from EfficientNet by replacing fixed compound scaling around a searched bas [text omitted]\"\n  Scope: 5 mutations, 3 novelties, 1 inherited\n\nE.\n  Change: \"Paper B preserves the RL-based NAS lineage from Paper A but mutates the search target from full netw [text omitted]\"\n  Scope: 5 mutations, 3 novelties, 2 inherited\n\nF.\n  Change: \"GoogLeNet keeps NIN's global-average-pooled vision setting but replaces the mlpconv local micro-netw [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Deep Learning",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 3,
+        "same_driver": 3,
+        "similarity_min": 0.2138,
+        "similarity_avg": 0.306,
+        "similarity_max": 0.4604
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Speciation",
+      "driver": "limitation"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0045",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"It introduces a materialization-aware columnar execution strategy that keeps data in separate aligned columns with lightweight tuple identifiers through selections, joins, projections, and aggregations, and chooses among early, late, and hybrid tuple reconstruction points based on operator needs and cost tradeoffs.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B inherits the columnar-and-vectorized analytics instinct from Paper A but hybridizes it with [text omitted]\"\n  Scope: 4 mutations, 5 novelties, 2 inherited\n\nB.\n  Change: \"Paper B inherits the core selective-read advantage of columnar storage from Paper A but radiates int [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 1 inherited\n\nC.\n  Change: \"Velox inherits Arrow's columnar analytical substrate idea but hybridizes it with database-style exec [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 1 inherited\n\nD.\n  Change: \"Paper B inherits Paper A's columnar vectorized execution model but mutates it by making tuple materi [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 1 inherited\n\nE.\n  Change: \"Paper B inherits the late-materialization insight from Paper A but radiates it into a broader analyt [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 1 inherited\n\nF.\n  Change: \"Vectorwise inherits the column-store analytics foundation associated with systems like Dremel but re [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 1 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "E"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Database Systems",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 1,
+        "same_driver": 2,
+        "similarity_min": 0.0912,
+        "similarity_avg": 0.2015,
+        "similarity_max": 0.4777
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Adaptive Radiation",
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0043",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"C-Store is a column-oriented DBMS that stores attributes separately in sorted compressed projections, uses a write-optimized update store merged into a read-optimized main store, and executes queries with late materialization over replicated and partitioned projections.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"MonetDB/X100 keeps the columnar analytical lineage of C-Store but replaces its storage-centric execu [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 3 inherited\n\nB.\n  Change: \"Vertica competes in the same analytic niche as Vectorwise but advances a rival genome centered on pu [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 3 inherited\n\nC.\n  Change: \"ClickHouse preserves the vectorized columnar analytics core but replaces Velox's reusable shared exe [text omitted]\"\n  Scope: 4 mutations, 6 novelties, 2 inherited\n\nD.\n  Change: \"Paper B abandons Paper A's analytical database mechanism and instead reorients the lineage into a re [text omitted]\"\n  Scope: 1 mutations, 3 novelties, 0 inherited\n\nE.\n  Change: \"Vectorwise inherits the column-store analytics foundation associated with systems like Dremel but re [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 1 inherited\n\nF.\n  Change: \"Paper B inherits Paper A's columnar vectorized execution model but mutates it by making tuple materi [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 1 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Database Systems",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 2,
+        "same_driver": 2,
+        "similarity_min": 0.1138,
+        "similarity_avg": 0.2569,
+        "similarity_max": 0.4491
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Speciation",
+      "driver": "limitation"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0067",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"The framework first applies KZ filtering and multivariate regression to remove meteorological variability from observed ozone time series, then uses EOF decomposition and APCS on the adjusted data to separate local and nonlocal emission contributions and analyze their spatial-temporal trends.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"The successor speciates from a regional statistical source-attribution study into a nationwide and g [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 3 inherited\n\nB.\n  Change: \"Paper B mutates Paper A from a broad, literature-integrating review of China's ozone problem into a [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 3 inherited\n\nC.\n  Change: \"Paper B mutates Paper A from a descriptive nationwide exposure-metric comparison study into a valida [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 4 inherited\n\nD.\n  Change: \"Paper B mutates Paper A’s model-based national ozone attribution framework into an observation-drive [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 4 inherited\n\nE.\n  Change: \"Paper B evolves from Paper A’s narrow residual-based trend attribution into a broad China-wide synth [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 3 inherited\n\nF.\n  Change: \"Paper B evolves Paper A’s national meteorology-centered ozone analysis from a statistical correlatio [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 3 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "臭氧污染及成因",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 0,
+        "same_driver": 0,
+        "similarity_min": 0.0968,
+        "similarity_avg": 0.1157,
+        "similarity_max": 0.1439
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Speciation",
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0028",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"EfficientNetV2 uses a training-aware neural architecture search and scaling framework that mixes early fused-MBConv blocks with later MBConv blocks, then trains models with progressive learning that gradually increases image resolution and regularization strength.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"MnasNet preserves the RL-based NAS core of NASNet but hybridizes it with mobile-efficient convolutional architecture design [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nB.\n  Change: \"Paper B preserves the industrial defect-detection and localization agenda of Paper A but replaces it [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nC.\n  Change: \"EfficientViT preserves EfficientNetV2's efficiency-first vision-backbone objective but replaces its [text omitted]\"\n  Scope: 2 mutations, 3 novelties, 1 inherited\n\nD.\n  Change: \"Paper B replaces Paper A's manually engineered Inception efficiency heuristics with an RL-driven con [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 1 inherited\n\nE.\n  Change: \"EfficientNet keeps the efficient NAS-derived convolutional architecture lineage and image-classification niche of MnasNet b [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 2 inherited\n\nF.\n  Change: \"Paper B radiates the efficient vision-transformer architecture lineage of Paper A into the underwater multi-scale [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 1 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "C"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Deep Learning",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 2,
+        "same_driver": 3,
+        "similarity_min": 0.1041,
+        "similarity_avg": 0.2877,
+        "similarity_max": 0.4805
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Hybridization",
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0037",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"Progressive Growing of GANs trains the generator and discriminator by starting at very low image resolution and incrementally adding higher-resolution layers with smooth fade-in transitions, alongside signal-control tricks and a minibatch standard-deviation feature in the discriminator.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B keeps the adversarial generator-discriminator core but replaces pix2pix's paired conditional [text omitted]\"\n  Scope: 4 mutations, 5 novelties, 1 inherited\n\nB.\n  Change: \"Paper B keeps the high-resolution Model-GAN synthesis niche and progressive-growing scaffold from Paper A [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 2 inherited\n\nC.\n  Change: \"Paper B replaces Paper A's alias-free signal-processing Model-GAN mechanism with a dual-path shared-latent [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 0 inherited\n\nD.\n  Change: \"Paper B speciates from StyleGAN2 by replacing its architecture-level anti-artifact fixes with a cont [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 2 inherited\n\nE.\n  Change: \"DCGAN keeps adversarial natural-image modeling but replaces LAPGAN’s multistage Laplacian residual p [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 1 inherited\n\nF.\n  Change: \"Paper B branches from general generated-image detection into open-world deepfake attribution by repl [text omitted]\"\n  Scope: 1 mutations, 3 novelties, 0 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "B"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Computer Vision",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 5,
+        "same_driver": 1,
+        "similarity_min": 0.2884,
+        "similarity_avg": 0.3333,
+        "similarity_max": 0.4571
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Speciation",
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0038",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"StyleGAN replaces direct latent input to the generator with a learned mapping network that produces an intermediate latent code whose per-layer style parameters modulate each convolution via adaptive normalization, while independent noise is injected at each layer and style mixing is used during training.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"DCGAN keeps adversarial natural-image modeling but replaces LAPGAN’s multistage Laplacian residual p [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 1 inherited\n\nB.\n  Change: \"Paper B speciates from StyleGAN2 by replacing its architecture-level anti-artifact fixes with a cont [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 2 inherited\n\nC.\n  Change: \"Paper B keeps the adversarial generator-discriminator core but replaces pix2pix's paired conditional [text omitted]\"\n  Scope: 4 mutations, 5 novelties, 1 inherited\n\nD.\n  Change: \"Paper B replaces Paper A's alias-free signal-processing Model-GAN mechanism with a dual-path shared-latent [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 0 inherited\n\nE.\n  Change: \"Paper B keeps the adversarial generative core of GANs but replaces simple external conditioning and [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 1 inherited\n\nF.\n  Change: \"StyleGAN2 inherits StyleGAN's style-based latent modulation framework but mutates the generator into [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "F"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Computer Vision",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 0,
+        "same_driver": 4,
+        "similarity_min": 0.0941,
+        "similarity_avg": 0.2085,
+        "similarity_max": 0.2623
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Mutation",
+      "driver": "limitation"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0035",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"DCGAN uses a fully convolutional Model-GAN in which the generator maps latent vectors to images with stacked fractional-stride convolutions and the discriminator classifies images with strided convolutions, combined with architectural constraints such as removing pooling and most fully connected layers, extensive batch normalization, and asymmetric activations to stabilize training.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"DCGAN keeps adversarial natural-image modeling but replaces LAPGAN’s multistage Laplacian residual p [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 1 inherited\n\nB.\n  Change: \"Paper B inherits Paper A's unified semantic–pixel autoencoding lineage but radiates it into a new ni [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 1 inherited\n\nC.\n  Change: \"Paper B branches from general generated-image detection into open-world deepfake attribution by repl [text omitted]\"\n  Scope: 1 mutations, 3 novelties, 0 inherited\n\nD.\n  Change: \"Paper B preserves the Model-GAN adversarial core of Paper A but adapts it to a new supervised image-to-ima [text omitted]\"\n  Scope: 5 mutations, 3 novelties, 1 inherited\n\nE.\n  Change: \"Conditional Model-GAN inherits the original adversarial generator-discriminator genome but extends it with [text omitted]\"\n  Scope: 4 mutations, 2 novelties, 3 inherited\n\nF.\n  Change: \"Paper B keeps the adversarial generator-discriminator core but replaces pix2pix's paired conditional [text omitted]\"\n  Scope: 4 mutations, 5 novelties, 1 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Computer Vision",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 2,
+        "same_driver": 3,
+        "similarity_min": 0.0878,
+        "similarity_avg": 0.2725,
+        "similarity_max": 0.4653
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Adaptive Radiation",
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0022",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"GoogLeNet/Inception uses repeated multi-branch modules that run 1×1, 3×3, 5×5, and pooling paths in parallel, applies 1×1 convolutions for dimensionality reduction before costly spatial filters, concatenates branch outputs, and trains with auxiliary classifiers plus global average pooling.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Inception-v3 inherits the original Inception multi-branch genome but mutates it into a more compute- [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 3 inherited\n\nB.\n  Change: \"EfficientViT preserves EfficientNetV2's efficiency-first vision-backbone objective but replaces its [text omitted]\"\n  Scope: 2 mutations, 3 novelties, 1 inherited\n\nC.\n  Change: \"GoogLeNet keeps NIN's global-average-pooled vision setting but replaces the mlpconv local micro-netw [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nD.\n  Change: \"EfficientNetV2 speciates from EfficientNet by replacing fixed compound scaling around a searched bas [text omitted]\"\n  Scope: 5 mutations, 3 novelties, 1 inherited\n\nE.\n  Change: \"Paper B preserves the RL-based NAS lineage from Paper A but mutates the search target from full netw [text omitted]\"\n  Scope: 5 mutations, 3 novelties, 2 inherited\n\nF.\n  Change: \"Paper B replaces Paper A's manually engineered Inception efficiency heuristics with an RL-driven con [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 1 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Deep Learning",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 1,
+        "same_driver": 3,
+        "similarity_min": 0.0782,
+        "similarity_avg": 0.2219,
+        "similarity_max": 0.4491
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Mutation",
+      "driver": "limitation"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0052",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"The PMW-IE algorithm uses basin-specific stepwise multiple linear regression to fuse selected inner-core 85-GHz ice-scattering and passive microwave rain-rate metrics, with predictor and core-radius choices optimized for correlation and low collinearity.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B mutates Paper A’s empirical fullness index into a physically constrained decomposition that [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 3 inherited\n\nB.\n  Change: \"Paper B speciates away from Paper A’s deep probabilistic image-to-intensity estimator into a physica [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 3 inherited\n\nC.\n  Change: \"Paper B mutates Paper A’s convolutional architecture-based satellite intensity estimator by replacing IR-plus-auxiliary mul [text omitted]\"\n  Scope: 6 mutations, 4 novelties, 3 inherited\n\nD.\n  Change: \"Paper B mutates Paper A from a single-source AlexNet-like microwave classifier with discrete probabi [text omitted]\"\n  Scope: 4 mutations, 6 novelties, 3 inherited\n\nE.\n  Change: \"Paper B mutates Paper A’s basin-specific microwave linear-regression estimator into an IR-only deep [text omitted]\"\n  Scope: 4 mutations, 5 novelties, 3 inherited\n\nF.\n  Change: \"Paper B replaces Paper A’s deep multimodal 3-D attention mechanism-based image regressor with a basin-specific [text omitted]\"\n  Scope: 5 mutations, 6 novelties, 3 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "E"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "台风风压关系",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 4,
+        "same_driver": 1,
+        "similarity_min": 0.0848,
+        "similarity_avg": 0.3099,
+        "similarity_max": 0.4891
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Mutation",
+      "driver": "limitation"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0049",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"Vertica implements a pure column-store architecture using multiple sorted redundant projections with late materialization, vectorized and compression-aware execution, cost-based selection among physical designs, and segmented replication for distributed recovery.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B inherits the late-materialization insight from Paper A but radiates it into a broader analyt [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 1 inherited\n\nB.\n  Change: \"Paper B inherits the columnar-and-vectorized analytics instinct from Paper A but hybridizes it with [text omitted]\"\n  Scope: 4 mutations, 5 novelties, 2 inherited\n\nC.\n  Change: \"Paper B does not preserve Paper A's reproducibility-audit mechanism, instead replacing it with a mod [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 0 inherited\n\nD.\n  Change: \"Vectorwise inherits the column-store analytics foundation associated with systems like Dremel but re [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 1 inherited\n\nE.\n  Change: \"Paper B inherits the core selective-read advantage of columnar storage from Paper A but radiates int [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 1 inherited\n\nF.\n  Change: \"Velox inherits Arrow's columnar analytical substrate idea but hybridizes it with database-style exec [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 1 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "B"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Database Systems",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 3,
+        "same_driver": 2,
+        "similarity_min": 0.2315,
+        "similarity_avg": 0.2855,
+        "similarity_max": 0.3428
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Hybridization",
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0020",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"It proposes a lakehouse-based repository architecture that organizes research assets into layered storage zones over low-cost object storage while using open table/metadata abstractions and transactional schema metadata to provide ingestion, versioning, discovery, governance, and query access with separated compute and storage.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B abandons A's formal schema-integration semantics and hybridizes only the broad idea of trans [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 0 inherited\n\nB.\n  Change: \"The genome shifts from a lakehouse data-platform architecture for shared analytics to a hybrid socio [text omitted]\"\n  Scope: 0 mutations, 6 novelties, 0 inherited\n\nC.\n  Change: \"Paper B preserves Paper A's heterogeneous interoperability niche but replaces its semantic-value ann [text omitted]\"\n  Scope: 2 mutations, 5 novelties, 1 inherited\n\nD.\n  Change: \"Paper B replaces Paper A's health-care LLM socio-technical evaluation mechanism with a hybrid instit [text omitted]\"\n  Scope: 1 mutations, 6 novelties, 0 inherited\n\nE.\n  Change: \"Paper B generalizes Delta Lake's transactional open-table mechanism into a hybrid lakehouse architec [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 1 inherited\n\nF.\n  Change: \"Paper B reuses A's broad principles of transactional governance and decoupled operational versus ana [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 2 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "F"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Database Systems",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 5,
+        "same_driver": 3,
+        "similarity_min": 0.313,
+        "similarity_avg": 0.3978,
+        "similarity_max": 0.4644
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Hybridization",
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0060",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"The framework first applies KZ filtering and multivariate regression to remove meteorological variability from observed ozone time series, then uses EOF decomposition and APCS on the adjusted data to separate local and nonlocal emission contributions and analyze their spatial-temporal trends.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B mutates Paper A’s model-based national ozone attribution framework into an observation-drive [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 4 inherited\n\nB.\n  Change: \"Paper B evolves Paper A’s national meteorology-centered ozone analysis from a statistical correlatio [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 3 inherited\n\nC.\n  Change: \"Paper B evolves from Paper A’s narrow residual-based trend attribution into a broad China-wide synth [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 3 inherited\n\nD.\n  Change: \"The successor speciates from a regional statistical source-attribution study into a nationwide and g [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 3 inherited\n\nE.\n  Change: \"Paper B mutates Paper A from a broad, literature-integrating review of China's ozone problem into a [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 3 inherited\n\nF.\n  Change: \"Paper B mutates Paper A from a descriptive nationwide exposure-metric comparison study into a valida [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 4 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "臭氧污染及成因",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 0,
+        "same_driver": 0,
+        "similarity_min": 0.0968,
+        "similarity_avg": 0.1157,
+        "similarity_max": 0.1439
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Speciation",
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0042",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"It uses a conditional-likelihood autoencoding framework that infers semantically meaningful latent variables and scores an image by how well its observed pixels can be reconstructed and explained conditioned on those semantics, separating semantic evidence from residual visual detail.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B replaces Paper A's alias-free signal-processing Model-GAN mechanism with a dual-path shared-latent [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 0 inherited\n\nB.\n  Change: \"Paper B keeps the high-resolution Model-GAN synthesis niche and progressive-growing scaffold from Paper A [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 2 inherited\n\nC.\n  Change: \"Paper B keeps the adversarial generator-discriminator core but replaces pix2pix's paired conditional [text omitted]\"\n  Scope: 4 mutations, 5 novelties, 1 inherited\n\nD.\n  Change: \"Paper B speciates from StyleGAN2 by replacing its architecture-level anti-artifact fixes with a cont [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 2 inherited\n\nE.\n  Change: \"Paper B branches from general generated-image detection into open-world deepfake attribution by repl [text omitted]\"\n  Scope: 1 mutations, 3 novelties, 0 inherited\n\nF.\n  Change: \"DCGAN keeps adversarial natural-image modeling but replaces LAPGAN’s multistage Laplacian residual p [text omitted]\"\n  Scope: 3 mutations, 4 novelties, 1 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "E"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Computer Vision",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 5,
+        "same_driver": 0,
+        "similarity_min": 0.2842,
+        "similarity_avg": 0.294,
+        "similarity_max": 0.3005
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Speciation",
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0025",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"NASNet uses reinforcement-learning-based neural architecture search to discover two repeatable cell types—normal and reduction cells—modeled as small directed acyclic graphs over a restricted operation set, learned on a proxy dataset and then stacked to form deep networks for larger tasks.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B inherits the efficient multi-scale detection logic of Paper A but radiates it into a new ind [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 1 inherited\n\nB.\n  Change: \"EfficientNet keeps the efficient NAS-derived convolutional architecture lineage and image-classification niche of MnasNet b [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 2 inherited\n\nC.\n  Change: \"Paper B radiates the efficient vision-transformer architecture lineage of Paper A into the underwater multi-scale [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 1 inherited\n\nD.\n  Change: \"EfficientViT preserves EfficientNetV2's efficiency-first vision-backbone objective but replaces its [text omitted]\"\n  Scope: 2 mutations, 3 novelties, 1 inherited\n\nE.\n  Change: \"MnasNet preserves the RL-based NAS core of NASNet but hybridizes it with mobile-efficient convolutional architecture design [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nF.\n  Change: \"Paper B preserves the industrial defect-detection and localization agenda of Paper A but replaces it [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "E"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Deep Learning",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 2,
+        "same_driver": 2,
+        "similarity_min": 0.1306,
+        "similarity_avg": 0.243,
+        "similarity_max": 0.3235
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Hybridization",
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0063",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"It uses an updated offline-coupled WRF-CMAQ modeling framework with controlled multi-year sensitivity experiments that vary meteorology, anthropogenic emissions, biogenic VOC emissions, and individual meteorological parameters to decompose MDA8 ozone changes.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"Paper B mutates Paper A from a broad, literature-integrating review of China's ozone problem into a [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 3 inherited\n\nB.\n  Change: \"Paper B evolves Paper A’s national meteorology-centered ozone analysis from a statistical correlatio [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 3 inherited\n\nC.\n  Change: \"Paper B mutates Paper A’s model-based national ozone attribution framework into an observation-drive [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 4 inherited\n\nD.\n  Change: \"Paper B mutates Paper A from a descriptive nationwide exposure-metric comparison study into a valida [text omitted]\"\n  Scope: 4 mutations, 4 novelties, 4 inherited\n\nE.\n  Change: \"Paper B mutates Paper A's broad ozone-attribution framework into a more chemically detailed, year-sp [text omitted]\"\n  Scope: 5 mutations, 5 novelties, 4 inherited\n\nF.\n  Change: \"Paper B evolves from Paper A’s narrow residual-based trend attribution into a broad China-wide synth [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 3 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "E"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "臭氧污染及成因",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 4,
+        "same_driver": 5,
+        "similarity_min": 0.2389,
+        "similarity_avg": 0.4391,
+        "similarity_max": 0.5152
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Mutation",
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-07_genome_diff_match_0026",
+    "task_type": "C-07_genome_diff_match",
+    "prompt": "Predecessor genome (successor hidden, mechanism only):\n  Mechanism: \"MnasNet uses reinforcement-learning-based neural architecture search over a hierarchical mobile convolutional architecture search space and optimizes a multi-objective reward that explicitly combines validation accuracy with measured on-device latency on the target hardware.\"\n\nWhich diff describes the NEXT evolutionary step from this genome?\nAll options are real steps from the SAME lineage. Only truncated summaries shown.\n\nA.\n  Change: \"EfficientNet keeps the efficient NAS-derived convolutional architecture lineage and image-classification niche of MnasNet b [text omitted]\"\n  Scope: 3 mutations, 3 novelties, 2 inherited\n\nB.\n  Change: \"GoogLeNet keeps NIN's global-average-pooled vision setting but replaces the mlpconv local micro-netw [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nC.\n  Change: \"Paper B replaces Paper A's manually engineered Inception efficiency heuristics with an RL-driven con [text omitted]\"\n  Scope: 3 mutations, 5 novelties, 1 inherited\n\nD.\n  Change: \"EfficientViT preserves EfficientNetV2's efficiency-first vision-backbone objective but replaces its [text omitted]\"\n  Scope: 2 mutations, 3 novelties, 1 inherited\n\nE.\n  Change: \"EfficientNetV2 speciates from EfficientNet by replacing fixed compound scaling around a searched bas [text omitted]\"\n  Scope: 5 mutations, 3 novelties, 1 inherited\n\nF.\n  Change: \"Paper B preserves the industrial defect-detection and localization agenda of Paper A but replaces it [text omitted]\"\n  Scope: 4 mutations, 3 novelties, 2 inherited\n\nPart 1: Select the correct diff (A-F)\n  Dynamics type: Mutation | Adaptive Radiation | Hybridization | Speciation | Niche Competition\n  Primary driver: mechanism | niche | observation | limitation\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line per field:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "diff_0",
+      "B": "diff_1",
+      "C": "diff_2",
+      "D": "diff_3",
+      "E": "diff_4",
+      "F": "diff_5"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "16.7%",
+      "subfield": "Deep Learning",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_diff_similarity",
+        "source": "same_lineage_summary_only",
+        "n_distractors": 5,
+        "same_dynamics": 3,
+        "same_driver": 3,
+        "similarity_min": 0.2363,
+        "similarity_avg": 0.3257,
+        "similarity_max": 0.4816
+      },
+      "capability": "Evolutionary Reasoning",
+      "original_task_type": "L2-4_genome_diff_matching_hard",
+      "display_title": "GenomeDiff Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity",
+    "diagnostic_gold": {
+      "dynamics": "Speciation",
+      "driver": "mechanism"
+    }
+  }
+]

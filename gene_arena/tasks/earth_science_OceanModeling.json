@@ -1,0 +1,228 @@
+{
+  "trace_id": "earth_science_OceanModeling",
+  "domain": "earth_science",
+  "direction": "AI Ocean Modeling",
+  "subfield": "AI-Driven Oceanography / Deep Learning for Ocean Forecasting",
+  "frontier_justification": "This direction remains a May 2026 frontier because data-driven ocean models now show credible seasonal-to-decadal skill, but operational climate-relevant use requires coupled ocean-atmosphere-sea-ice-biogeochemistry prediction with real-time assimilation. Marine heatwaves, ENSO variability, ecosystem dynamics, and carbon uptake depend on feedbacks beyond standalone ocean state forecasting.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "Deep learning for multi-year ENSO forecasts",
+      "authors": [
+        "Yoo-Geun Ham",
+        "Jeong-Hwan Kim",
+        "Jing-Jia Luo"
+      ],
+      "year": 2019,
+      "venue": "Nature (2019)",
+      "arxiv_id": "N/A",
+      "paper_type": "research",
+      "key_contribution": "Demonstrated that a CNN trained with transfer learning from climate simulations to observational reanalysis can produce skillful ENSO forecasts at lead times exceeding 18 months, significantly outperforming state-of-the-art dynamical forecast systems.",
+      "idea_genome": {
+        "problem_genome": "How to extend the lead time of El Nino-Southern Oscillation (ENSO) forecasts beyond the approximately one-year barrier that has limited both statistical and dynamical prediction systems for decades.",
+        "mechanism_genome": "Trains a convolutional neural network on historical CMIP5 climate model simulations using transfer learning, then fine-tunes on observational reanalysis data from 1871-1973, with sea surface temperature and ocean heat content maps as input to predict the Nino3.4 index.",
+        "observation_genome": "The CNN model achieves higher all-season correlation skill for the Nino3.4 index than leading dynamical forecast systems during the 1984-2017 validation period, and heat map analysis reveals the model uses physically plausible ENSO precursors.",
+        "limitation_genome": "The model predicts only a single scalar index (Nino3.4) rather than full spatiotemporal ocean fields; it does not capture 3D ocean dynamics, mesoscale features, or non-ENSO ocean variability."
+      }
+    },
+    {
+      "title": "Data-Driven Equation Discovery of Ocean Mesoscale Closures",
+      "authors": [
+        "Laure Zanna",
+        "Thomas Bolton"
+      ],
+      "year": 2020,
+      "venue": "Geophysical Research Letters (2020)",
+      "arxiv_id": "N/A",
+      "paper_type": "research",
+      "key_contribution": "Used machine learning equation discovery (relevance vector machines and CNNs) to derive interpretable, closed-form parameterizations of ocean mesoscale eddy momentum fluxes from data, which when implemented in a coarse ocean model improve its simulation statistics.",
+      "idea_genome": {
+        "problem_genome": "How to parameterize the effects of unresolved mesoscale eddies in coarse-resolution ocean models using data-driven methods that produce interpretable and physically consistent closure equations.",
+        "mechanism_genome": "Applies relevance vector machines for symbolic regression and CNNs to high-resolution ocean simulation data to discover closed-form algebraic expressions for subgrid eddy momentum fluxes as functions of the resolved velocity-gradient tensor.",
+        "observation_genome": "The discovered parameterizations embed conservation laws, are computationally efficient, and when implemented in an idealized ocean model improve the statistics of coarse-resolution simulations over standard closures.",
+        "limitation_genome": "The parameterizations are derived and tested in idealized ocean configurations; their stability and accuracy in realistic global ocean models with complex geometry, stratification, and forcing remain unverified."
+      }
+    },
+    {
+      "title": "Deep learning to infer eddy heat fluxes from sea surface height patterns of mesoscale turbulence",
+      "authors": [
+        "Tom M. George",
+        "Georgy E. Manucharyan",
+        "Andrew F. Thompson"
+      ],
+      "year": 2021,
+      "venue": "Nature Communications (2021)",
+      "arxiv_id": "N/A",
+      "paper_type": "research",
+      "key_contribution": "Showed that deep CNNs can infer subsurface eddy heat fluxes from sea surface height snapshots alone in simulations of baroclinic turbulence, providing a potential pathway to operationally monitor ocean heat transport using satellite altimetry.",
+      "idea_genome": {
+        "problem_genome": "How to estimate subsurface ocean eddy heat fluxes, which are critical for large-scale ocean heat transport but impossible to observe globally, from satellite-observable sea surface height patterns.",
+        "mechanism_genome": "Trains deep CNNs on simulations of quasigeostrophic baroclinic turbulence where paired SSH snapshots and subsurface eddy heat fluxes are available, learning to map spatial patterns in SSH to the corresponding heat flux fields.",
+        "observation_genome": "The CNN predicts up to 64% of eddy heat flux variance from SSH patterns alone, significantly outperforming conventional data-driven techniques and demonstrating that SSH snapshots encode substantial information about subsurface dynamics.",
+        "limitation_genome": "The results are validated only in idealized quasigeostrophic simulations; application to realistic ocean conditions with mixed dynamics, varying stratification, and observational noise from real altimetry data remains challenging."
+      }
+    },
+    {
+      "title": "XiHe: A Data-Driven Model for Global Ocean Eddy-Resolving Forecasting",
+      "authors": [
+        "Xiang Wang",
+        "Renzhi Wang",
+        "Ningzi Hu",
+        "Pinqiang Wang",
+        "Peng Huo",
+        "Guihua Wang",
+        "Huizan Wang",
+        "Senzhang Wang",
+        "Junxing Zhu",
+        "Jianbo Xu",
+        "Jun Yin",
+        "Senliang Bao",
+        "Ciqiang Luo",
+        "Ziqing Zu",
+        "Yi Han",
+        "Weimin Zhang",
+        "Kaijun Ren",
+        "Kefeng Deng",
+        "Junqiang Song"
+      ],
+      "year": 2024,
+      "venue": "arXiv (2024)",
+      "arxiv_id": "2402.02995",
+      "paper_type": "research",
+      "key_contribution": "Introduced XiHe, the first data-driven 1/12-degree resolution global ocean eddy-resolving forecasting model, trained on 25 years of GLORYS12 reanalysis data, achieving stronger performance than leading operational numerical ocean forecast systems while delivering 10-day forecasts in 0.35 seconds.",
+      "idea_genome": {
+        "problem_genome": "How to build a data-driven model capable of global ocean forecasting at eddy-resolving resolution (1/12 degree) that matches or exceeds the skill of expensive operational numerical ocean prediction systems.",
+        "mechanism_genome": "Trains a deep neural network on the Mercator Ocean GLORYS12 daily reanalysis product covering 25 years of global ocean states at 1/12-degree resolution, predicting temperature, salinity, sea surface height, and currents autoregressively.",
+        "observation_genome": "XiHe outperforms Mercator PSY4, GIOPS, BLUElinK, and FOAM operational systems across all tested variables, while accelerating forecast generation by thousands of times to 0.35 seconds for a 10-day forecast.",
+        "limitation_genome": "The model is trained purely on reanalysis data without data assimilation of real-time observations; air-sea interaction physics are not explicitly represented, and forecast skill degrades for longer lead times and extreme events."
+      }
+    },
+    {
+      "title": "Forecasting the eddying ocean with a deep neural network",
+      "authors": [
+        "Yingzhe Cui",
+        "Ruohan Wu",
+        "Xiangyu Zhang",
+        "Ziqi Zhu",
+        "Bo Liu",
+        "Jun Shi",
+        "Junshi Chen",
+        "Hailong Liu",
+        "Shenghui Zhou",
+        "Liang Su",
+        "Zhao Jing",
+        "Hong An",
+        "Lixin Wu"
+      ],
+      "year": 2025,
+      "venue": "Nature Communications (2025)",
+      "arxiv_id": "N/A",
+      "paper_type": "research",
+      "key_contribution": "Introduced WenHai, a physics-informed eddy-resolving global ocean forecast system that incorporates bulk formulae for air-sea interaction directly into the DNN architecture, outperforming both numerical and prior AI-based ocean forecast systems for temperature, salinity, SSH, and current forecasts up to 10 days.",
+      "idea_genome": {
+        "problem_genome": "How to build a data-driven global ocean forecast system that maintains mesoscale eddy variability and properly represents air-sea interactions, which purely data-driven approaches tend to smooth out.",
+        "mechanism_genome": "Incorporates bulk formulae governing momentum, heat, and freshwater fluxes at the air-sea interface directly into the DNN architecture, and exploits ocean dynamics knowledge in the network design to preserve mesoscale eddy variability during autoregressive forecasting.",
+        "observation_genome": "WenHai outperforms state-of-the-art eddy-resolving numerical and AI-based ocean forecast systems across temperature profile, salinity profile, SST, sea level anomaly, and near-surface current forecasts from 1-day to at least 10-day lead times.",
+        "limitation_genome": "The model does not perform data assimilation of real-time observations; biogeochemical and ecosystem variables are not predicted; extension to seasonal and longer timescales requires further development."
+      }
+    },
+    {
+      "title": "Data-driven global ocean modeling for seasonal to decadal prediction",
+      "authors": [
+        "Zijie Guo",
+        "Pumeng Lyu",
+        "Fenghua Ling",
+        "Lei Bai",
+        "Jing-Jia Luo",
+        "Niklas Boers",
+        "Toshio Yamagata",
+        "Takeshi Izumo",
+        "Sophie Cravatte",
+        "Antonietta Capotondi",
+        "Wanli Ouyang"
+      ],
+      "year": 2025,
+      "venue": "Science Advances (2025)",
+      "arxiv_id": "2405.15412",
+      "paper_type": "research",
+      "key_contribution": "Introduced ORCA-DL, a data-driven 3D global ocean model for seasonal to decadal prediction that accurately simulates 3D ocean dynamics with high physical consistency and outperforms state-of-the-art numerical models in capturing ENSO and upper ocean heat waves while stably emulating ocean dynamics at decadal timescales.",
+      "idea_genome": {
+        "problem_genome": "How to extend data-driven ocean modeling from short-range weather-scale forecasts to seasonal and decadal timescales while maintaining 3D physical consistency and capturing extreme ocean-climate events.",
+        "mechanism_genome": "Uses a transformer architecture that separately extracts signals of ocean variables and atmospheric forcing, trained on a large ensemble of CMIP6 climate model simulations to learn the long-timescale evolution of 3D global ocean dynamics.",
+        "observation_genome": "ORCA-DL outperforms state-of-the-art numerical models in predicting ENSO events and upper ocean heat waves, stably emulates ocean dynamics at decadal timescales with high physical consistency in temperature, salinity, and circulation patterns.",
+        "limitation_genome": "The model is trained on climate model simulations rather than observational reanalysis, which may introduce biases from the training models; coupled ocean-atmosphere interaction and biogeochemistry are not yet incorporated into a unified prediction system."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "Ham et al. (2019) showed that deep learning can predict large-scale ocean-climate phenomena (ENSO) using transfer learning from simulations. Zanna and Bolton (2020) represent a speciation event where the lineage diverges into an entirely different ecological niche: instead of predicting climate indices, they use ML to discover interpretable equations for ocean subgrid physics. The shared ancestor is data-driven ocean science, but the two species serve fundamentally different purposes -- one predicts future states, the other parameterizes unresolved processes for numerical models."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "George et al. (2021) mutates the data-driven ocean parameterization idea from equation discovery of momentum fluxes to deep learning inference of heat fluxes from observable surface fields. The core concept of using ML to bridge scales between resolved and unresolved ocean dynamics is preserved, but the mechanism mutates from symbolic regression on simulation data to CNN inference from surface patterns, and the target shifts from momentum to heat transport with the practical goal of enabling satellite-based monitoring."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "XiHe represents a dramatic adaptive radiation from ML-for-ocean-understanding into ML-for-operational-ocean-forecasting. While George et al. used CNNs to infer specific physical quantities in idealized settings, XiHe expands into the entirely new niche of global, eddy-resolving, multi-variable ocean prediction at operational quality. The approach radiates from scientific inference to a full forecasting system that competes with established numerical ocean prediction centers, trained on real reanalysis data at 1/12-degree resolution."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Hybridization",
+      "evolution_focus": "WenHai hybridizes the purely data-driven approach of XiHe with explicit ocean physics. While XiHe learns ocean dynamics entirely from data, WenHai incorporates bulk formulae for air-sea momentum, heat, and freshwater fluxes directly into the neural network architecture and uses ocean dynamics knowledge to guide the network design for preserving mesoscale eddies. This hybridization of deep learning with physics-based constraints yields a system that outperforms both purely numerical and purely data-driven predecessors."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "ORCA-DL radiates the physics-informed AI ocean modeling paradigm from WenHai's short-range (1-10 day) weather-scale forecasts into the entirely new temporal niche of seasonal-to-decadal prediction. While WenHai targets mesoscale eddy dynamics at daily resolution, ORCA-DL adapts the same data-driven ocean modeling approach to capture multi-year phenomena like ENSO cycles, decadal heat content changes, and long-range ocean circulation patterns — a fundamentally different prediction horizon requiring stable long-term integration that short-range models cannot address."
+    }
+  ],
+  "open_question": "ORCA-DL shows that data-driven models can produce stable 3D seasonal-to-decadal ocean predictions, but current systems are not yet coupled, observation-assimilating Earth-system models and do not jointly represent atmosphere, sea ice, and marine biogeochemistry feedbacks. What architecture would couple ocean, atmosphere, sea ice, and biogeochemistry with real-time data assimilation to forecast marine heatwaves, ENSO-scale variability, ecosystem shifts, and ocean carbon uptake under climate change?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in AI-Driven Oceanography / Deep Learning for Ocean Forecasting."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 6 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2025,
+  "dynamics_distribution": {
+    "Speciation": 1,
+    "Mutation": 1,
+    "Adaptive Radiation": 2,
+    "Hybridization": 1
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "Data-driven global ocean modeling for seasonal to decadal prediction",
+      "year": 2025,
+      "venue": "Science Advances (2025)",
+      "identifier": "2405.15412",
+      "unresolved_gap": "The model is trained on climate model simulations rather than observational reanalysis, which may introduce biases from the training models; coupled ocean-atmosphere interaction and biogeochemistry are not yet incorporated into a unified prediction system.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a limitation that remains unresolved at the endpoint of this lineage."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: active arena trace has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

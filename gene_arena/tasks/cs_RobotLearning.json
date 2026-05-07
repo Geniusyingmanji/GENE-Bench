@@ -1,0 +1,240 @@
+{
+  "trace_id": "cs_RobotLearning",
+  "domain": "cs",
+  "direction": "RobotLearning",
+  "subfield": "Robotics / Embodied AI",
+  "frontier_justification": "Vision-Language-Action (VLA) models are the 2025-2026 frontier in robotics. Physical Intelligence (π0, π0.5) and Google RT-X show that scaling internet data through VLM backbones enables generalist robot policies. Open challenges: real-time inference, contact-rich manipulation, and sim-to-real transfer.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+      "authors": [
+        "Michael Ahn",
+        "Anthony Brohan",
+        "Noah Brown",
+        "Yevgen Chebotar",
+        "Omar Cortes",
+        "Byron David",
+        "Chelsea Finn",
+        "Chuyuan Fu",
+        "Keerthana Gopalakrishnan",
+        "Karol Hausman",
+        "et al."
+      ],
+      "year": 2022,
+      "venue": "arXiv 2022 / CoRL 2022",
+      "arxiv_id": "2204.01691",
+      "paper_type": "research",
+      "key_contribution": "SayCan: grounds LLM high-level planning in robot affordances by multiplying LLM language scores with learned value functions for feasibility.",
+      "idea_genome": {
+        "problem_genome": "LLMs can plan but cannot execute in the physical world; robot skills must be grounded in real-world affordances and feasibility.",
+        "mechanism_genome": "LLM proposes candidate actions; per-skill value function evaluates affordance probability; select action maximizing product of LLM score × value.",
+        "observation_genome": "SayCan achieves 74% task success on long-horizon mobile manipulation; LLM grounding in robot capabilities enables multi-step planning.",
+        "limitation_genome": "Each skill requires separate value function; no end-to-end training; requires pre-defined skill library; no visual language grounding."
+      }
+    },
+    {
+      "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+      "authors": [
+        "Anthony Brohan",
+        "Noah Brown",
+        "Justice Carbajal",
+        "Yevgen Chebotar",
+        "Joseph Dabis",
+        "Chelsea Finn",
+        "Keerthana Gopalakrishnan",
+        "Karol Hausman",
+        "Alexander Herzog",
+        "Jasmine Hsu",
+        "et al."
+      ],
+      "year": 2022,
+      "venue": "arXiv 2022 / RSS 2023",
+      "arxiv_id": "2212.06817",
+      "paper_type": "research",
+      "key_contribution": "RT-1: Transformer-based robot policy trained on 130K demonstrations across 700+ tasks in a fleet of real robots; 97% success on trained tasks.",
+      "idea_genome": {
+        "problem_genome": "Skill libraries are hard to scale; need a single large model that can handle diverse tasks without task-specific engineering.",
+        "mechanism_genome": "EfficientNet visual encoder + TokenLearner + Transformer; text instructions via FiLM conditioning; action tokenization for discrete control.",
+        "observation_genome": "RT-1 achieves 97% on 700+ tasks; 25% generalization to new tasks; 13× better than baseline; real-time 3Hz inference.",
+        "limitation_genome": "No vision-language pretraining; limited to the training distribution of tasks and objects; cannot leverage internet-scale knowledge."
+      }
+    },
+    {
+      "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+      "authors": [
+        "Anthony Brohan",
+        "Noah Brown",
+        "Justice Carbajal",
+        "Yevgen Chebotar",
+        "Xi Chen",
+        "Krzysztof Choromanski",
+        "Tianli Ding",
+        "Danny Driess",
+        "Avinava Dubey",
+        "Chelsea Finn",
+        "et al."
+      ],
+      "year": 2023,
+      "venue": "arXiv 2023 / CoRL 2023",
+      "arxiv_id": "2307.15818",
+      "paper_type": "research",
+      "key_contribution": "RT-2: fine-tune a large VLM (PaLI-X 55B) on robot data; robot actions as text tokens; transfers web knowledge to physical manipulation.",
+      "idea_genome": {
+        "problem_genome": "RT-1 trained only on robot data; cannot generalize to novel objects/concepts not seen in the 130K robot demonstrations.",
+        "mechanism_genome": "Tokenize robot actions as text strings; jointly fine-tune VLM (PaLI-X) on web data + robot demonstrations; actions generated as next-token prediction.",
+        "observation_genome": "RT-2 achieves emergent semantic generalization: recognizes novel objects, follows abstract instructions; 2× better generalization than RT-1.",
+        "limitation_genome": "55B VLM parameters expensive for real-time inference; 1-3 Hz control frequency; still requires abundant robot demonstration data."
+      }
+    },
+    {
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "authors": [
+        "Moo Jin Kim",
+        "Karl Pertsch",
+        "Siddharth Karamcheti",
+        "Ted Xiao",
+        "Ashwin Balakrishna",
+        "Suraj Nair",
+        "Rafael Rafailov",
+        "Ethan Foster",
+        "Grace Lim",
+        "Pannag Sanketi",
+        "et al."
+      ],
+      "year": 2024,
+      "venue": "arXiv 2024 / CoRL 2024",
+      "arxiv_id": "2406.09246",
+      "paper_type": "research",
+      "key_contribution": "OpenVLA: 7B parameter open-source VLA based on Prismatic VLM; matches RT-2 performance with 7x fewer parameters; fully open-source training pipeline.",
+      "idea_genome": {
+        "problem_genome": "RT-2's 55B parameters are inaccessible to the research community; no open-source VLA with reproducible training pipeline.",
+        "mechanism_genome": "Prismatic VLM (7B) with DINOv2+SigLIP visual encoder; action discretization to 256 bins; fine-tuned on Open-X-Embodiment dataset.",
+        "observation_genome": "OpenVLA matches or exceeds RT-2-X on 29 tasks; 7B parameters enables deployment on single GPU; enables broader VLA research.",
+        "limitation_genome": "Action discretization limits precision for continuous control; 6.4Hz inference; no contact-rich or dexterous manipulation; single arm only."
+      }
+    },
+    {
+      "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+      "authors": [
+        "Kevin Black",
+        "Noah Brown",
+        "Danny Driess",
+        "Adnan Esmail",
+        "Michael Equi",
+        "Chelsea Finn",
+        "Niccolo Fusai",
+        "Lachy Groom",
+        "Karol Hausman",
+        "Brian Ichter",
+        "et al."
+      ],
+      "year": 2024,
+      "venue": "arXiv 2024",
+      "arxiv_id": "2410.24164",
+      "paper_type": "research",
+      "key_contribution": "π0 (pi-zero): VLM backbone + flow matching action head replaces discrete tokenization; enables 50Hz continuous control; dexterous bimanual manipulation.",
+      "idea_genome": {
+        "problem_genome": "Discrete action tokenization (RT-2, OpenVLA) limits precision; 6Hz control too slow for dexterous manipulation; cannot model multi-modal action distributions.",
+        "mechanism_genome": "Pre-trained VLM (PaliGemma 3B) + continuous flow matching action head; denoises action trajectory chunk from Gaussian noise; 50Hz inference.",
+        "observation_genome": "π0 succeeds on contact-rich tasks (folding laundry, assembling boxes); 50Hz control enables dexterity; significantly outperforms prior VLAs on manipulation.",
+        "limitation_genome": "Flow matching requires multiple denoising steps (latency at test time); large compute for training; limited to Physical Intelligence's hardware configuration."
+      }
+    },
+    {
+      "title": "RoboAlign: Learning Test-Time Reasoning for Language-Action Alignment in Vision Language Action Models",
+      "authors": [
+        "Dongyoung Kim",
+        "Sumin Park",
+        "Woomin Song",
+        "Seungku Kim",
+        "Taeyoung Kim",
+        "Huiwon Jang",
+        "Jinwoo Shin",
+        "Jaehyung Kim",
+        "Younggyo Seo"
+      ],
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "arxiv_id": "2603.21341",
+      "paper_type": "research",
+      "key_contribution": "Applies reinforcement learning at test time to improve VLA action accuracy; trains a reasoning policy that aligns language instructions with action outputs for π₀-style VLA models; achieves 17.5%, 18.9%, and 106.6% gains over SFT baselines on LIBERO, CALVIN, and real-world environments using <1% additional RL training data.",
+      "idea_genome": {
+        "problem_genome": "π₀'s flow matching produces continuous actions but the alignment between language instructions and action outputs is imprecise; supervised fine-tuning approaches yield inconsistent results for language-action alignment.",
+        "mechanism_genome": "Sample action tokens through natural language reasoning; refine with reinforcement learning at test time using less than 1% additional training data beyond SFT; bridges gap between language representations and low-level robotic commands.",
+        "observation_genome": "RoboAlign achieves 17.5%, 18.9%, and 106.6% improvements over SFT baselines on LIBERO, CALVIN, and real-world environments respectively.",
+        "limitation_genome": "RL-based alignment reward requires privileged state information (ground-truth task success) unavailable in open-world deployment; cannot derive alignment signal purely from visual observations."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "RT-1 internalizes SayCan's modular planning+skills into a single transformer policy; eliminates separate skill library by learning from 130K demonstrations end-to-end."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "RT-2 replaces RT-1's task-specific visual encoder with a 55B VLM backbone; actions tokenized as text; transfers internet-scale knowledge to robot control."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "OpenVLA radiates RT-2's VLA paradigm to the open-source research community with 7B parameters; same VLM+action-tokenization approach but accessible and reproducible."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "π0 replaces discrete action tokenization with continuous flow matching; fundamentally new action representation paradigm enabling high-frequency dexterous control."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "RoboAlign adds RL-based test-time reasoning on top of π₀'s flow-matching VLA; same continuous action framework, adds alignment-focused RL to bridge language-action gap."
+    }
+  ],
+  "open_question": "RoboAlign improves VLA alignment via test-time RL but the reward signal requires privileged state information unavailable in open-world deployment. What mechanism would enable self-supervised VLA alignment — deriving alignment rewards purely from visual observations without ground-truth state access?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in Robotics / Embodied AI."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 6 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2026,
+  "dynamics_distribution": {
+    "Mutation": 3,
+    "Adaptive Radiation": 1,
+    "Speciation": 1
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "RoboAlign: Learning Test-Time Reasoning for Language-Action Alignment in Vision Language Action Models",
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "identifier": "2603.21341",
+      "unresolved_gap": "RL-based alignment reward requires privileged state information (ground-truth task success) unavailable in open-world deployment; cannot derive alignment signal purely from visual observations.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a limitation that remains unresolved at the endpoint of this lineage."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: active arena trace has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

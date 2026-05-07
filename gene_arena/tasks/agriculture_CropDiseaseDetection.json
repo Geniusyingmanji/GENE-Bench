@@ -1,0 +1,202 @@
+{
+  "trace_id": "agriculture_CropDiseaseDetection",
+  "domain": "agriculture",
+  "direction": "CropDiseaseDetection",
+  "subfield": "Computer Vision / Plant Pathology",
+  "frontier_justification": "AI-based crop disease detection has evolved from lab-controlled CNN classifiers to vision-language foundation models capable of zero-shot diagnosis in field conditions. The 2025 frontier integrates multimodal reasoning with domain-specific pre-training, addressing the long-standing lab-to-field generalization gap.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "Deep Neural Networks Based Recognition of Plant Diseases by Leaf Image Classification",
+      "authors": [
+        "Srdjan Sladojevic",
+        "Marko Arsenovic",
+        "Andras Anderla",
+        "Dubravko Culibrk",
+        "Darko Stefanovic"
+      ],
+      "year": 2016,
+      "venue": "Computational Intelligence and Neuroscience",
+      "arxiv_id": null,
+      "paper_type": "research",
+      "key_contribution": "Demonstrated that deep CNNs trained on leaf images can automatically recognize 13 plant disease types, establishing the feasibility of DL-based plant disease classification.",
+      "idea_genome": {
+        "problem_genome": "Manual visual inspection of plant diseases is slow, subjective, and requires expert knowledge that is unavailable in many agricultural regions.",
+        "mechanism_genome": "Fine-tune a deep CNN (CaffeNet architecture) on augmented leaf image datasets; use transfer learning from ImageNet to overcome limited agricultural training data.",
+        "observation_genome": "Achieved 96.3% average accuracy across 13 disease classes; showed that deep architectures outperform handcrafted feature methods (color histograms, SIFT).",
+        "limitation_genome": "Trained and tested on controlled single-leaf images with uniform backgrounds; no evaluation on field images with complex backgrounds, occlusion, or multiple diseases."
+      }
+    },
+    {
+      "title": "Using Deep Learning for Image-Based Plant Disease Detection",
+      "authors": [
+        "Sharada Prasanna Mohanty",
+        "David P. Hughes",
+        "Marcel Salathe"
+      ],
+      "year": 2016,
+      "venue": "Frontiers in Plant Science",
+      "arxiv_id": "1604.03169",
+      "paper_type": "research",
+      "key_contribution": "Introduced the PlantVillage benchmark dataset of 54,306 images across 26 diseases and demonstrated 99.35% classification accuracy using GoogLeNet and AlexNet architectures.",
+      "idea_genome": {
+        "problem_genome": "No large-scale standardized benchmark exists for plant disease detection; prior works use small private datasets making comparison impossible.",
+        "mechanism_genome": "Curate a public dataset (PlantVillage) of 54,306 controlled images spanning 14 crop species and 26 diseases; train GoogLeNet and AlexNet with transfer learning from ImageNet.",
+        "observation_genome": "GoogLeNet achieves 99.35% top-1 accuracy on held-out test set; transfer learning dramatically reduces data requirements compared to training from scratch.",
+        "limitation_genome": "Dataset contains only lab-controlled images with homogeneous backgrounds; models trained on PlantVillage fail catastrophically on real-world field images with varying lighting, angles, and backgrounds."
+      }
+    },
+    {
+      "title": "PlantDoc: A Dataset for Visual Plant Disease Detection",
+      "authors": [
+        "Davinder Singh",
+        "Naman Jain",
+        "Pranjali Jain",
+        "Pratik Kayal",
+        "Sudhakar Kumawat",
+        "Nipun Batra"
+      ],
+      "year": 2020,
+      "venue": "ACM IKDD CoDS-COMAD 2020",
+      "arxiv_id": "1911.10317",
+      "paper_type": "research",
+      "key_contribution": "Created the first real-world plant disease dataset (PlantDoc) with internet-scraped images under uncontrolled conditions, exposing the lab-to-field generalization gap.",
+      "idea_genome": {
+        "problem_genome": "Models trained on PlantVillage (lab images) suffer dramatic accuracy drops when deployed in real agricultural settings with diverse backgrounds and imaging conditions.",
+        "mechanism_genome": "Curate 2,598 images from the internet spanning 13 plant species and 17 disease classes under real-world conditions; benchmark with VGG16, InceptionV3, and InceptionResNetV2.",
+        "observation_genome": "Models trained jointly on PlantVillage + PlantDoc improve real-world accuracy by up to 31%; shows significant domain shift between lab and field images.",
+        "limitation_genome": "Dataset is still relatively small (2,598 images); does not include detection/localization annotations; limited to single disease per image without severity assessment."
+      }
+    },
+    {
+      "title": "Explainable Vision Transformer Enabled Convolutional Neural Network for Plant Disease Identification: PlantXViT",
+      "authors": [
+        "Poornima Singh Thakur",
+        "Pritee Khanna",
+        "Tanuja Sheorey",
+        "Aparajita Ojha"
+      ],
+      "year": 2023,
+      "venue": "Ecological Informatics",
+      "arxiv_id": "2207.07919",
+      "paper_type": "research",
+      "key_contribution": "Combined Vision Transformer self-attention with CNN local features in a lightweight 0.8M parameter model achieving strong accuracy on field images with Grad-CAM explainability.",
+      "idea_genome": {
+        "problem_genome": "Pure CNNs capture local textures but miss global context of disease patterns; existing ViT models are too large for IoT-based agricultural edge deployment.",
+        "mechanism_genome": "Hybrid architecture: initial VGG16 blocks for local feature extraction, followed by an inception block and 4 transformer encoder stacks for global attention; only 0.8M parameters.",
+        "observation_genome": "Achieves 98.33% on Rice, 93.55% on Apple, 92.59% on Maize datasets under field conditions; outperforms 5 SOTA methods; Grad-CAM validates focus on disease regions.",
+        "limitation_genome": "Evaluated on single-crop datasets independently; no cross-crop transfer learning explored; explainability is post-hoc and does not provide textual disease descriptions."
+      }
+    },
+    {
+      "title": "Plant Disease Classification in the Wild Using Vision Transformers and Mixture of Experts",
+      "authors": [
+        "Zafar Salman",
+        "Abdullah Muhammad",
+        "Dongil Han"
+      ],
+      "year": 2025,
+      "venue": "Frontiers in Plant Science",
+      "arxiv_id": null,
+      "paper_type": "research",
+      "key_contribution": "Introduced Mixture-of-Experts architecture with ViT backbone for robust plant disease classification across both controlled and in-the-wild conditions, achieving strong generalization.",
+      "idea_genome": {
+        "problem_genome": "Single-expert models trained on controlled datasets fail to generalize to diverse real-world conditions; the distribution shift between lab and field remains the critical bottleneck.",
+        "mechanism_genome": "ViT backbone extracts patch-level features which are normalized and routed through a Mixture-of-Experts module where a gating network assigns weights to multiple expert classifiers, each specializing in different visual conditions.",
+        "observation_genome": "Achieves SOTA on both PlantVillage (controlled) and PlantDoc (wild) simultaneously; MoE routing learns to activate different experts for lab vs. field conditions.",
+        "limitation_genome": "Still relies on pre-defined disease categories; cannot identify novel diseases or provide natural language explanations; limited to image-only inputs without environmental context."
+      }
+    },
+    {
+      "title": "A Vision-Language Foundation Model for Leaf Disease Identification",
+      "authors": [
+        "Khang Nguyen Quoc",
+        "Lan Le Thi Thu",
+        "Luyl-Da Quach"
+      ],
+      "year": 2025,
+      "venue": "arXiv",
+      "arxiv_id": "2505.07019",
+      "paper_type": "research",
+      "key_contribution": "Proposed SCOLD, a vision-language foundation model pre-trained on 186K image-caption pairs aligned with 97 plant disease concepts, enabling zero-shot and few-shot disease identification with textual explanations.",
+      "idea_genome": {
+        "problem_genome": "Existing plant disease models are closed-set classifiers that cannot handle novel diseases, provide textual explanations, or leverage symptom descriptions for reasoning.",
+        "mechanism_genome": "Pre-train a vision-language model (SCOLD) using soft-target contrastive learning on 186K plant leaf image-caption pairs spanning 97 disease concepts; enable zero-shot classification via text-image alignment.",
+        "observation_genome": "Outperforms OpenAI CLIP-L, BioCLIP, and SigLIP2 on zero-shot classification, few-shot learning, and image-text retrieval benchmarks for plant disease identification.",
+        "limitation_genome": "Limited to leaf-level disease identification; does not integrate temporal progression, environmental factors, or management recommendations; caption quality depends on curation."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "Scales up the same CNN-based approach with a much larger public benchmark dataset (PlantVillage); same architectural paradigm (transfer learning from ImageNet) but establishes community-wide reproducible evaluation."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Niche Competition",
+      "evolution_focus": "Directly challenges PlantVillage's lab-controlled setting by creating a competing real-world benchmark; exposes the generalization failure and redefines what success means for the field."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Hybridization",
+      "evolution_focus": "Combines CNN local feature extraction (from early CNN papers) with Vision Transformer global attention mechanisms; hybrid architecture addresses both the texture sensitivity and global context requirements exposed by field-condition datasets."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "Extends the ViT-CNN hybrid paradigm into a multi-expert system where specialized sub-networks handle different visual conditions; diversifies the model capacity to cover both controlled and wild domains simultaneously."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "Fundamentally new paradigm shift from closed-set classifiers to open-vocabulary vision-language foundation models; replaces discrete class labels with continuous semantic space enabling zero-shot generalization to unseen diseases."
+    }
+  ],
+  "open_question": "SCOLD enables zero-shot disease identification but operates on single static leaf images without temporal, environmental, or treatment context. How can vision-language foundation models be extended to incorporate multi-temporal progression data, environmental sensors, and treatment outcome feedback for interactive disease management advisory systems?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in Computer Vision / Plant Pathology."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 6 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2025,
+  "dynamics_distribution": {
+    "Mutation": 1,
+    "Niche Competition": 1,
+    "Hybridization": 1,
+    "Adaptive Radiation": 1,
+    "Speciation": 1
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "A Vision-Language Foundation Model for Leaf Disease Identification",
+      "year": 2025,
+      "venue": "arXiv",
+      "identifier": "2505.07019",
+      "unresolved_gap": "Limited to leaf-level disease identification; does not integrate temporal progression, environmental factors, or management recommendations; caption quality depends on curation.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a limitation that remains unresolved at the endpoint of this lineage."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: task-pool trace excluded from the current main arena configuration has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

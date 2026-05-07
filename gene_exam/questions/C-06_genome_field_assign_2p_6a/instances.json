@@ -1,0 +1,1240 @@
+[
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_000",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "2 consecutive papers (P1=predecessor, P2=successor), each contributed 3 genome fields (mechanism, niche, limitation). All 6 genome fields shuffled (types not labeled):\n\n  A1: \"It analyzes the generalized magnetic field \\(\\vec{\\mathcal{B}} = \\vec{B} + \\nabla\\times((c/\\omega_{pe})^2\\mu_0\\vec{j})\\) and proves in 3D that this field is Lie-dragged by an evolution velocity even when ordinary magnetic field lines reconnect.\"\n  A2: \"The paper addresses diagnosing the plasma parameters and source morphology of low-dI/dt copper X-pinch soft x-ray emitters when detector nonlinearity complicates standard interpretation.\"\n  A3: \"It characterizes AXUV-HS5 photodiode nonlinear response with pulsed-laser calibration and then estimates plasma density, size, temperature, and duration by combining charge-conserving soft x-ray measurements with a spherical emission model and the Bennett relation.\"\n  A4: \"The paper is limited by its idealized assumption that electron inertia is the only non-ideal effect, leaving realistic competition with resistivity and other dissipative processes largely outside the formal treatment.\"\n  A5: \"The analysis relies on simplified assumptions including spherical symmetry, Bennett equilibrium, and indirect inversion from nonlinear detector data on a single low-dI/dt copper-wire X-pinch platform.\"\n  A6: \"The paper addresses magnetic reconnection in plasmas when electron inertia is the sole non-ideal effect, especially in fully three-dimensional systems.\"\n\nAssign each genome field to its paper AND identify its type (mechanism/niche/limitation).\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": {},
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A2": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A4": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "niche"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~0%",
+      "subfield": "physics.plasm-ph",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L1-14_assign_2papers_6atoms",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_001",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "2 consecutive papers (P1=predecessor, P2=successor), each contributed 3 genome fields (mechanism, niche, limitation). All 6 genome fields shuffled (types not labeled):\n\n  A1: \"The authors jointly analyze variations in 10 nucleosynthetic isotope anomalies across meteorite and planetary parent bodies and test whether linear extensions of the non-carbonaceous isotopic array in pairwise anomaly space intersect the bulk silicate Earth within 1 standard deviation.\"\n  A2: \"The study relies on isotopic extrapolation and inferred endmember structure rather than direct samples of Earth's full precursor population or of Mercury and Venus, leaving the proposed inner Solar System gradient indirectly constrained.\"\n  A3: \"The study is constrained to one specific testbed and a fine-tuning-based deployment of a pre-trained model, so its generalization to other hardware platforms, environments, and larger-scale D-MIMO settings remains unproven.\"\n  A4: \"A pre-trained GNN precoder is fine-tuned on measured CSI from the Techtile D-MIMO platform with hardware reciprocity calibration and then evaluated in interpolation, extrapolation, and end-to-end over-the-air settings.\"\n  A5: \"Real-world validation of AI-based precoding for distributed MIMO downlink transmission on a hardware testbed for single-user and multi-user scenarios.\"\n  A6: \"This paper addresses the origin of Earth's building materials by testing whether the bulk silicate Earth contains significant outer Solar System carbonaceous material or formed solely from inner Solar System non-carbonaceous sources.\"\n\nAssign each genome field to its paper AND identify its type (mechanism/niche/limitation).\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": {},
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A2": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A3": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A4": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A5": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A6": {
+          "paper": "P1",
+          "type": "niche"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~0%",
+      "subfield": "astro-ph.EP",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L1-14_assign_2papers_6atoms",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_002",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "2 consecutive papers (P1=predecessor, P2=successor), each contributed 3 genome fields (mechanism, niche, limitation). All 6 genome fields shuffled (types not labeled):\n\n  A1: \"The work stops at proposing optimization strategies and foundational parameter extraction rather than demonstrating robust, selective, permanent internal writing across a broad set of semiconductor devices.\"\n  A2: \"Designing quantum LDPC hypergraph product codes with improved logical error rates, qubit overhead, and hardware-friendly structure for trapped-ion QCCD implementations.\"\n  A3: \"It experimentally and analytically characterizes nonlinear pulse propagation across multiple semiconductors, extracts effective high-intensity nonlinear parameters and their temporal scaling laws, and proposes temporal-spectral pulse shaping to improve internal energy deposition.\"\n  A4: \"The gains come with larger block lengths and the study is confined to cyclic-code-based HGP families rather than more general quantum LDPC constructions.\"\n  A5: \"The paper restricts hypergraph product constructions to products involving cyclic codes, performs exhaustive search over C2 and CxR families under these global symmetries, and exploits the resulting cyclic structure to build a constant-depth planar syndrome-extraction layout.\"\n  A6: \"The paper addresses how ultrashort laser pulses propagate and deposit energy inside bulk semiconductors for in-volume laser writing and internal material modification.\"\n\nAssign each genome field to its paper AND identify its type (mechanism/niche/limitation).\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": {},
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A4": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A5": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A6": {
+          "paper": "P1",
+          "type": "niche"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~0%",
+      "subfield": "physics.optics",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L1-14_assign_2papers_6atoms",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_003",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "2 consecutive papers (P1=predecessor, P2=successor), each contributed 3 genome fields (mechanism, niche, limitation). All 6 genome fields shuffled (types not labeled):\n\n  A1: \"It develops proof-theoretically tame logical systems and general proof-mining metatheorems, plus an intensional treatment of infinite unions and a transfer principle for convergence modes, to formalize probabilistic reasoning and extract uniform computational bounds.\"\n  A2: \"The paper mainly serves as a curated update table and does not introduce a new general construction method or prove broad new theoretical bounds.\"\n  A3: \"The framework is mainly foundational and metatheoretic, so its practical scope is limited to probabilistic arguments that can be encoded within the proposed tame logical systems and transfer principles.\"\n  A4: \"It extends the existing survey table by collecting, verifying, and organizing graph constructions and best-known lower-bound examples reported since the 2013 Miller and Siran survey.\"\n  A5: \"The paper addresses how to extract effective quantitative bounds from seemingly non-constructive proofs in probability theory, including results involving algebras of sets, probability contents, Lebesgue integration, sigma-algebras, and convergence of random variables.\"\n  A6: \"The paper addresses the degree-diameter problem by compiling updated records of large undirected graphs for specified maximum degree and diameter values.\"\n\nAssign each genome field to its paper AND identify its type (mechanism/niche/limitation).\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": {},
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A4": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "niche"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~0%",
+      "subfield": "math.LO",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L1-14_assign_2papers_6atoms",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_004",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "2 consecutive papers (P1=predecessor, P2=successor), each contributed 3 genome fields (mechanism, niche, limitation). All 6 genome fields shuffled (types not labeled):\n\n  A1: \"The paper derives pricing formulas that use Black-76 where applicable and reformulates index option valuation in a way that remains internally consistent across CDS-related instruments without special handling of default-triggered armageddon cases.\"\n  A2: \"The work is primarily a pricing exposition and formula derivation, offering limited empirical validation or evidence on market calibration and hedging performance.\"\n  A3: \"This paper studies how acceptable tax rates for reducing inequality in Japan changed during and after COVID-19, with a focus on the role of trust in government.\"\n  A4: \"Using Japanese survey data, the authors compare pre-pandemic and post-pandemic attitudes toward redistribution and analyze how these attitudes vary with institutional trust and income level.\"\n  A5: \"Valuation and consistency analysis of single-name and index CDS options, including upfront-protection structures, recovery options, and recovery swaps.\"\n  A6: \"The study is limited by its reliance on Japanese attitudinal data, which may not identify causal mechanisms cleanly or generalize to other countries and institutional settings.\"\n\nAssign each genome field to its paper AND identify its type (mechanism/niche/limitation).\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": {},
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A5": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A6": {
+          "paper": "P1",
+          "type": "limitation"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~0%",
+      "subfield": "econ.GN",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L1-14_assign_2papers_6atoms",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_005",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "2 consecutive papers (P1=predecessor, P2=successor), each contributed 3 genome fields (mechanism, niche, limitation). All 6 genome fields shuffled (types not labeled):\n\n  A1: \"It extends ASAFind into ASAFind 2.0 by adding optional PPC prediction, compatibility with SignalP 5.0 and TargetP 2.0 outputs, and a Python-based workflow for generating and applying custom scoring matrices with simplified score cut-offs.\"\n  A2: \"This paper addresses the problem of explaining why cancer cells and other organisms adopt aerobic glycolysis or overflow metabolism instead of oxidative phosphorylation under oxygen-replete conditions.\"\n  A3: \"Because this is a conceptual review, it does not provide new experimental data or a validated quantitative model that decisively tests the proposed framework against competing explanations of the Warburg effect.\"\n  A4: \"The paper addresses automated prediction of intracellular targeting, especially plastid and periplastidic compartment (PPC) proteins, in diatoms and other algae with complex red-algal-derived plastids.\"\n  A5: \"A main limitation is that the method remains dependent on organism-group-specific scoring matrices and computational predictions, which may constrain generalization and still require experimental validation.\"\n  A6: \"The paper synthesizes evidence from cancer biology, normal mammalian physiology, and microbial metabolism to propose a resource-allocation and cost-benefit framework, potentially coupled with dynamical systems modeling, for analyzing metabolic strategy choice.\"\n\nAssign each genome field to its paper AND identify its type (mechanism/niche/limitation).\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": {},
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A3": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "mechanism"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~0%",
+      "subfield": "q-bio.SC",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L1-14_assign_2papers_6atoms",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_006",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "2 consecutive papers (P1=predecessor, P2=successor), each contributed 3 genome fields (mechanism, niche, limitation). All 6 genome fields shuffled (types not labeled):\n\n  A1: \"This paper addresses how narrow Na I D absorption in Type Ia supernova spectra relates to supernova intrinsic properties, host-galaxy environment, and intervening material.\"\n  A2: \"The authors analyze a large SN Ia sample by comparing sodium absorption strengths with photometric, spectroscopic, and environmental variables and then apply clustering to identify distinct supernova populations.\"\n  A3: \"As a survey, the paper does not introduce or experimentally validate a new reinforcement learning method, dataset, or benchmark for genomics.\"\n  A4: \"It surveys and synthesizes prior studies on reinforcement learning in genomics, organizing their methods, strengths, limitations, and future research directions around reward design, hybrid ML integration, and new application areas.\"\n  A5: \"This paper addresses the emerging niche of applying reinforcement learning to genomics tasks such as gene regulatory network inference, genome assembly, and sequence alignment.\"\n  A6: \"The study is primarily correlational and therefore cannot directly prove that asymmetric radiation and viewing-angle effects are the physical cause of the observed population differences.\"\n\nAssign each genome field to its paper AND identify its type (mechanism/niche/limitation).\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": {},
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "limitation"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~0%",
+      "subfield": "q-bio.GN",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L1-14_assign_2papers_6atoms",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "niche"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_007",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "2 consecutive papers (P1=predecessor, P2=successor), each contributed 3 genome fields (mechanism, niche, limitation). All 6 genome fields shuffled (types not labeled):\n\n  A1: \"The work is primarily theoretical and illustrative, relying on literature-based stochastic clock variance examples rather than broad empirical validation on real investment data.\"\n  A2: \"A main limitation is that GAER is presented as a conceptual diagnostic illustrated on a public global equity snapshot rather than validated through extensive out-of-sample tests linking the diagnostic to realized portfolio robustness or market behavior.\"\n  A3: \"The paper analyzes Kelly-rule growth optimality by modeling returns with a stochastic clock and comparing the resulting average growth rate and ruin thresholds to less aggressive leverage choices.\"\n  A4: \"The paper addresses how to diagnose where adaptive market efficiency is informationally feasible across global equity markets under differing institutional quality and geopolitical centrality so that robust portfolio construction methods are only applied in suitable domains.\"\n  A5: \"Long-term portfolio sizing under time-changed return dynamics in a general semimartingale setting.\"\n  A6: \"It introduces the Geopolitical-Adaptive Efficiency Ratio (GAER), a descriptive cross-sectional indicator that measures how much adaptive-efficiency-supporting economic and institutional mass is concentrated in institutionally enforced and geopolitically central assets.\"\n\nAssign each genome field to its paper AND identify its type (mechanism/niche/limitation).\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": {},
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A2": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A3": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A5": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A6": {
+          "paper": "P1",
+          "type": "mechanism"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~0%",
+      "subfield": "q-fin.PM",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L1-14_assign_2papers_6atoms",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_008",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "2 consecutive papers (P1=predecessor, P2=successor), each contributed 3 genome fields (mechanism, niche, limitation). All 6 genome fields shuffled (types not labeled):\n\n  A1: \"It uses number-theoretic and structural analysis of finite abelian groups and their automorphism counts to derive necessary constraints on any rational value represented by |Aut(G)|/|G|.\"\n  A2: \"The paper provides only negative necessary conditions and does not give a full characterization or constructive description of all rational numbers realizable as |Aut(G)|/|G|.\"\n  A3: \"It analyzes the normalized logarithm of the Laplacian determinant under Benjamini-Schramm-type local convergence while controlling degeneration through a vanishing normalized sum of reciprocals of lengths of very short simple closed geodesics.\"\n  A4: \"The paper studies asymptotic behavior of Laplacian determinants for sequences of compact hyperbolic surfaces with growing volume that locally converge to a random rooted hyperbolic surface.\"\n  A5: \"The result requires a restrictive thin-part assumption on short geodesics and does not cover sequences where short closed geodesics contribute non-negligibly or where convergence fails to be local weak convergence.\"\n  A6: \"The paper studies which positive rational numbers can occur as the ratio of the automorphism-group size to the group size for finite abelian groups.\"\n\nAssign each genome field to its paper AND identify its type (mechanism/niche/limitation).\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": {},
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "niche"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~0%",
+      "subfield": "math.SP",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L1-14_assign_2papers_6atoms",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_009",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "2 consecutive papers (P1=predecessor, P2=successor), each contributed 3 genome fields (mechanism, niche, limitation). All 6 genome fields shuffled (types not labeled):\n\n  A1: \"The paper addresses how to unify global band-topology invariants and local far-field topological charges in photonic systems within a single physically interpretable framework.\"\n  A2: \"It constructs a symmetry-representation-based real-space Hamiltonian that treats the electric field as a vector in near and far fields, can deform between tight-binding and long-range photonic limits, and independently tunes symmetry-resolved mode energies at high-symmetry Brillouin-zone points.\"\n  A3: \"The work appears primarily theoretical and abstract-level, leaving open how broadly and robustly the framework performs under experimental imperfections, material losses, and full-wave validation in concrete devices.\"\n  A4: \"The study is limited by its focus on idealized benchmark geometries and modeled parameter scans rather than validation on complex experimental targets or direct comparison to measured SAXS data.\"\n  A5: \"This paper addresses how Doppler-induced spectral broadening in laser-heated plasmas alters temporal coherence and thereby distorts small-angle X-ray scattering signals used to infer density structures such as steps and gratings.\"\n  A6: \"The authors develop an analytical and numerical formalism that folds Doppler-broadened XFEL spectra into SAXS coherence calculations and apply it to benchmark single-step and periodic-grating geometries to estimate intensity reduction, Bragg-peak suppression, and peak broadening.\"\n\nAssign each genome field to its paper AND identify its type (mechanism/niche/limitation).\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": {},
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A3": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A6": {
+          "paper": "P1",
+          "type": "mechanism"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~0%",
+      "subfield": "physics.plasm-ph",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L1-14_assign_2papers_6atoms",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_900",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"It uses a one-class kernel support estimation method that maps data into a reproducing kernel feature space and solves a regularized convex optimization problem to find a decision boundary enclosing most observations while permitting a specified fraction to lie outside as outliers.\"\n  Niche: \"The paper targets unsupervised anomaly or novelty detection by estimating the region of feature space occupied by normal data in the presence of contamination.\"\n  Limitation: \"The framework depends on user-chosen kernel and regularization/outlier-fraction hyperparameters, and the paper does not fully resolve how to select these robustly in practice across datasets.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"Isolation Forest detects anomalies by building an ensemble of random binary partition trees from small subsamples, where each split picks a feature and threshold uniformly at random, and scoring points by their normalized average root-to-leaf path length.\"\n  Niche: \"This paper targets unsupervised anomaly detection in large, high-dimensional datasets.\"\n  Limitation: \"Because splits are chosen completely at random and axis-aligned, the method may be less sensitive to anomalies that are only distinguishable through complex feature interactions or non-axis-aligned structure.\"\n\nGenome fields to assign:\n  A1: \"The framework depends on user-chosen kernel and regularization/outlier-fraction hyperparameters, and the paper does not fully resolve how to select these robustly in practice across datasets.\"\n  A2: \"This paper targets unsupervised anomaly detection in large, high-dimensional datasets.\"\n  A3: \"The paper targets unsupervised anomaly or novelty detection by estimating the region of feature space occupied by normal data in the presence of contamination.\"\n  A4: \"Isolation Forest detects anomalies by building an ensemble of random binary partition trees from small subsamples, where each split picks a feature and threshold uniformly at random, and scoring point\"\n  A5: \"Because splits are chosen completely at random and axis-aligned, the method may be less sensitive to anomalies that are only distinguishable through complex feature interactions or non-axis-aligned st\"\n  A6: \"It uses a one-class kernel support estimation method that maps data into a reproducing kernel feature space and solves a regularized convex optimization problem to find a decision boundary enclosing m\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A4": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A5": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A6": {
+          "paper": "P1",
+          "type": "mechanism"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "Machine Learning",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "cs",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_901",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"A progressive future-envisioning method models long-range visual change as a rollout of small temporally coherent latent transitions, where each step conditions on the current state, accumulated memory, and uncertainty-aware context before a conditional decoder synthesizes the next visual state.\"\n  Niche: \"This paper targets long-horizon future visual transformation or synthesis, aiming to generate plausible future states of a scene or image sequence over extended time horizons.\"\n  Limitation: \"Because the method relies on iterative rollout of its own prior predictions, it still faces residual drift and error accumulation over many steps despite explicit regularization and memory mechanisms.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"Minos is a profiling-and-classification framework that collects fine-grained runtime telemetry, hardware counters, and workload features across controlled variations in input size, parallelism, and node allocation to place applications into interpretable multidimensional behavior classes spanning compute, memory, communication, and energy characteristics.\"\n  Niche: \"This paper targets the problem of systematically classifying the performance and power behavior of GPU-accelerated workloads on HPC clusters for operational decision-making.\"\n  Limitation: \"Because Minos relies on broadly available monitoring interfaces and interpretable coarse behavior classes, it may miss lower-level accelerator effects and application-specific nuances that specialized instrumentation or predictive models could capture.\"\n\nGenome fields to assign:\n  A1: \"Because the method relies on iterative rollout of its own prior predictions, it still faces residual drift and error accumulation over many steps despite explicit regularization and memory mechanisms.\"\n  A2: \"Minos is a profiling-and-classification framework that collects fine-grained runtime telemetry, hardware counters, and workload features across controlled variations in input size, parallelism, and no\"\n  A3: \"This paper targets the problem of systematically classifying the performance and power behavior of GPU-accelerated workloads on HPC clusters for operational decision-making.\"\n  A4: \"A progressive future-envisioning method models long-range visual change as a rollout of small temporally coherent latent transitions, where each step conditions on the current state, accumulated memor\"\n  A5: \"Because Minos relies on broadly available monitoring interfaces and interpretable coarse behavior classes, it may miss lower-level accelerator effects and application-specific nuances that specialized\"\n  A6: \"This paper targets long-horizon future visual transformation or synthesis, aiming to generate plausible future states of a scene or image sequence over extended time horizons.\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A3": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A5": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A6": {
+          "paper": "P1",
+          "type": "niche"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "Deep Learning",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "cs",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_902",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"It analyzes the infinite-permeability limit of the Laplace boundary-value problem to show that the exterior solution is fixed entirely by the body's outer boundary geometry, regardless of interior details.\"\n  Niche: \"This paper addresses magnetization and external field determination for high-permeability bodies in static Laplace transmission problems, especially when internal structure may vary or deform.\"\n  Limitation: \"The main limitation is that the result is exact only in the ideal infinite-permeability limit, with finite-permeability support provided mainly by numerical approximation rather than broad experimental validation or sharp error bounds.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"The paper develops a time-domain Method of Auxiliary Sources coupled with a first-order Standard Impedance Boundary Condition to model scattering through surface fields only, avoiding computation of internal fields.\"\n  Niche: \"Transient two-dimensional electromagnetic scattering analysis for closed-curve and planar cylindrical scatterers made of moderately conductive materials in the SIBC-valid regime.\"\n  Limitation: \"The approach is restricted to two-dimensional geometries and to conductivity-frequency-permittivity regimes where a first-order SIBC is accurate, so it may fail for low-conductivity, strongly penetrable, or fully three-dimensional problems.\"\n\nGenome fields to assign:\n  A1: \"The paper develops a time-domain Method of Auxiliary Sources coupled with a first-order Standard Impedance Boundary Condition to model scattering through surface fields only, avoiding computation of i\"\n  A2: \"This paper addresses magnetization and external field determination for high-permeability bodies in static Laplace transmission problems, especially when internal structure may vary or deform.\"\n  A3: \"It analyzes the infinite-permeability limit of the Laplace boundary-value problem to show that the exterior solution is fixed entirely by the body's outer boundary geometry, regardless of interior det\"\n  A4: \"The approach is restricted to two-dimensional geometries and to conductivity-frequency-permittivity regimes where a first-order SIBC is accurate, so it may fail for low-conductivity, strongly penetrab\"\n  A5: \"The main limitation is that the result is exact only in the ideal infinite-permeability limit, with finite-permeability support provided mainly by numerical approximation rather than broad experimenta\"\n  A6: \"Transient two-dimensional electromagnetic scattering analysis for closed-curve and planar cylindrical scatterers made of moderately conductive materials in the SIBC-valid regime.\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A2": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A4": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "niche"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "physics.plasm-ph",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "physics",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_903",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"FLEX is a forward-learning continual evolution framework that stores a persistent history of agent-environment interactions, converts accumulated experience and self-generated trajectories into reusable training targets, and incrementally updates the policy with stabilization mechanisms to prevent drift under nonstationary long-horizon learning.\"\n  Niche: \"This paper targets open-ended continual improvement of agents from ongoing interaction experience rather than solving a single fixed predefined task.\"\n  Limitation: \"Because FLEX depends on deriving effective learning targets from an ever-growing nonstationary experience buffer, its performance is likely sensitive to memory quality and target-construction design, which remain unresolved in the description.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"TritonRL is a reinforcement-learning training framework that improves a code model by having it first produce reasoning traces and then Triton code, with each attempt compiled, executed, and scored by correctness, compilation success, and performance signals while avoiding hidden reference-solution rewards or contaminated supervision.\"\n  Niche: \"This paper targets training language models to generate correct and efficient Triton GPU kernels for tensor computation tasks.\"\n  Limitation: \"Because training depends on repeated compile-and-run evaluation of self-generated Triton programs, the approach is tightly coupled to tasks with automatically executable verification and may incur substantial runtime cost during policy improvement.\"\n\nGenome fields to assign:\n  A1: \"TritonRL is a reinforcement-learning training framework that improves a code model by having it first produce reasoning traces and then Triton code, with each attempt compiled, executed, and scored by\"\n  A2: \"This paper targets training language models to generate correct and efficient Triton GPU kernels for tensor computation tasks.\"\n  A3: \"Because FLEX depends on deriving effective learning targets from an ever-growing nonstationary experience buffer, its performance is likely sensitive to memory quality and target-construction design, \"\n  A4: \"Because training depends on repeated compile-and-run evaluation of self-generated Triton programs, the approach is tightly coupled to tasks with automatically executable verification and may incur sub\"\n  A5: \"FLEX is a forward-learning continual evolution framework that stores a persistent history of agent-environment interactions, converts accumulated experience and self-generated trajectories into reusab\"\n  A6: \"This paper targets open-ended continual improvement of agents from ongoing interaction experience rather than solving a single fixed predefined task.\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A4": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A6": {
+          "paper": "P1",
+          "type": "niche"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "Code Generation and AI for Software Engineering",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "cs",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_904",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"It introduces a preconditioned iPEPS optimization scheme that uses an efficient approximation to the metric tensor based on its leading term to rescale gradients and accelerate convergence.\"\n  Niche: \"The paper addresses gradient-based optimization of infinite projected entangled pair states for two-dimensional strongly correlated quantum lattice models where energy and gradient evaluation are expensive and the optimization landscape is ill-conditioned.\"\n  Limitation: \"The method mitigates but does not remove the fundamental cost of iPEPS contractions and is validated mainly on benchmark models rather than a broad set of difficult real-world systems.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"It introduces a variational framework that decomposes Bloch bands into generalized Landau levels and applies it, together with first-principles-derived moire Hamiltonians, Hartree-Fock band renormalization, exact-diagonalization-style spectral diagnostics, entanglement spectra, and interpolation to conventional Landau levels.\"\n  Niche: \"The paper addresses how to quantitatively determine and exploit generalized Landau-level structure in realistic moire Chern bands of twisted bilayer MoTe2 to understand Abelian and non-Abelian fractionalized phases.\"\n  Limitation: \"The evidence for the non-Abelian phase is numerical and parameter-specific, and its stability is limited by bandwidth competition and demonstrated only for selected twist angles within a model-based treatment rather than direct experimental validation.\"\n\nGenome fields to assign:\n  A1: \"The evidence for the non-Abelian phase is numerical and parameter-specific, and its stability is limited by bandwidth competition and demonstrated only for selected twist angles within a model-based t\"\n  A2: \"The method mitigates but does not remove the fundamental cost of iPEPS contractions and is validated mainly on benchmark models rather than a broad set of difficult real-world systems.\"\n  A3: \"The paper addresses gradient-based optimization of infinite projected entangled pair states for two-dimensional strongly correlated quantum lattice models where energy and gradient evaluation are expe\"\n  A4: \"It introduces a preconditioned iPEPS optimization scheme that uses an efficient approximation to the metric tensor based on its leading term to rescale gradients and accelerate convergence.\"\n  A5: \"The paper addresses how to quantitatively determine and exploit generalized Landau-level structure in realistic moire Chern bands of twisted bilayer MoTe2 to understand Abelian and non-Abelian fractio\"\n  A6: \"It introduces a variational framework that decomposes Bloch bands into generalized Landau levels and applies it, together with first-principles-derived moire Hamiltonians, Hartree-Fock band renormaliz\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A2": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A5": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "mechanism"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "cond-mat.quant-gas",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "chemistry",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_905",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"Continuous-filter convolutions: learnable radial basis functions applied to pairwise distances; message passing updates atomic representations iteratively.\"\n  Niche: \"Behler-Parrinello requires hand-crafted symmetry functions; does not learn atom-atom interaction patterns automatically.\"\n  Limitation: \"Invariant to rotation/translation but not equivariant to them; only scalar (energy) predictions accurate; no vector/tensor properties; no angular information.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"Equivariant architecture: augment scalar messages with equivariant vector features; vector features transform correctly under SO(3) rotations via cross-products.\"\n  Niche: \"SchNet produces only scalar (rotationally invariant) outputs; cannot predict tensorial properties like dipole moments that transform under rotations.\"\n  Limitation: \"Limited to first-order equivariance (vectors); higher-order tensors require more complex representations; single-element element encoding.\"\n\nGenome fields to assign:\n  A1: \"Limited to first-order equivariance (vectors); higher-order tensors require more complex representations; single-element element encoding.\"\n  A2: \"Equivariant architecture: augment scalar messages with equivariant vector features; vector features transform correctly under SO(3) rotations via cross-products.\"\n  A3: \"Invariant to rotation/translation but not equivariant to them; only scalar (energy) predictions accurate; no vector/tensor properties; no angular information.\"\n  A4: \"Behler-Parrinello requires hand-crafted symmetry functions; does not learn atom-atom interaction patterns automatically.\"\n  A5: \"Continuous-filter convolutions: learnable radial basis functions applied to pairwise distances; message passing updates atomic representations iteratively.\"\n  A6: \"SchNet produces only scalar (rotationally invariant) outputs; cannot predict tensorial properties like dipole moments that transform under rotations.\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "niche"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "Computational Physics / Materials Science",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "physics",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_906",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"Generative diffusion over 3D pose space: separate diffusion processes for translation (R³), rotation (SO(3)), and torsion angles; confidence ranking of generated poses.\"\n  Niche: \"EquiBind produces single rigid-body pose; real binding is flexible; need multi-modal pose distribution over all degrees of freedom.\"\n  Limitation: \"Slow sampling (multiple denoising steps); still requires known protein structure; cannot generate novel ligands; no co-design of protein and ligand.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"Pairformer replaces Evoformer; diffusion module generates all-atom 3D coordinates for any molecular complex type; trained on PDB structures of all complex types; MSA-free option via single-sequence trunk.\"\n  Niche: \"ESMFold (fast, single-chain) and AlphaFold2 (accurate, single-chain) cannot predict complexes; RFDiffusion designs backbones but not full atomic detail with small molecules; no single model covers protein-DNA/RNA/ligand interactions.\"\n  Limitation: \"Closed-source weights for commercial use; no generative design capability (prediction only, not design); does not model binding kinetics or conformational ensembles; large gaps in accuracy for RNA-protein complexes.\"\n\nGenome fields to assign:\n  A1: \"EquiBind produces single rigid-body pose; real binding is flexible; need multi-modal pose distribution over all degrees of freedom.\"\n  A2: \"ESMFold (fast, single-chain) and AlphaFold2 (accurate, single-chain) cannot predict complexes; RFDiffusion designs backbones but not full atomic detail with small molecules; no single model covers pro\"\n  A3: \"Pairformer replaces Evoformer; diffusion module generates all-atom 3D coordinates for any molecular complex type; trained on PDB structures of all complex types; MSA-free option via single-sequence tr\"\n  A4: \"Closed-source weights for commercial use; no generative design capability (prediction only, not design); does not model binding kinetics or conformational ensembles; large gaps in accuracy for RNA-pro\"\n  A5: \"Slow sampling (multiple denoising steps); still requires known protein structure; cannot generate novel ligands; no co-design of protein and ligand.\"\n  A6: \"Generative diffusion over 3D pose space: separate diffusion processes for translation (R³), rotation (SO(3)), and torsion angles; confidence ranking of generated poses.\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A3": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A4": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A6": {
+          "paper": "P1",
+          "type": "mechanism"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "Computational Chemistry / Structure-Based Drug Design",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "chemistry",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_907",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"It builds an OWL ontology in Protege, augments it with SWRL rules for rule-based inference, and evaluates reasoning using SPARQL queries over six sample patient scenarios.\"\n  Niche: \"The paper addresses the lack of a unified ontology for representing and reasoning about non-invasive respiratory support concepts in acute care.\"\n  Limitation: \"The evaluation is limited to six illustrative patient scenarios and does not demonstrate performance or clinical impact in real-world deployment at scale.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"The authors use Q-learning agents in repeated two-person Prisoner's Dilemma games and compare cooperative dynamics across three information perception scenarios, including asymmetric information.\"\n  Niche: \"This paper studies how different information perception structures affect the evolution of cooperation in a two-player Prisoner's Dilemma under reinforcement learning.\"\n  Limitation: \"The study appears limited to a simplified two-player Prisoner's Dilemma with Q-learning and stylized perception settings, which may restrict generalization to richer agents, games, and real human behavior.\"\n\nGenome fields to assign:\n  A1: \"The study appears limited to a simplified two-player Prisoner's Dilemma with Q-learning and stylized perception settings, which may restrict generalization to richer agents, games, and real human beha\"\n  A2: \"The authors use Q-learning agents in repeated two-person Prisoner's Dilemma games and compare cooperative dynamics across three information perception scenarios, including asymmetric information.\"\n  A3: \"This paper studies how different information perception structures affect the evolution of cooperation in a two-player Prisoner's Dilemma under reinforcement learning.\"\n  A4: \"It builds an OWL ontology in Protege, augments it with SWRL rules for rule-based inference, and evaluates reasoning using SPARQL queries over six sample patient scenarios.\"\n  A5: \"The paper addresses the lack of a unified ontology for representing and reasoning about non-invasive respiratory support concepts in acute care.\"\n  A6: \"The evaluation is limited to six illustrative patient scenarios and does not demonstrate performance or clinical impact in real-world deployment at scale.\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A3": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A6": {
+          "paper": "P1",
+          "type": "limitation"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "q-bio.BM",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "biology",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_908",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"SDXL is a staged latent diffusion system that trains a larger high-resolution base model with a stronger text-conditioning pathway and revised denoising architecture in latent space, then applies a separate refiner model to add local detail and perceptual sharpness.\"\n  Niche: \"This paper targets high-resolution text-to-image synthesis with strong prompt adherence, coherent composition, and robust handling of varied aspect ratios.\"\n  Limitation: \"Despite these gains, the method still requires a two-stage generation pipeline with substantial model scale and training complexity, leaving efficiency and simplicity unresolved relative to smaller single-stage predecessors.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"The challenge methods are centered on hybrid face restoration pipelines that use degradation-aware encoders to condition strong generative priors, with multi-scale fusion, facial-component emphasis, and perceptual/adversarial supervision to synthesize identity-consistent high-frequency facial details.\"\n  Niche: \"This paper targets benchmark-based evaluation of real-world face restoration under severe, mixed, and unconstrained degradations encountered in practical image capture.\"\n  Limitation: \"Because the study is challenge-driven and comparative rather than a single controlled method paper, it leaves unresolved which individual design choices most causally drive gains and how to best balance fidelity, realism, efficiency, and cross-degradation generalization.\"\n\nGenome fields to assign:\n  A1: \"This paper targets high-resolution text-to-image synthesis with strong prompt adherence, coherent composition, and robust handling of varied aspect ratios.\"\n  A2: \"Because the study is challenge-driven and comparative rather than a single controlled method paper, it leaves unresolved which individual design choices most causally drive gains and how to best balan\"\n  A3: \"This paper targets benchmark-based evaluation of real-world face restoration under severe, mixed, and unconstrained degradations encountered in practical image capture.\"\n  A4: \"SDXL is a staged latent diffusion system that trains a larger high-resolution base model with a stronger text-conditioning pathway and revised denoising architecture in latent space, then applies a se\"\n  A5: \"Despite these gains, the method still requires a two-stage generation pipeline with substantial model scale and training complexity, leaving efficiency and simplicity unresolved relative to smaller si\"\n  A6: \"The challenge methods are centered on hybrid face restoration pipelines that use degradation-aware encoders to condition strong generative priors, with multi-scale fusion, facial-component emphasis, a\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A3": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "mechanism"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "Diffusion Models and Generative AI",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "cs",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_909",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"It analyzes classical field theories and general relativity under an analyticity assumption, using the unique continuation properties of analytic functions to reassess determinism and the hole argument.\"\n  Niche: \"This paper addresses the philosophical and formal consequences of choosing analytic rather than merely smooth mathematical structures for modeling spacetime and classical physical fields.\"\n  Limitation: \"The paper is primarily conceptual rather than empirical, so it does not establish that analyticity is physically correct or broadly applicable across realistic theories and boundary conditions.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"The paper proposes DAMSA as a beam-dump experiment at the PIP-II LINAC with an ultra-short baseline of about one meter and a compact rare-decay detector, plus a staged Little DAMSA Path-Finder test using 300 MeV electrons at FAST to validate detector and background-mitigation strategies.\"\n  Niche: \"A short-baseline accelerator experiment concept for searching for MeV-to-sub-GeV dark-sector particles and selected Standard Model signals that decay promptly near production.\"\n  Limitation: \"Because this is a conceptual design white paper, it does not provide experimental data or a demonstrated end-to-end background-rejected signal measurement under full high-power operating conditions.\"\n\nGenome fields to assign:\n  A1: \"The paper is primarily conceptual rather than empirical, so it does not establish that analyticity is physically correct or broadly applicable across realistic theories and boundary conditions.\"\n  A2: \"It analyzes classical field theories and general relativity under an analyticity assumption, using the unique continuation properties of analytic functions to reassess determinism and the hole argumen\"\n  A3: \"The paper proposes DAMSA as a beam-dump experiment at the PIP-II LINAC with an ultra-short baseline of about one meter and a compact rare-decay detector, plus a staged Little DAMSA Path-Finder test us\"\n  A4: \"This paper addresses the philosophical and formal consequences of choosing analytic rather than merely smooth mathematical structures for modeling spacetime and classical physical fields.\"\n  A5: \"Because this is a conceptual design white paper, it does not provide experimental data or a demonstrated end-to-end background-rejected signal measurement under full high-power operating conditions.\"\n  A6: \"A short-baseline accelerator experiment concept for searching for MeV-to-sub-GeV dark-sector particles and selected Standard Model signals that decay promptly near production.\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A2": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A3": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A5": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "niche"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "hep-ex",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "physics",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_910",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"ClickHouse is a column-oriented analytical DBMS that couples compressed immutable-part storage with a tightly integrated vectorized execution pipeline using batch processing, selective decompression, late materialization, sparse indexing, partition pruning, and parallel streaming operators to maximize CPU and memory efficiency.\"\n  Niche: \"This paper targets low-latency, high-throughput analytical querying over very large datasets under real-world mixed ingestion and interactive analytics workloads.\"\n  Limitation: \"The system's performance depends on a highly specialized co-design of storage layout and execution operators, making it less general and leaving tradeoffs for workloads that do not align with immutable-part, scan-heavy analytical processing.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"It uses a controlled ablation and evaluation framework that equalizes model capacity, preprocessing, optimization, initialization, stopping criteria, and tuning budget, then tests individual modules and their combinations across repeated trials and stress-test conditions.\"\n  Niche: \"This paper targets the problem of determining whether reported gains from a recently proposed model and evaluation recipe are real, robust, and causally attributable in the studied benchmark setting.\"\n  Limitation: \"Because the work is a re-examination of one contemporaneous approach and benchmark regime, its conclusions may not fully transfer to other architectures, tasks, or larger-scale settings not included in the controlled study.\"\n\nGenome fields to assign:\n  A1: \"ClickHouse is a column-oriented analytical DBMS that couples compressed immutable-part storage with a tightly integrated vectorized execution pipeline using batch processing, selective decompression, \"\n  A2: \"It uses a controlled ablation and evaluation framework that equalizes model capacity, preprocessing, optimization, initialization, stopping criteria, and tuning budget, then tests individual modules a\"\n  A3: \"Because the work is a re-examination of one contemporaneous approach and benchmark regime, its conclusions may not fully transfer to other architectures, tasks, or larger-scale settings not included i\"\n  A4: \"This paper targets low-latency, high-throughput analytical querying over very large datasets under real-world mixed ingestion and interactive analytics workloads.\"\n  A5: \"The system's performance depends on a highly specialized co-design of storage layout and execution operators, making it less general and leaving tradeoffs for workloads that do not align with immutabl\"\n  A6: \"This paper targets the problem of determining whether reported gains from a recently proposed model and evaluation recipe are real, robust, and causally attributable in the studied benchmark setting.\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A3": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "niche"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "Database Systems",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "cs",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_911",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"The method replaces standard SSE-based bit allocation with a wrapper-aware weighted SSE metric in the inner codec, while making it practical through temporal reuse of weights across a group of pictures and offline training of fixed architecture- and task-specific weights.\"\n  Niche: \"This paper addresses feature coding for machines in split-inference systems, specifically improving rate-distortion optimization inside traditional codecs used between neural pre- and post-processing wrappers.\"\n  Limitation: \"The approach depends on wrapper-, architecture-, and task-specific offline-trained weights and is demonstrated within a wrapper-based FCM pipeline on HEVC, which may limit generality across changing models or deployment settings.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"It introduces an uncertainty-aware offloading framework that computes a margin-based token-level uncertainty score and uses a greedy offloading algorithm to prioritize edge offloading for high-uncertainty queries while considering delay and resource constraints.\"\n  Niche: \"The paper addresses accuracy-latency trade-offs for serving LLM inference in mobile edge computing environments where resource-constrained devices must choose between local execution and edge offloading under multi-user contention.\"\n  Limitation: \"A main limitation is that the approach depends on the quality and calibration of the chosen uncertainty metric and is evaluated primarily through experiments rather than broader real-world deployment or stronger theoretical guarantees.\"\n\nGenome fields to assign:\n  A1: \"A main limitation is that the approach depends on the quality and calibration of the chosen uncertainty metric and is evaluated primarily through experiments rather than broader real-world deployment \"\n  A2: \"The approach depends on wrapper-, architecture-, and task-specific offline-trained weights and is demonstrated within a wrapper-based FCM pipeline on HEVC, which may limit generality across changing m\"\n  A3: \"The paper addresses accuracy-latency trade-offs for serving LLM inference in mobile edge computing environments where resource-constrained devices must choose between local execution and edge offloadi\"\n  A4: \"This paper addresses feature coding for machines in split-inference systems, specifically improving rate-distortion optimization inside traditional codecs used between neural pre- and post-processing \"\n  A5: \"The method replaces standard SSE-based bit allocation with a wrapper-aware weighted SSE metric in the inner codec, while making it practical through temporal reuse of weights across a group of picture\"\n  A6: \"It introduces an uncertainty-aware offloading framework that computes a margin-based token-level uncertainty score and uses a greedy offloading algorithm to prioritize edge offloading for high-uncerta\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A2": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A3": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "mechanism"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "eess.IV",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "energy",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_912",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"The challenge methods are centered on hybrid face restoration pipelines that use degradation-aware encoders to condition strong generative priors, with multi-scale fusion, facial-component emphasis, and perceptual/adversarial supervision to synthesize identity-consistent high-frequency facial details.\"\n  Niche: \"This paper targets benchmark-based evaluation of real-world face restoration under severe, mixed, and unconstrained degradations encountered in practical image capture.\"\n  Limitation: \"Because the study is challenge-driven and comparative rather than a single controlled method paper, it leaves unresolved which individual design choices most causally drive gains and how to best balance fidelity, realism, efficiency, and cross-degradation generalization.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"A progressive future-envisioning method models long-range visual change as a rollout of small temporally coherent latent transitions, where each step conditions on the current state, accumulated memory, and uncertainty-aware context before a conditional decoder synthesizes the next visual state.\"\n  Niche: \"This paper targets long-horizon future visual transformation or synthesis, aiming to generate plausible future states of a scene or image sequence over extended time horizons.\"\n  Limitation: \"Because the method relies on iterative rollout of its own prior predictions, it still faces residual drift and error accumulation over many steps despite explicit regularization and memory mechanisms.\"\n\nGenome fields to assign:\n  A1: \"Because the study is challenge-driven and comparative rather than a single controlled method paper, it leaves unresolved which individual design choices most causally drive gains and how to best balan\"\n  A2: \"This paper targets long-horizon future visual transformation or synthesis, aiming to generate plausible future states of a scene or image sequence over extended time horizons.\"\n  A3: \"This paper targets benchmark-based evaluation of real-world face restoration under severe, mixed, and unconstrained degradations encountered in practical image capture.\"\n  A4: \"The challenge methods are centered on hybrid face restoration pipelines that use degradation-aware encoders to condition strong generative priors, with multi-scale fusion, facial-component emphasis, a\"\n  A5: \"Because the method relies on iterative rollout of its own prior predictions, it still faces residual drift and error accumulation over many steps despite explicit regularization and memory mechanisms.\"\n  A6: \"A progressive future-envisioning method models long-range visual change as a rollout of small temporally coherent latent transitions, where each step conditions on the current state, accumulated memor\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A2": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A4": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A5": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "mechanism"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "Deep Learning",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "cs",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_913",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"A quadruped system is built around an actuator with switchable transmission that actively changes gear ratio between high-torque stance mode and low-impedance, high-speed swing mode, combined with proximal actuation, lightweight compliant legs, and morphology tuned to spring-mass running templates.\"\n  Niche: \"This paper targets the design of a quadrupedal robot capable of highly dynamic running, bounding, and galloping with both strong stance support and rapid leg swing.\"\n  Limitation: \"The paper's approach depends on a specialized integrated electromechanical transmission and morphology co-design, leaving unclear how broadly the design generalizes or what switching costs, complexity, and reliability penalties arise relative to simpler fixed-transmission legs.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"The method uses a hierarchical whole-body MPC architecture that optimizes reduced-order centroidal dynamics and contact forces over a receding horizon, then tracks the resulting plan with full-body inverse-dynamics torque control under friction, support, and actuator constraints.\"\n  Niche: \"This paper targets real-time whole-body locomotion and manipulation for a torque-controlled humanoid robot operating in cluttered, uneven, and only partially modeled environments.\"\n  Limitation: \"Because the predictive layer relies on a reduced-order centroidal model and anticipated contact structure, performance is still limited when contact timing, geometry, or full-body interaction details are badly misestimated.\"\n\nGenome fields to assign:\n  A1: \"The method uses a hierarchical whole-body MPC architecture that optimizes reduced-order centroidal dynamics and contact forces over a receding horizon, then tracks the resulting plan with full-body in\"\n  A2: \"A quadruped system is built around an actuator with switchable transmission that actively changes gear ratio between high-torque stance mode and low-impedance, high-speed swing mode, combined with pro\"\n  A3: \"The paper's approach depends on a specialized integrated electromechanical transmission and morphology co-design, leaving unclear how broadly the design generalizes or what switching costs, complexity\"\n  A4: \"This paper targets real-time whole-body locomotion and manipulation for a torque-controlled humanoid robot operating in cluttered, uneven, and only partially modeled environments.\"\n  A5: \"Because the predictive layer relies on a reduced-order centroidal model and anticipated contact structure, performance is still limited when contact timing, geometry, or full-body interaction details \"\n  A6: \"This paper targets the design of a quadrupedal robot capable of highly dynamic running, bounding, and galloping with both strong stance support and rapid leg swing.\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A2": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A4": {
+          "paper": "P2",
+          "type": "niche"
+        },
+        "A5": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A6": {
+          "paper": "P1",
+          "type": "niche"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "Robotics",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "cs",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  },
+  {
+    "instance_id": "C-06_genome_field_assign_2p_6a_914",
+    "task_type": "C-06_genome_field_assign_2p_6a",
+    "prompt": "Two papers are given. Assign each genome field to its paper and classify its type.\n\nPaper P1 genome (predecessor):\n  Mechanism: \"FLOWR.root is an SE(3)-equivariant flow-matching foundation model jointly trained for structure-aware 3D ligand generation, confidence-aware affinity prediction, conditional sampling, and parameter-efficient LoRA domain adaptation on protein-ligand data of mixed fidelity.\"\n  Niche: \"Structure-based drug design requiring pocket-aware 3D ligand generation, scaffold editing, and multi-endpoint binding affinity prediction from hit finding through lead optimization.\"\n  Limitation: \"The paper shows that the pretrained model alone does not reliably generalize to unseen structure-activity landscapes and therefore requires target- or project-specific domain adaptation for best performance.\"\n\nPaper P2 genome (successor):\n  Mechanism: \"It synthesizes and organizes recent computational approaches for single-cell GRN inference across modalities by comparing how they model regulatory interactions, dynamic state changes, and perturbation responses.\"\n  Niche: \"This paper addresses the problem of inferring gene regulatory networks from single-cell omics data with emphasis on cell type specificity, temporal dynamics, and perturbation-aware causal regulation.\"\n  Limitation: \"As a review, the paper does not introduce a new inference algorithm or benchmark dataset and is limited by the current incompleteness, heterogeneity, and validation challenges of available single-cell GRN methods.\"\n\nGenome fields to assign:\n  A1: \"As a review, the paper does not introduce a new inference algorithm or benchmark dataset and is limited by the current incompleteness, heterogeneity, and validation challenges of available single-cell\"\n  A2: \"FLOWR.root is an SE(3)-equivariant flow-matching foundation model jointly trained for structure-aware 3D ligand generation, confidence-aware affinity prediction, conditional sampling, and parameter-ef\"\n  A3: \"Structure-based drug design requiring pocket-aware 3D ligand generation, scaffold editing, and multi-endpoint binding affinity prediction from hit finding through lead optimization.\"\n  A4: \"It synthesizes and organizes recent computational approaches for single-cell GRN inference across modalities by comparing how they model regulatory interactions, dynamic state changes, and perturbatio\"\n  A5: \"The paper shows that the pretrained model alone does not reliably generalize to unseen structure-activity landscapes and therefore requires target- or project-specific domain adaptation for best perfo\"\n  A6: \"This paper addresses the problem of inferring gene regulatory networks from single-cell omics data with emphasis on cell type specificity, temporal dynamics, and perturbation-aware causal regulation.\"\n\nFor each genome field, state:\n  Paper: P1 | P2\n  Type: mechanism | niche | limitation\n\nAlso identify the primary driver gene.\n\nAnswer format:\nA1 = [P1|P2] / [mechanism|niche|limitation]\nA2 = [P1|P2] / [mechanism|niche|limitation]\nA3 = [P1|P2] / [mechanism|niche|limitation]\nA4 = [P1|P2] / [mechanism|niche|limitation]\nA5 = [P1|P2] / [mechanism|niche|limitation]\nA6 = [P1|P2] / [mechanism|niche|limitation]\n\nWrite exactly one line per field. For genome-field assignments, use \"A# = P# / type\"; for other fields, use \"Field = Option\". Do not add explanation. Do not omit any line. Do not answer with N, N/A, None, Unknown, or free text.\n",
+    "choices": null,
+    "gold_answer": {
+      "assignments_with_types": {
+        "A1": {
+          "paper": "P2",
+          "type": "limitation"
+        },
+        "A2": {
+          "paper": "P1",
+          "type": "mechanism"
+        },
+        "A3": {
+          "paper": "P1",
+          "type": "niche"
+        },
+        "A4": {
+          "paper": "P2",
+          "type": "mechanism"
+        },
+        "A5": {
+          "paper": "P1",
+          "type": "limitation"
+        },
+        "A6": {
+          "paper": "P2",
+          "type": "niche"
+        }
+      }
+    },
+    "metadata": {
+      "baseline": "~1%",
+      "subfield": "q-bio.BM",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "C-06_genome_field_assign_2p_6a",
+      "source": "supplement_v1",
+      "domain": "biology",
+      "display_title": "Two-Paper Genome-Field Assignment"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "driver": "mechanism"
+    }
+  }
+]

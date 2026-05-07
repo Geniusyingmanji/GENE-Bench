@@ -1,0 +1,952 @@
+[
+  {
+    "instance_id": "C-02_fingerprint_resolve_0001",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"A resilient untethered soft pneumatic crawling robot whose heritable core is onboard pressure-powered fluidic control co-designed with compliant body geometry to preserve soft-robot robustness without external infrastructure.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The robot can crawl autonomously without external pneumatic tethers while remaining functional after large deformations, impacts, and even being stepped on.\"\n\nB. \"The paper shows that embedding fluidic oscillators and switching circuits together with onboard fuel and pressure sources inside an all-soft body is sufficient to generate autonomous gait patterns without electronics, rigid valves, or external pumps.\"\n\nC. \"The study finds that tuning limb compliance, actuator placement, and inter-limb mechanical coupling causes multiple soft limbs to spontaneously synchronize into stable locomotor patterns that rapidly produce efficient movement.\"\n\nD. \"The study finds that coordinating discrete fluidic actuation across a deformable body can produce biologically inspired rapid reorientation and burst propulsion in an entirely soft untethered aquatic platform, with performance amplified by passive elastic recoil and hydrodynamic body interactions.\"\n\nE. \"The study finds that a single integrated soft structure can realize more than one locomotion gait by exploiting compliance, frictional asymmetry, and actuator geometry under simple pressure control.\"\n\nF. \"The key finding is that tightly integrating embedded electronics with miniaturized soft mechanical structures can preserve compliance while substantially increasing functional density and manufacturability compared with soft robots assembled from mostly passive elastomeric parts.\"\n  S1: The fingerprint mentions \"improve\"\n  S2: The niche concerns \"sequence\"\n  S3: The fingerprint mentions \"baseline\"\n  S4: The fingerprint mentions \"robust\"\n  S5: The contribution type is \"system\"\n  S6: The mechanism involves \"architecture\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 5,
+        "same_contribution_type": 5,
+        "similarity_min": 0.3468,
+        "similarity_avg": 0.3628,
+        "similarity_max": 0.3818
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0002",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"An entirely soft autonomous robot architecture defined by monolithic fabrication of compliant actuators, microfluidic logic, and onboard chemical pneumatic power into one untethered body.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The robot can crawl autonomously without external pneumatic tethers while remaining functional after large deformations, impacts, and even being stepped on.\"\n\nB. \"The key finding is that tightly integrating embedded electronics with miniaturized soft mechanical structures can preserve compliance while substantially increasing functional density and manufacturability compared with soft robots assembled from mostly passive elastomeric parts.\"\n\nC. \"The paper shows that embedding fluidic oscillators and switching circuits together with onboard fuel and pressure sources inside an all-soft body is sufficient to generate autonomous gait patterns without electronics, rigid valves, or external pumps.\"\n\nD. \"The study finds that tuning limb compliance, actuator placement, and inter-limb mechanical coupling causes multiple soft limbs to spontaneously synchronize into stable locomotor patterns that rapidly produce efficient movement.\"\n\nE. \"The study finds that coordinating discrete fluidic actuation across a deformable body can produce biologically inspired rapid reorientation and burst propulsion in an entirely soft untethered aquatic platform, with performance amplified by passive elastic recoil and hydrodynamic body interactions.\"\n\nF. \"The study finds that a single integrated soft structure can realize more than one locomotion gait by exploiting compliance, frictional asymmetry, and actuator geometry under simple pressure control.\"\n  S1: The mechanism involves \"network\"\n  S2: The contribution type is \"theory\"\n  S3: The mechanism involves \"layer\"\n  S4: The fingerprint mentions \"state-of-the-art\"\n  S5: The mechanism involves \"neural\"\n  S6: The contribution type is \"system\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "C"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 5,
+        "same_contribution_type": 5,
+        "similarity_min": 0.3453,
+        "similarity_avg": 0.3626,
+        "similarity_max": 0.3818
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0003",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"A systematic machine-clear-centric transient-execution analysis that induces diverse pipeline recovery events and measures stale-state persistence across rollback boundaries to generalize speculative leakage beyond single-source attacks.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The key insight is that transaction fairness can be made a precise protocol property relative to observable arrival and bounded delay, and that much ordering manipulation can be prevented before ordering or detected afterward rather than treated as an informal mempool issue.\"\n\nB. \"The key insight is that XSS arises from a failure to preserve the boundary between data and executable content across server output generation and browser interpretation, allowing injected code to access cookies, session state, and the DOM as if it came from the trusted site.\"\n\nC. \"The study finds that many seemingly distinct SGX attacks reduce to a small set of recurring microarchitectural mechanisms—such as branch misprediction, fault-assisted transient execution, cache disclosure, and machine-clear-induced transient windows—that repeatedly expose enclave state across different threat surfaces.\"\n\nD. \"The key finding is that multiple classes of machine clears open transient windows in which architecturally discarded state can still influence or be accessed through microarchitectural structures before recovery fully completes.\"\n\nE. \"The key insight is that timing leakage is not dominated by a single primitive but emerges from interacting effects among speculation, caches, branch prediction, out-of-order execution, and shared resources, so defenses aimed at one source often leave exploitable residual channels elsewhere.\"\n\nF. \"The paper’s key insight is that alert fatigue is primarily a systems-level optimization failure in which high-sensitivity detection and hunting pipelines become operationally harmful when precision, contextualization, and workflow integration are poor.\"\n  S1: The fingerprint mentions \"performance\"\n  S2: The fingerprint mentions \"generalize\"\n  S3: The contribution type is \"analysis\"\n  S4: The mechanism involves \"representation\"\n  S5: The mechanism involves \"network\"\n  S6: The contribution type is \"dataset\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 5,
+        "same_contribution_type": 5,
+        "similarity_min": 0.3324,
+        "similarity_avg": 0.347,
+        "similarity_max": 0.3808
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0004",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"A scaling study of supervised instruction tuning that unifies many NLP tasks as text-to-text instruction–response pairs and shows emergent unseen-task instruction following as model size and instruction diversity increase.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The paper finds that fine-tuning on the automatically generated and filtered instruction corpus substantially improves instruction following and zero-shot generalization to unseen tasks compared with the untuned base model and approaches using much more human-authored data.\"\n\nB. \"A model instruction-tuned on sufficiently diverse tasks can outperform prompting and few-shot exemplar baselines on held-out task families in zero-shot settings while being more robust to prompt formulation.\"\n\nC. \"The paper finds that AI-generated critiques and preference labels derived from an explicit constitution can substantially replace human preference annotation while improving harmlessness and making response preferences more interpretable.\"\n\nD. \"The key insight is that per-request joint optimization of which adaptation submodules to execute yields better utility-efficiency tradeoffs than fixed end-to-end adaptation, especially under nonstationary edge conditions.\"\n\nE. \"Scaling unsupervised autoregressive language modeling in model size and data produces substantial zero-shot multitask competence, improved long-range dependency handling, and strong text generation quality across diverse tasks.\"\n\nF. \"The key finding is that instruction tuning yields substantially stronger zero-shot and held-out-task instruction following, and these gains grow markedly with larger model size and broader instruction diversity.\"\n  S1: The fingerprint mentions \"model\"\n  S2: The niche concerns \"text\"\n  S3: The fingerprint mentions \"adaptive\"\n  S4: The contribution type is \"dataset\"\n  S5: The fingerprint mentions \"robust\"\n  S6: The contribution type is \"analysis\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "F"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 5,
+        "same_contribution_type": 0,
+        "similarity_min": 0.2524,
+        "similarity_avg": 0.2864,
+        "similarity_max": 0.332
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0005",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"A hyper-pipelined analytical DBMS execution model that decomposes plans into low-overhead columnar primitives operating on small vectors to preserve pipelining while matching superscalar CPU behavior.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The key insight is that embedding learned semantic predicates and learned indexes inside the SQL optimizer and execution engine can reduce latency and avoid external pipeline overhead while preserving declarative query semantics over mixed structured and unstructured workloads.\"\n\nB. \"The key insight is that ray-tracing traversal primitives can serve as a unified and efficient substrate for diverse spatial queries, yielding low-latency execution and effective pruning on modern parallel hardware.\"\n\nC. \"The key insight is that tuple-at-a-time volcano execution wastes CPU potential through interpretation overhead, branch mispredictions, and poor cache locality, while vector-at-a-time processing exposes instruction-level parallelism and substantially improves hardware efficiency.\"\n\nD. \"The key insight is that analytical database speed depends not just on columnar storage reducing I/O, but on aligning the entire execution engine with processor characteristics such as caches, pipelines, branch behavior, and memory access locality.\"\n\nE. \"The key insight is that decoupling a modern batch-oriented multicore-optimized execution runtime from any single database stack can preserve high analytical performance while substantially increasing code reuse and operational consistency across workloads.\"\n\nF. \"The paper finds that aggressively vectorized, storage-aware execution over compressed columnar data substantially improves analytical query throughput, latency, and cost efficiency compared with more traditional row-oriented or less integrated execution designs.\"\n  S1: The fingerprint mentions \"model\"\n  S2: The contribution type is \"method\"\n  S3: The niche concerns \"speech\"\n  S4: The fingerprint mentions \"generalize\"\n  S5: The contribution type is \"system\"\n  S6: The niche concerns \"recommendation\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "C"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 5,
+        "same_contribution_type": 5,
+        "similarity_min": 0.362,
+        "similarity_avg": 0.3815,
+        "similarity_max": 0.4226
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0006",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"A latch-free ordered index that turns B-tree nodes into logically stable IDs mapped through a CAS-updated indirection table and evolves them through append-only delta chains with side links for concurrent scans.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The paper finds that combining standardized Arrow columnar memory with a modular optimizer and vectorized execution can deliver competitive analytical performance while substantially improving interoperability, embeddability, and customizability.\"\n\nB. \"The key insight is that learned indexes designed for DRAM perform poorly on persistent memory unless the model structure, metadata placement, update path, and recovery protocol are co-designed around persistence costs and consistency constraints.\"\n\nC. \"The paper finds that aggressively vectorized, storage-aware execution over compressed columnar data substantially improves analytical query throughput, latency, and cost efficiency compared with more traditional row-oriented or less integrated execution designs.\"\n\nD. \"The key insight is that combining learned weighting of heterogeneous evidence with explicit provenance tracking yields more robust integration and better error analysis than approximate matching based mainly on hand-crafted string transformations.\"\n\nE. \"The paper finds that combining column-wise storage, sorted projections, aggressive compression, and late materialization greatly reduces I/O and memory traffic and substantially speeds scan-heavy analytic queries compared with row-store systems.\"\n\nF. \"The paper finds that combining latch-free traversal with delta-based updates and indirection yields substantially better concurrency scalability and lower write cost than prior tree designs that rely on page rewrites or latch-based structural changes.\"\n  S1: The niche concerns \"detection\"\n  S2: The fingerprint mentions \"robust\"\n  S3: The mechanism involves \"gradient\"\n  S4: The niche concerns \"recognition\"\n  S5: The contribution type is \"system\"\n  S6: The fingerprint mentions \"model\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "F"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 5,
+        "same_contribution_type": 5,
+        "similarity_min": 0.3597,
+        "similarity_avg": 0.3671,
+        "similarity_max": 0.3787
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0007",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"A Siamese visual tracker recast as exemplar-conditioned local object detection via cross-correlation-driven anchor classification and bounding-box regression, eliminating exhaustive scale search while retaining high speed.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"Integrating anchor-based proposal classification and box regression into the Siamese matching pipeline greatly improves localization accuracy and geometric adaptability over prior Siamese correlation trackers while preserving real-time speed.\"\n\nB. \"The paper finds that removing anchors yields cleaner training and more stable optimization, while object-aware feature modeling improves discrimination, together producing better accuracy and efficiency than prior anchor-based Siamese trackers.\"\n\nC. \"Sharing convolutional features between proposal generation and detection allows near cost-free region proposals, substantially improving detection speed while maintaining or improving accuracy relative to prior region-based detectors.\"\n\nD. \"A generic similarity function learned offline over dense response maps is sufficient to track unseen objects accurately in real time without online model updating or hand-crafted tracking components.\"\n\nE. \"The key empirical insight is that repeated multi-stage fusion of template and search information preserves target identity and improves tracking accuracy-efficiency over simpler one-shot interactions and diffusion mechanism-style end-to-end trackers.\"\n\nF. \"The paper finds that collapsing feature extraction, target modeling, and temporal association into one end-to-end transformer architecture improves robustness and reduces dependence on hand-crafted tracking heuristics compared with multi-stage tracker designs.\"\n  S1: The contribution type is \"method\"\n  S2: The fingerprint mentions \"performance\"\n  S3: The niche concerns \"recognition\"\n  S4: The niche concerns \"recommendation\"\n  S5: The niche concerns \"translation\"\n  S6: The mechanism involves \"network\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 5,
+        "same_contribution_type": 5,
+        "similarity_min": 0.3825,
+        "similarity_avg": 0.4075,
+        "similarity_max": 0.4513
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0018",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"CMssP is a cross-modal contrastive pretraining method for metabolite identification that maps transformer architecture-encoded MS/MS spectra and GNN-plus-fingerprint molecular representations into a common embedding space for direct retrieval.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"Learning aligned embeddings for spectra and molecules enables modality-agnostic retrieval and yields higher annotation accuracy and versatility than prior metabolite identification approaches.\"\n\nB. \"The method recovers known and functional missing reactions more accurately than prior approaches and scales to large, diverse GEMs without requiring experimental or phenotypic data.\"\n\nC. \"The two-stage fingerprint-to-structure workflow can generate chemically valid candidate structures and robustly annotate novel compounds without requiring the target molecule to exist in a reference database.\"\n\nD. \"Explicitly aligning spectra and peptides while enforcing mass-aware decoding improves sequencing accuracy and helps resolve ambiguities better than sequence-mapping-only approaches.\"\n\nE. \"The pretraining-finetuning encoder-decoder design leverages large-scale fingerprint-structure data and formula constraints to achieve state-of-the-art reconstruction accuracy and structural similarity on benchmark mass spectrometry tasks.\"\n\nF. \"Injecting chemical structure priors into the neural architecture substantially improves fingerprint prediction and downstream metabolite retrieval over classical kernel methods and prior deep learning baselines.\"\n  S1: The mechanism involves \"neural\"\n  S2: The contribution type is \"method\"\n  S3: The fingerprint mentions \"generalize\"\n  S4: The contribution type is \"dataset\"\n  S5: The mechanism involves \"learning\"\n  S6: The mechanism involves \"feature\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "life_science",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 3,
+        "same_contribution_type": 5,
+        "similarity_min": 0.2572,
+        "similarity_avg": 0.3179,
+        "similarity_max": 0.4105
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0019",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"Evo is a 7B-parameter autoregressive prokaryotic genome foundation model operating at single-nucleotide resolution for cross-scale sequence prediction and generative design.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The pipeline produced analysis-ready metabolic models for hundreds of diverse bacterial genomes with higher throughput and improved predictive accuracy relative to less automated reconstruction workflows.\"\n\nB. \"The model can generate plausible and functional complex genetic systems such as CRISPR-Cas and transposons de novo and performs zero-shot variant effect prediction across DNA, RNA, and protein tasks.\"\n\nC. \"The study finds that combining pathology-verified non-contrast CT training data with transferred annotations from contrast CT enables sensitive, specific, and interpretable pancreatic lesion recognition on real-world non-contrast scans.\"\n\nD. \"Synthetic 5' UTRs generated by the computational pipeline and tested through single-copy genomic integration produce stronger and more robust protein expression than standard clinical plasmid UTR controls across multiple mammalian cell contexts.\"\n\nE. \"The study finds that promoter and enhancer activities show distinct orientation and cell-type specificity patterns and that sequence-based models can accurately predict regulatory activity, variant effects, and some non-additive transcription factor interactions.\"\n\nF. \"The staged medical adaptation of both the visual encoder and multimodal model yields strong cross-modal medical reasoning and image understanding that is competitive with larger models while remaining efficient and open for fine-tuning.\"\n  S1: The fingerprint mentions \"improve\"\n  S2: The mechanism involves \"inference\"\n  S3: The fingerprint mentions \"model\"\n  S4: The contribution type is \"system\"\n  S5: The niche concerns \"sequence\"\n  S6: The niche concerns \"image\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "B"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "life_science",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 0,
+        "same_contribution_type": 5,
+        "similarity_min": 0.197,
+        "similarity_avg": 0.2018,
+        "similarity_max": 0.2079
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0020",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"π-HelixNovo is a dual-encoder transformer architecture de novo peptide sequencing method that reconstructs complementary spectra to recover missing fragment-ion information and improve sequence prediction.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"CMI-guided adaptive weighting improves precision and robustness by emphasizing informative residues and spectra, yielding better identification of rare PTMs and stronger generalization to unseen peptides than non-adaptive training.\"\n\nB. \"Adaptive easy-to-hard masking plus iterative refinement stabilizes NAT-CTC training, greatly reduces convergence failures, and improves peptide prediction accuracy.\"\n\nC. \"The method substantially improves sequencing accuracy, robustness to data heterogeneity, and inference speed, reaching up to 89× faster decoding than autoregressive baselines while maintaining coherent mass-valid outputs.\"\n\nD. \"The model achieves state-of-the-art peptide sequencing accuracy while substantially reducing inference time relative to prior modular architectures.\"\n\nE. \"Augmenting experimental spectra with complementary-spectrum information substantially enriches recoverable b/y ion evidence and yields state-of-the-art peptide sequencing accuracy, coverage, and robustness on diverse benchmarks.\"\n\nF. \"Explicitly aligning spectra and peptides while enforcing mass-aware decoding improves sequencing accuracy and helps resolve ambiguities better than sequence-mapping-only approaches.\"\n  S1: The niche concerns \"translation\"\n  S2: The mechanism involves \"embedding\"\n  S3: The mechanism involves \"feature\"\n  S4: The mechanism involves \"learning\"\n  S5: The niche concerns \"classification\"\n  S6: The contribution type is \"method\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "E"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "life_science",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 5,
+        "same_contribution_type": 5,
+        "similarity_min": 0.3562,
+        "similarity_avg": 0.3831,
+        "similarity_max": 0.3989
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0021",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"Neural variational quantum Monte Carlo for periodic unitary Fermi gas using a FermiNet backbone plus antisymmetrized geminal power pairing to model superfluid correlations.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The model captures electron correlation directly and achieves benchmark or better energies than established quantum chemistry baselines on a range of atomic and molecular systems without relying on fixed basis sets.\"\n\nB. \"The resulting periodic neural-network ansatz achieves state-of-the-art accuracy across diverse solids while producing physically meaningful electron densities and competitive dissociation and cohesive energies.\"\n\nC. \"Predicting the Eliashberg spectral function as an intermediate target yields more accurate superconducting-property predictions than direct regression of Tc alone.\"\n\nD. \"The learned structural populations strongly correlate with dynamical heterogeneity and dynamic propensity across diverse glass-forming systems despite using no dynamical input during training.\"\n\nE. \"The AGPs FermiNet captures superfluid pairing more effectively than Slater-based FermiNet and achieves more accurate or competitive ground-state and superfluid observables with fewer parameters in strongly correlated regimes.\"\n\nF. \"The authors find that softness strongly predicts rearrangement probability and that the time evolution of the softness field quantitatively explains the non-exponential relaxation behavior of glasses.\"\n  S1: The fingerprint mentions \"model\"\n  S2: The mechanism involves \"layer\"\n  S3: The contribution type is \"method\"\n  S4: The mechanism involves \"neural\"\n  S5: The mechanism involves \"loss\"\n  S6: The niche concerns \"detection\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "E"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "physics",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 2,
+        "same_contribution_type": 5,
+        "similarity_min": 0.2288,
+        "similarity_avg": 0.2863,
+        "similarity_max": 0.3763
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0022",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"Finite-element validation and boundary-of-validity mapping for inverse-designed dry elastic metainterfaces under finite-size and asperity-interaction effects.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"C2 and CxR codes found by exhaustive search can significantly outperform previously optimized HGP codes, with up to three orders of magnitude lower logical error rate per logical qubit and in some cases better overhead-error tradeoffs than bivariate bicycle codes.\"\n\nB. \"Reservoir performance is strongly enhanced near two boundaries: around the Thouless-time crossover to random-matrix behavior and near the parameter transition between integrable and chaotic many-body regimes.\"\n\nC. \"The study finds that argon atoms remain largely localized near the classical minimum, producing unusually rigid clusters and a size-dependent transition from coordination-driven stability to two-body-interaction-dominated behavior.\"\n\nD. \"The analysis predicts that the mapped OAM creates symmetric azimuthal absorption, reduced overall loss, complementary gain and absorption between circular components at small detuning, periodic polarization conversion during propagation, and eventual petal-like stationary intensity patterns with stabilized polarization.\"\n\nE. \"The central finding is that filamentation universally governs ultrashort-pulse propagation in diverse semiconductors and that the effective nonlinear parameters under these conditions differ strongly from values measured with low-intensity probes.\"\n\nF. \"The study finds that the existing metainterface design strategy remains valid in the experimental regimes previously used, but breaks down when asperities are too strongly coupled or the supporting elastic base is not large enough to approximate a half-space.\"\n  S1: The contribution type is \"dataset\"\n  S2: The fingerprint mentions \"model\"\n  S3: The fingerprint mentions \"scalable\"\n  S4: The mechanism involves \"learning\"\n  S5: The mechanism involves \"training\"\n  S6: The contribution type is \"analysis\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "F"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "physics",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 4,
+        "same_contribution_type": 3,
+        "similarity_min": 0.2077,
+        "similarity_avg": 0.2545,
+        "similarity_max": 0.322
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0023",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"Dense-array hybrid seismic detection-relocation-tomography analysis for imaging a multilevel magmatic system beneath Changbaishan from microearthquake data.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The study finds a multilevel crustal magmatic system beneath Changbaishan and resolves the spatial relationship between active seismicity and magma chambers with substantially improved detail.\"\n\nB. \"The integrated workflow first builds a precise initial catalog and then expands it with matched-filter detections to yield more complete, unbiased, and higher-resolution seismicity catalogs from raw data.\"\n\nC. \"The central empirical insight is that seamless integration of modern ML pickers with established seismological location tools can directly process continuous data into accurate earthquake catalogs with minimal user intervention.\"\n\nD. \"The integrated iterative detection-augmentation-relocation workflow increases event detection completeness and catalog precision compared with fragmented single-step pipelines.\"\n\nE. \"The study finds that 2023 set record highs in global ocean heat content, sea surface temperature, stratification, and spatial inhomogeneity, with strong regional differences consistent with intensified anthropogenic forcing.\"\n\nF. \"Probability-peak-based picks from the learned P/S/noise distributions are more accurate, more noise-robust, and more generalizable than traditional hand-engineered pickers, with especially strong gains for S-wave picking.\"\n  S1: The mechanism involves \"feature\"\n  S2: The contribution type is \"analysis\"\n  S3: The mechanism involves \"attention\"\n  S4: The mechanism involves \"embedding\"\n  S5: The niche concerns \"sequence\"\n  S6: The niche concerns \"detection\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "earth_science",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 4,
+        "same_contribution_type": 1,
+        "similarity_min": 0.2252,
+        "similarity_avg": 0.2657,
+        "similarity_max": 0.2969
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0024",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"An open-source end-to-end seismic monitoring system that seeds a high-quality catalog with hybrid STA/LTA-kurtosis picking and association, then densifies and sharpens it through GPU-accelerated matched-filter detection and relocation.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"Probability-peak-based picks from the learned P/S/noise distributions are more accurate, more noise-robust, and more generalizable than traditional hand-engineered pickers, with especially strong gains for S-wave picking.\"\n\nB. \"The integrated iterative detection-augmentation-relocation workflow increases event detection completeness and catalog precision compared with fragmented single-step pipelines.\"\n\nC. \"The study finds a multilevel crustal magmatic system beneath Changbaishan and resolves the spatial relationship between active seismicity and magma chambers with substantially improved detail.\"\n\nD. \"The integrated workflow first builds a precise initial catalog and then expands it with matched-filter detections to yield more complete, unbiased, and higher-resolution seismicity catalogs from raw data.\"\n\nE. \"The resulting a posteriori emissions are spatially resolved and relatively insensitive to the initial inventory, while showing substantial spatial redistribution over East China consistent with emission controls and urban-rural heterogeneity.\"\n\nF. \"The central empirical insight is that seamless integration of modern ML pickers with established seismological location tools can directly process continuous data into accurate earthquake catalogs with minimal user intervention.\"\n  S1: The contribution type is \"dataset\"\n  S2: The fingerprint mentions \"novel\"\n  S3: The mechanism involves \"learning\"\n  S4: The mechanism involves \"loss\"\n  S5: The mechanism involves \"attention\"\n  S6: The contribution type is \"system\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "earth_science",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 4,
+        "same_contribution_type": 2,
+        "similarity_min": 0.1455,
+        "similarity_avg": 0.3123,
+        "similarity_max": 0.4873
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0025",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"Low-rank matrix completion by convex nuclear norm minimization with incoherence-based probabilistic exact recovery guarantees under random entry sampling.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The key insight is that embedding Huber loss into nuclear-norm matrix completion yields robustness to outliers while preserving monotonic convergence and compatibility with efficient non-robust solvers through pseudo-data updates.\"\n\nB. \"The paper shows that SCI separation consistency is equivalent to factorization through the evaluation table, that unrestricted type-G SCI can be incomparable with Weihrauch complexity, and that regularity-restricted hierarchies recover meaningful logical and descriptive-set-theoretic bounds.\"\n\nC. \"The paper shows that this non-convex formulation attains provable global convergence under mild regularity conditions while greatly reducing computation and scaling to matrices as large as 10^5 by 10^5.\"\n\nD. \"It shows that most incoherent low-rank matrices can be perfectly recovered with high probability from a number of sampled entries proportional to their intrinsic degrees of freedom.\"\n\nE. \"The analysis shows that this pipeline attains information-theoretically near-optimal sample complexity O(nr), sharp RMSE guarantees, and exact recovery under incoherence from as few as O(n log n) samples for bounded-rank matrices.\"\n\nF. \"The authors show that the method converges under suitable step-size conditions and empirically recovers very large low-rank matrices efficiently by exploiting sparse inputs and low-rank iterates.\"\n  S1: The mechanism involves \"learning\"\n  S2: The contribution type is \"method\"\n  S3: The niche concerns \"segmentation\"\n  S4: The niche concerns \"text\"\n  S5: The contribution type is \"theory\"\n  S6: The niche concerns \"recommendation\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "D"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "mathematics",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 4,
+        "same_contribution_type": 1,
+        "similarity_min": 0.2282,
+        "similarity_avg": 0.2594,
+        "similarity_max": 0.2853
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0026",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"Unified Lyapunov-based generalization of PIAG that subsumes delayed, stochastic, inexact, and line-search proximal incremental gradient methods with broad convex/nonconvex convergence guarantees.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The central insight is that a unified Lyapunov analysis can guarantee sublinear or linear convergence for this broad PIAG family while tolerating larger stepsizes, delays, and noise than prior analyses.\"\n\nB. \"By exploiting historical curvature information without Hessian inversion, the method can attain global linear convergence rates comparable to full gradient descent while remaining substantially cheaper per iteration than second-order incremental methods.\"\n\nC. \"The authors show linear convergence and find empirically that per-iteration work depends only on the number of nonzero features in the selected instance, yielding faster training than competing solvers on sparse problems.\"\n\nD. \"The central insight is that the aggregated gradient error can be tightly controlled by recent iterate differences, which together with strong convexity yields explicit global linear convergence rates and practical stepsize bounds.\"\n\nE. \"The paper shows the algorithm is globally convergent with a linear rate and is empirically more efficient and stable than existing linear SVM solvers, especially on sparse high-dimensional data.\"\n\nF. \"The central insight is that differential privacy noise complexity is governed by geometric quantities such as the volume and isotropic structure of the convex body formed by the query mapping rather than by coarse sensitivity alone.\"\n  S1: The mechanism involves \"network\"\n  S2: The mechanism involves \"optimization\"\n  S3: The contribution type is \"theory\"\n  S4: The mechanism involves \"gradient\"\n  S5: The niche concerns \"classification\"\n  S6: The fingerprint mentions \"framework\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "mathematics",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 4,
+        "same_contribution_type": 2,
+        "similarity_min": 0.2517,
+        "similarity_avg": 0.2874,
+        "similarity_max": 0.4029
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0027",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"A Python/Plotly-Dash astronomical archive query system for KOA that integrates TAP standards, R-tree indexing, real-time ingestion, and mViewer to support fast web and notebook-based data discovery.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The paper finds that integrating these components into a unified automated architecture enables scalable real-time survey operations and community-ready data products across the full ZTF processing chain.\"\n\nB. \"They find that isolated and non-central galaxies mostly follow the standard RAR, while central galaxies of clusters, subclusters, and groups usually show enhanced accelerations that align partly or fully with cluster-like behavior, with the divergence radius tending to shrink as group mass increases.\"\n\nC. \"The reported tests indicate that AstroPix can be assembled into progressively larger and stacked modules while retaining the features needed for precise shower imaging in BIC and readiness for sounding-rocket and balloon-based space demonstrations.\"\n\nD. \"The central insight is that SETI should be modeled as a two-way communication problem in which receiver search design must reflect what a rational transmitting civilization is likely to do, and that many past SETI searches ignored this.\"\n\nE. \"They find no column dependence of read noise overall, pre-scan read noise is about 0.5 e- lower than in science arrays, amplifiers A and C show an initial linear decrease across the first science columns, and masking unstable hot pixels reduces elevated column noise.\"\n\nF. \"The reported outcome is that the new beta Data Discovery Service can return whole-archive spatial and temporal queries in seconds, with R-tree indexing improving spatial search speed by about 20x.\"\n  S1: The contribution type is \"system\"\n  S2: The fingerprint mentions \"adaptive\"\n  S3: The niche concerns \"translation\"\n  S4: The niche concerns \"text\"\n  S5: The fingerprint mentions \"performance\"\n  S6: The niche concerns \"sequence\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "F"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "astronomy",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 4,
+        "same_contribution_type": 2,
+        "similarity_min": 0.2247,
+        "similarity_avg": 0.2564,
+        "similarity_max": 0.3393
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0028",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"A 2026 meta-analysis of S8 constraints that redefines the CMB reference with a Planck+ACT DR6+SPT-3G combination and interprets divergent late-time probe outcomes through the lens of survey systematics.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"A central result is that the ratio of perturbation amplitudes between two fluids evolves monotonically with time even when initially equal, implying component-dependent growth histories.\"\n\nB. \"Cluster lensing systematically boosts the abundance of large ionised bubbles while leaving small-bubble counts nearly unchanged, with especially large enhancements for bubbles above 15 cMpc in the EOS faint and bright galaxy models at high redshift.\"\n\nC. \"The analysis reveals two distinct period-luminosity sequences, with the second populated only by semiregulars and shifted to shorter periods by about a factor of 1.9 relative to the standard Mira sequence.\"\n\nD. \"The study finds that the choice and physical completeness of He I line-profile calculations materially influence inferred DB white dwarf spectroscopic results, with notable differences emerging between standard semi-analytical Stark profiles and newer computer-simulation-based profiles.\"\n\nE. \"Using the Combined CMB baseline of S8 = 0.836^{+0.012}_{-0.013}, the review finds a bifurcated late-time picture in which DES Year 6 shows a significant 2.4-2.7 sigma tension while KiDS Legacy remains statistically consistent at below 1 sigma.\"\n\nF. \"HV 11417 is very likely an SMC member and has a local transverse velocity of 52±15 km/s, making it a runaway star under the v_loc ≥ 30 km/s criterion.\"\n  S1: The fingerprint mentions \"efficient\"\n  S2: The niche concerns \"text\"\n  S3: The niche concerns \"prediction\"\n  S4: The mechanism involves \"embedding\"\n  S5: The contribution type is \"analysis\"\n  S6: The niche concerns \"classification\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "E"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "astronomy",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 4,
+        "same_contribution_type": 4,
+        "similarity_min": 0.2184,
+        "similarity_avg": 0.2717,
+        "similarity_max": 0.3223
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0029",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"Experimental-numerical study of weak integrability breaking in a 1D dipolar Rydberg spin chain using non-local observables as sensitive probes of fragile conservation laws.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"Using this framework, the authors find a critical spin-density wavelength exponent of 1/2 in the boundary-driven XY model, gapless dispersive spin-response modes tied to spin-density-wave order, non-monotonic diamagnetic response with occupation in dissipative Bernal bilayer graphene, and dissipation-enabled second-harmonic and shift-current responses otherwise forbidden in the closed centrosymmetric case.\"\n\nB. \"The central finding is an emergent double supersolid phase in which two superfluids coexist with crystalline order, along with an unusual thermal enhancement of the crystalline order inside that regime.\"\n\nC. \"The study finds that weak integrability breaking from dipolar interatomic couplings causes anomalous growth in non-local observables that is visible within accessible times even in chains of about 14 atoms.\"\n\nD. \"They find that at a support distance equal to one-quarter of the sheet length the arches usually lose stability through a symmetry-point bifurcation with a small region of limit-point behavior, while at one-half and three-quarters support distances limit-point bifurcation appears only for small cuts and some cut ranges eliminate stability loss entirely.\"\n\nE. \"The central result is that nematicity strongly suppresses d-wave superconductivity and causes a direct first-order transition at zero temperature, while s-wave pairing can coexist with nematic order and finite temperature can stabilize mixed s-wave, d-wave, and nematic phases.\"\n\nF. \"The analysis shows that the electron’s inertial response evolves from real-mass behavior just after injection to effective-mass behavior at later times as the electron becomes dressed by the crystal, with a field-dependent Zitterbewegung-like velocity appearing in first order for a constant field.\"\n  S1: The niche concerns \"retrieval\"\n  S2: The mechanism involves \"learning\"\n  S3: The niche concerns \"recognition\"\n  S4: The contribution type is \"analysis\"\n  S5: The fingerprint mentions \"generalize\"\n  S6: The mechanism involves \"network\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "C"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "chemistry",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 5,
+        "same_contribution_type": 2,
+        "similarity_min": 0.2326,
+        "similarity_avg": 0.271,
+        "similarity_max": 0.334
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0030",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"Factorial synthesis plus multimodal molecular characterization for Bisphenol-A epoxy oligomers, yielding a quantitative process-structure-property map for rational negative-tone photoresist design.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The study finds that lithographic structure survival and feature fidelity depend systematically on coupled chemical and formulation parameters, with identifiable optimal windows that differ for millimeter-scale and sub-50-micrometer structures under UV and DUV exposure.\"\n\nB. \"Systematic variation of polymerization and epoxidation conditions produces measurable changes in chain size, secondary derivative content, and epoxidation efficiency that correlate with thermal and compositional properties relevant to photoresist performance.\"\n\nC. \"The resulting polymers show controlled molecular weight and low polydispersity, good thermal robustness, compositional uniformity, low line-edge roughness, and sub-200 nm pattern resolution in KrF lithography.\"\n\nD. \"The resulting resins show excellent UV-curability, tunable viscosity, high mechanical performance, and rapid alkali solubility suitable for photoresist processing.\"\n\nE. \"The study finds that synthesis method, oil origin, and polyol ratio interact to control branching, homogeneity, molecular weight, and dispersity, enabling identification of routes to more branched and higher-performance resins.\"\n\nF. \"The dual-curing oxetane-acrylic DFRs show reduced volume shrinkage, higher crosslink density, and improved mechanical, lithographic, and pattern-transfer performance, reaching 20 μm resolution and 11 mJ·cm⁻² sensitivity.\"\n  S1: The fingerprint mentions \"framework\"\n  S2: The niche concerns \"graph\"\n  S3: The mechanism involves \"optimization\"\n  S4: The fingerprint mentions \"benchmark\"\n  S5: The contribution type is \"method\"\n  S6: The niche concerns \"speech\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "B"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "materials",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 5,
+        "same_contribution_type": 4,
+        "similarity_min": 0.2596,
+        "similarity_avg": 0.3154,
+        "similarity_max": 0.3415
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0031",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"Black-76-consistent credit-derivatives pricing analysis unifying single-name CDS options, recovery-linked products, and a new index option formula under no-special armageddon treatment.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"A carefully chosen Black-76-based framework can price a broad family of CDS option products consistently, and the armageddon event can be absorbed naturally rather than treated as an exceptional case.\"\n\nB. \"Increasing additional fundamental agents stabilizes market prices and reduces per-agent profits, whereas increasing additional technical agents destabilizes prices and increases their profits.\"\n\nC. \"After applying these corrections to 108 published bond signals across nine factor themes, most previously reported factors no longer deliver statistically significant bond CAPM alphas.\"\n\nD. \"The simulations show that the ISEW generally rises under the tested policies, with the largest gains from combining all policies, while working-time reduction alone lowers the ISEW and the Doughnut outperforms both ISEW and GDP as a policy guide.\"\n\nE. \"A first CHF hospitalization causes an immediate post-discharge increase in beta-blocker adherence, cardiology follow-up, and echocardiography, while emergency-room use spikes just before admission and then stabilizes, and NPCP appears to reinforce long-run preventive engagement with little clear effect on ER use.\"\n\nF. \"They find that support for redistribution fell during the pandemic and became more strongly conditioned on trust in government, especially among high-income respondents.\"\n  S1: The contribution type is \"system\"\n  S2: The mechanism involves \"inference\"\n  S3: The niche concerns \"text\"\n  S4: The mechanism involves \"representation\"\n  S5: The fingerprint mentions \"approach\"\n  S6: The contribution type is \"analysis\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "economics",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 5,
+        "same_contribution_type": 5,
+        "similarity_min": 0.2713,
+        "similarity_avg": 0.2827,
+        "similarity_max": 0.3051
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0032",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"Physically interpretable FFT split-point optimization plus dual-component 1D convolutional architecture forecasting for one-hour-ahead PV power prediction.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The paper argues that the load-to-solution mapping is continuous and well-approximable by a DNN, enabling accurate and scalable prediction of feasible AC-OPF solutions.\"\n\nB. \"Using geographically selected pilot units and a joint temporal-spatial neural model yields accurate high-resolution fleet-wide forecasts despite the absence of real-time data from most PV units.\"\n\nC. \"Empirical spatial correlations can serve as an effective structural prior that reduces optimization complexity while preserving or improving forecasting accuracy and interpretability.\"\n\nD. \"Separating PV signals by frequency before sequence modeling and then adaptively recombining the outputs yields more accurate and robust forecasts than treating the PV series as a single undifferentiated sequence.\"\n\nE. \"Decomposing PV signals into correlation-balanced low- and high-frequency components yields forecasts that are more accurate, interpretable, and computationally efficient than direct or heuristically decomposed alternatives across multiple conditions.\"\n\nF. \"Segmenting wind speed regimes and assigning model weights accordingly improves forecast accuracy and reduces retraining compared with using either single models or static hybrid weighting.\"\n  S1: The fingerprint mentions \"efficient\"\n  S2: The contribution type is \"system\"\n  S3: The mechanism involves \"training\"\n  S4: The fingerprint mentions \"framework\"\n  S5: The mechanism involves \"network\"\n  S6: The contribution type is \"method\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "E"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "energy",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 4,
+        "same_contribution_type": 5,
+        "similarity_min": 0.2249,
+        "similarity_avg": 0.3237,
+        "similarity_max": 0.4205
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0033",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"A legal-epistemology theory paper that probabilistically distinguishes profiling from case-specific evidence and argues that only the latter can bear on a defendant’s guilt in an individual criminal case.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"The central insight is that movement paths can be plausibly reconstructed from sparse receiver detections by exploiting probabilistic temporal transitions and local movement assumptions despite extended observation gaps.\"\n\nB. \"Experiments on simulated and real data show that the proposed optimization is generally as reliable as classical estimation methods and succeeds in complex scenarios where those classical approaches often fail.\"\n\nC. \"Simulation studies and a real-data example indicate that the proposed model can identify anomalous patterns earlier and more objectively than conventional reactive manual query processes.\"\n\nD. \"The simulations reproduce qualitative single-salt and mixed-salt trends and show that non-additive behavior emerges from coupled SCN- or I- enrichment near the polymer and SO4^2- depletion, with stronger effects at higher sulfate background and for iodide-containing mixtures.\"\n\nE. \"The theory predicts orientation-dependent superconductivity and an anisotropic gap consistent with experiment, but finds that the Slater-mode contribution alone yields a BCS coupling too weak to explain the observed transition temperatures.\"\n\nF. \"The central insight is that profiling evidence may raise confidence in a generic offender profile but does not constitute evidence that the accused committed the particular crime charged.\"\n  S1: The niche concerns \"retrieval\"\n  S2: The contribution type is \"theory\"\n  S3: The mechanism involves \"embedding\"\n  S4: The mechanism involves \"convolution\"\n  S5: The contribution type is \"method\"\n  S6: The contribution type is \"analysis\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "F"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "statistics",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 5,
+        "same_contribution_type": 1,
+        "similarity_min": 0.2227,
+        "similarity_avg": 0.2563,
+        "similarity_max": 0.3245
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0034",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"A cross-domain theoretical review that unifies cancer Warburg metabolism and microbial overflow metabolism under a resource-allocation optimization perspective.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"It shows that the Izhikevich network admits a tractable phase-based mean-field description and that the phase and voltage-rate mean-field formulations remain exactly linked through an appropriate order-parameter definition.\"\n\nB. \"The central insight is that network multistationarity can be modularly engineered and predicted from graph structure when the system is composed of conjunctive interactions.\"\n\nC. \"Its central insight is that glycolysis-favoring metabolic shifts can support fast growth in some contexts but are more generally shaped by multi-objective trade-offs in cellular resource allocation across environments.\"\n\nD. \"The model predicts logarithmic growth of mean in-degree with network size, bounded degree variance, emergent broad approximately power-law connection-length distributions from proximity-ordered encounters, and small-world structure whose dynamical basin boundaries are governed mainly by degree statistics.\"\n\nE. \"The key insight is that sequence features around targeting peptides can be scored in a way that supports not only plastid localization prediction but also practical discrimination of PPC-targeted proteins across complex-plastid algae.\"\n\nF. \"Across large-scale and cross-species benchmarks, the framework substantially outperforms state-of-the-art baselines and remains robust in difficult scenarios where other methods degrade sharply.\"\n  S1: The fingerprint mentions \"performance\"\n  S2: The contribution type is \"method\"\n  S3: The mechanism involves \"neural\"\n  S4: The mechanism involves \"loss\"\n  S5: The niche concerns \"prediction\"\n  S6: The contribution type is \"theory\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "C"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "biology",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 4,
+        "same_contribution_type": 3,
+        "similarity_min": 0.2244,
+        "similarity_avg": 0.2634,
+        "similarity_max": 0.2966
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  },
+  {
+    "instance_id": "C-02_fingerprint_resolve_0035",
+    "task_type": "C-02_fingerprint_resolve",
+    "prompt": "Given only a genome's fingerprint, answer ALL parts.\n\nFingerprint: \"An open unified multimodal system that uses curriculum learning plus AnyRes-based visual representation to train one minimal architecture for image, multi-image, and video understanding.\"\n\nPart 1: Which observation describes what was found?\n\nA. \"A single jointly trained LMM can achieve strong performance across image, multi-image, and video benchmarks while showing emergent transfer between modalities when trained with the proposed curriculum and visual representation strategy.\"\n\nB. \"The paper finds that LLM-centric alignment with only projection-layer training, about 1% of parameters, is sufficient to enable seamless multimodal perception and generation with strong instruction-following and extensibility.\"\n\nC. \"The authors find that synchronous native multimodal pre-training plus post-training and test-time scaling yields strong scalable performance and state-of-the-art results on many multimodal benchmarks while narrowing the gap to proprietary systems.\"\n\nD. \"The resulting model shows stronger open-source performance on multimodal instruction following, complex visual reasoning, and conversational generalization than prior task-specific or caption-focused vision-language systems.\"\n\nE. \"Large-scale sampling plus test-based filtering and behavioral clustering enables the system to reach roughly median human contestant performance in real programming contests.\"\n\nF. \"Across HumanEval, MBPP, APPS, and MultiPL-E, Code Model-Ll variants achieve state-of-the-art performance among open models while adding strong infilling, instruction-following, and up to 100k-token context support.\"\n  S1: The fingerprint mentions \"scalable\"\n  S2: The contribution type is \"method\"\n  S3: The mechanism involves \"training\"\n  S4: The mechanism involves \"architecture\"\n  S5: The fingerprint mentions \"approach\"\n  S6: The contribution type is \"system\"\n\nAnswer with one line:\nLabel = [A|B|C|D|E|F]",
+    "choices": {
+      "A": "option_0",
+      "B": "option_1",
+      "C": "option_2",
+      "D": "option_3",
+      "E": "option_4",
+      "F": "option_5"
+    },
+    "gold_answer": {
+      "label": "A"
+    },
+    "metadata": {
+      "baseline": "0.05%",
+      "domain": "information_science",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "observation_genome_field",
+        "n_distractors": 5,
+        "same_domain": 5,
+        "same_subfield": 3,
+        "same_contribution_type": 3,
+        "similarity_min": 0.1995,
+        "similarity_avg": 0.2659,
+        "similarity_max": 0.3328
+      },
+      "capability": "Genome Abstraction",
+      "original_task_type": "L0-4_fingerprint_resolve",
+      "display_title": "Fingerprint Resolution"
+    },
+    "split": "test",
+    "response_format": "mcq",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction"
+  }
+]

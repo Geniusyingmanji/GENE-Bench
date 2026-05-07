@@ -1,0 +1,256 @@
+{
+  "trace_id": "astro_Exoplanets",
+  "domain": "astronomy",
+  "direction": "Exoplanet Detection and Characterization",
+  "subfield": "Astrophysics / Exoplanet Science",
+  "frontier_justification": "This direction remains a May 2026 frontier because JWST-era spectroscopy has made atmospheric characterization possible, but biosignature attribution remains unresolved. The active bottleneck is no longer just detecting planets or molecules; it is building statistically trustworthy pipelines that combine transit detection, ML vetting, atmospheric retrieval, target prioritization, and comparative abiotic baselines so that candidate biosignatures are not mistaken for stellar contamination, retrieval degeneracy, or abiotic planetary evolution.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "Planetary Candidates Observed by Kepler. III. Analysis of the First 16 Months of Data",
+      "authors": [
+        "Natalie M. Batalha",
+        "Jason F. Rowe",
+        "Stephen T. Bryson",
+        "Thomas Barclay",
+        "Christopher J. Burke",
+        "Douglas A. Caldwell"
+      ],
+      "year": 2013,
+      "venue": "The Astrophysical Journal Supplement Series (2013)",
+      "arxiv_id": "1202.5852",
+      "paper_type": "research",
+      "key_contribution": "This paper analyzed the first 16 months of Kepler data and identified 1,091 new viable planet candidates, bringing the total count to over 2,300. It established a statistical reliability framework for transit photometry catalogs, a prerequisite for scaling exoplanet discovery.",
+      "idea_genome": {
+        "problem_genome": "How can transit survey candidates from Kepler be converted into a reliable planet catalog despite astrophysical false positives?",
+        "mechanism_genome": "Population-level modeling of false-positive scenarios combined with Kepler candidate statistics.",
+        "observation_genome": "The study found that most Kepler candidates are likely true planets, with a global false-positive rate varying by planet class.",
+        "limitation_genome": "The approach was statistical rather than object-by-object automated vetting, and it did not solve the scaling problem for future larger candidate streams."
+      }
+    },
+    {
+      "title": "Identifying Exoplanets with Deep Learning: A Five Planet Resonant Chain around Kepler-80 and an Eighth Planet around Kepler-90",
+      "authors": [
+        "Christopher J. Shallue",
+        "Andrew Vanderburg"
+      ],
+      "year": 2018,
+      "venue": "The Astronomical Journal (2018)",
+      "arxiv_id": "1712.05044",
+      "paper_type": "research",
+      "key_contribution": "This paper introduced a deep neural network to identify exoplanet transit signals in Kepler data. It demonstrated that machine learning could perform high-quality candidate vetting at scale and even recover previously missed planets, including an eighth planet around Kepler-90.",
+      "idea_genome": {
+        "problem_genome": "How can the vetting of transit-like signals be automated accurately enough to handle the scale and complexity of Kepler detections?",
+        "mechanism_genome": "A convolutional neural network trained on phase-folded Kepler light-curve views to classify threshold crossing events as planets or false positives.",
+        "observation_genome": "The model achieved high classification performance and helped identify additional planet candidates, including in the Kepler-90 system.",
+        "limitation_genome": "The method focused on Kepler-specific data products and classification performance, with limited interpretability and uncertain transferability to new missions."
+      }
+    },
+    {
+      "title": "Identifying Exoplanets with Deep Learning. II. Two New Super-Earths Uncovered by a Neural Network in K2 Data",
+      "authors": [
+        "Anne Dattilo",
+        "Andrew Vanderburg",
+        "Christopher J. Shallue",
+        "Andrew W. Mayo",
+        "Perry Berlind"
+      ],
+      "year": 2019,
+      "venue": "The Astronomical Journal (2019)",
+      "arxiv_id": "1903.10507",
+      "paper_type": "research",
+      "key_contribution": "This paper extended the deep-learning vetting paradigm from Kepler to K2 and used it to uncover two new super-Earths. It showed that ML-based transit vetting could generalize beyond the original Kepler pipeline context.",
+      "idea_genome": {
+        "problem_genome": "Can deep-learning transit vetting be adapted to a different survey regime with different systematics and observing cadence?",
+        "mechanism_genome": "Application and adaptation of a neural-network classifier to K2 light curves and candidate ranking for follow-up validation.",
+        "observation_genome": "The study discovered two new super-Earths in K2 data, demonstrating practical scientific yield from ML-assisted vetting.",
+        "limitation_genome": "Generalization remained mission-specific and still required substantial human and follow-up effort; reliability calibration was not yet fully standardized."
+      }
+    },
+    {
+      "title": "The TESS Objects of Interest Catalog from the TESS Prime Mission",
+      "authors": [
+        "Natalia M. Guerrero",
+        "S. Seager",
+        "Chelsea X. Huang",
+        "Andrew Vanderburg",
+        "Aylin Garcia Soto",
+        "Ismael Mireles"
+      ],
+      "year": 2021,
+      "venue": "The Astrophysical Journal Supplement Series (2021)",
+      "arxiv_id": "2103.12538",
+      "paper_type": "research",
+      "key_contribution": "This paper presented the TESS Objects of Interest catalog from the prime mission, formalizing the large-scale candidate stream for the post-Kepler era. It provided the operational bridge from transit detection to community vetting and follow-up prioritization for bright nearby stars.",
+      "idea_genome": {
+        "problem_genome": "How can the TESS mission organize and disseminate a rapidly growing candidate set suitable for validation and characterization?",
+        "mechanism_genome": "Mission-scale catalog construction integrating TESS pipeline detections, triage, vetting, and candidate metadata release.",
+        "observation_genome": "The paper established the TOI catalog as the central discovery and vetting interface for TESS prime-mission exoplanet candidates, presenting 2,241 candidates.",
+        "limitation_genome": "Catalog production alone does not guarantee high reliability; false positives and triage burden remained substantial, motivating more advanced automated vetting."
+      }
+    },
+    {
+      "title": "ExoMiner: A Highly Accurate and Explainable Deep Learning Classifier That Validates 301 New Exoplanets",
+      "authors": [
+        "Hamed Valizadegan",
+        "Miguel Martinho",
+        "Laurent S. Wilkens",
+        "Jon M. Jenkins",
+        "Jeffrey Smith"
+      ],
+      "year": 2022,
+      "venue": "The Astrophysical Journal (2022)",
+      "arxiv_id": "2111.10009",
+      "paper_type": "research",
+      "key_contribution": "This NASA-led paper introduced ExoMiner, an explainable deep-learning system for exoplanet candidate validation, and used it to validate 301 new exoplanets from Kepler. It advanced ML vetting from candidate scoring toward robust, interpretable validation integrated with mission pipelines.",
+      "idea_genome": {
+        "problem_genome": "How can machine learning move beyond black-box candidate ranking to reliable and explainable validation of exoplanet candidates?",
+        "mechanism_genome": "A deep-learning classifier trained on Kepler pipeline products with explainability features and validation-oriented decision thresholds.",
+        "observation_genome": "ExoMiner achieved high validation performance and enabled the validation of 301 new exoplanets, demonstrating operational scientific utility.",
+        "limitation_genome": "The system was still rooted in Kepler-style data products and did not by itself solve downstream atmospheric characterization or habitability inference."
+      }
+    },
+    {
+      "title": "Identification of carbon dioxide in an exoplanet atmosphere",
+      "authors": [
+        "The JWST Transiting Exoplanet Community Early Release Science Team",
+        "Eva-Maria Ahrer",
+        "Lili Alderson",
+        "Natalie M. Batalha",
+        "Natasha E. Batalha",
+        "Jacob L. Bean"
+      ],
+      "year": 2023,
+      "venue": "Nature (2023)",
+      "arxiv_id": "2208.11692",
+      "paper_type": "research",
+      "key_contribution": "Using JWST NIRSpec transmission spectroscopy, this paper reported the first clear detection of CO2 in the atmosphere of WASP-39b at 26-sigma significance. It marked a major transition from discovery-era pipelines to precision atmospheric characterization of transiting exoplanets.",
+      "idea_genome": {
+        "problem_genome": "Once transiting planets are reliably identified, can their atmospheres be chemically characterized with sufficient precision to detect key molecules?",
+        "mechanism_genome": "JWST NIRSpec transmission spectroscopy combined with atmospheric retrieval and spectral interpretation.",
+        "observation_genome": "The study robustly detected carbon dioxide in WASP-39b, demonstrating JWST's transformative capability for exoplanet atmospheric chemistry.",
+        "limitation_genome": "The target was a favorable hot giant planet; extending this precision to smaller, cooler, potentially habitable planets remains much harder."
+      }
+    },
+    {
+      "title": "Habitability and Biosignatures",
+      "authors": [
+        "Nikku Madhusudhan"
+      ],
+      "year": 2025,
+      "venue": "Encyclopedia of Astrophysics, Elsevier (2025)",
+      "arxiv_id": "2503.22990",
+      "paper_type": "survey",
+      "key_contribution": "This paper synthesized the emerging end-to-end agenda for life detection, linking exoplanet discovery, target vetting, atmospheric characterization, biosignature interpretation, and statistical assessment. It crystallized the next stage of the field: integrating observational pipelines with data-driven prioritization and habitability inference.",
+      "idea_genome": {
+        "problem_genome": "How should the field connect detection, validation, atmospheric spectroscopy, and biosignature assessment into a coherent strategy for habitable-world studies?",
+        "mechanism_genome": "A strategic synthesis of observational, modeling, and inference frameworks for exoplanet habitability and life detection.",
+        "observation_genome": "The paper articulated a community roadmap showing that the frontier now lies in integrated target selection, atmospheric interpretation, and robust habitability assessment.",
+        "limitation_genome": "It is a roadmap rather than a definitive solution; reliable ML-based habitability assessment still lacks sufficient labeled data, validated biomarkers, and broad empirical calibration."
+      }
+    },
+    {
+      "title": "Comparative biosignatures with systemic retrievals",
+      "authors": [
+        "Tereza Constantinou",
+        "Oliver Shorttle",
+        "Miles Cranmer",
+        "Paul B. Rimmer"
+      ],
+      "year": 2026,
+      "venue": "Monthly Notices of the Royal Astronomical Society 547(2), stag316 (2026)",
+      "arxiv_id": "doi:10.1093/mnras/stag316",
+      "paper_type": "research",
+      "key_contribution": "Introduced a comparative biosignature framework based on systemic retrievals: a multi-planet Bayesian approach that uses planets in the same system to define an empirical abiotic baseline, then identifies potentially biological atmospheric anomalies by comparing abiotic and biotic explanatory models.",
+      "idea_genome": {
+        "problem_genome": "Biosignature gases in exoplanet spectra are difficult to attribute to life because abiotic processes, stellar history, planetary evolution, and low-SNR observations can produce degenerate explanations.",
+        "mechanism_genome": "Hierarchical Bayesian systemic retrieval across multiple planets in the same system to infer shared and planet-specific evolutionary parameters, construct an abiotic baseline, and compare biotic versus abiotic explanations using out-of-sample predictive criteria.",
+        "observation_genome": "The framework reframes biosignature detection as comparative anomaly attribution: a candidate is more convincing when it deviates from a system-specific abiotic baseline and is better explained by a biotic model than by abiotic alternatives.",
+        "limitation_genome": "The framework is not yet an operational end-to-end pipeline from raw telescope spectra; it requires sufficient multi-planet observations, tractable coupled planetary-evolution retrievals, and integration with detection, vetting, and target-prioritization workflows."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "The field evolved from statistical false-positive accounting in Kepler catalogs to object-level automated vetting with deep learning. The second paper replaces population-level reliability estimation with scalable signal classification."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "The K2 paper adapts the Kepler deep-learning vetting approach to a related but distinct mission environment with different noise properties and observing strategy. This is a branch of the same ML-vetting idea into a new observational niche."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "The transition to the TESS TOI catalog expands the discovery-and-vetting ecosystem from Kepler/K2 to a much broader all-sky survey focused on bright nearby stars. The emphasis shifts from proof-of-concept ML discovery to mission-scale candidate production and prioritization."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "ExoMiner evolves the TESS/Kepler-era vetting pipeline by making ML validation more accurate and explainable, addressing the reliability bottleneck in large candidate catalogs. It pushes automated vetting closer to operational scientific validation."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Hybridization",
+      "evolution_focus": "Once robustly vetted transiting planets are available, the pipeline hybridizes detection/validation with JWST spectroscopy for atmospheric characterization. The focus moves from deciding whether a signal is a planet to measuring its atmospheric composition."
+    },
+    {
+      "from_idx": 5,
+      "to_idx": 6,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "The roadmap paper broadens JWST atmospheric characterization into the wider program of habitability and life detection, integrating spectroscopy, target selection, and inference frameworks. It represents the diversification of exoplanet characterization into biosignature-oriented science."
+    },
+    {
+      "from_idx": 6,
+      "to_idx": 7,
+      "taxonomy_type": "Hybridization",
+      "evolution_focus": "This step hybridizes the habitability-and-biosignature roadmap with Bayesian systemic retrieval. The lineage moves from broad life-detection strategy toward a concrete comparative inference mechanism for distinguishing biotic anomalies from abiotic baselines across planets in the same system."
+    }
+  ],
+  "open_question": "JWST-era spectroscopy and systemic-retrieval work make biosignature attribution the bottleneck: individual low-SNR spectra can be explained by abiotic baselines, stellar contamination, or model degeneracy. What end-to-end inference framework would combine transit detection, ML vetting, atmospheric retrieval, comparative multi-planet abiotic baselines, and uncertainty-calibrated habitability models to identify biosignature-bearing terrestrial worlds without false positives?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in Astrophysics / Exoplanet Science."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 8 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2026,
+  "dynamics_distribution": {
+    "Mutation": 2,
+    "Speciation": 1,
+    "Adaptive Radiation": 2,
+    "Hybridization": 2
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "Comparative biosignatures with systemic retrievals",
+      "year": 2026,
+      "venue": "Monthly Notices of the Royal Astronomical Society 547(2), stag316 (2026)",
+      "identifier": "doi:10.1093/mnras/stag316",
+      "unresolved_gap": "The framework is not yet an operational end-to-end pipeline from raw telescope spectra; it requires sufficient multi-planet observations, tractable coupled planetary-evolution retrievals, and integration with detection, vetting, and target-prioritization workflows.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets unresolved biosignature attribution at the endpoint of this lineage."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: task-pool trace excluded from the current main arena configuration has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

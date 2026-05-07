@@ -1,0 +1,264 @@
+{
+  "trace_id": "astro_GravitationalWaves",
+  "domain": "astronomy",
+  "direction": "Gravitational Wave Detection and Analysis",
+  "subfield": "Astrophysics / Gravitational Wave Astronomy",
+  "frontier_justification": "This direction remains a May 2026 frontier because gravitational-wave astronomy is shifting from offline, template-bank-dominated analysis toward low-latency, simulation-based inference for O4/O5 and next-generation detectors. Transformer and neural posterior methods accelerate inference, but trust hinges on calibration under real detector glitches, waveform systematics, nonstationary noise, and rapid multi-messenger follow-up decisions.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "Search for Gravitational Waves from Low Mass Compact Binary Coalescence in LIGO's Sixth Science Run and Virgo's Science Runs 2 and 3",
+      "authors": [
+        "J. Abadie",
+        "B. P. Abbott",
+        "R. Abbott",
+        "T. D. Abbott",
+        "M. Abernathy"
+      ],
+      "year": 2012,
+      "venue": "Physical Review D (2012)",
+      "arxiv_id": "1111.7314",
+      "paper_type": "research",
+      "key_contribution": "This paper represents the mature pre-detection matched-filter search paradigm for compact binary coalescences in LIGO/Virgo data. It systematized template-bank searches, coincidence tests, data-quality vetoes, and background estimation in realistic interferometer noise.",
+      "idea_genome": {
+        "problem_genome": "How can weak compact-binary gravitational-wave signals be detected reliably in noisy interferometer data before the era of confirmed detections?",
+        "mechanism_genome": "A bank of modeled inspiral-merger templates is matched-filtered against detector strain data, with coincidence and signal-consistency tests used to suppress noise transients.",
+        "observation_genome": "The work established the operational matched-filter pipeline and sensitivity limits for low-mass compact binaries in advanced pre-detection searches.",
+        "limitation_genome": "The approach is computationally heavy, depends on accurate waveform models and template banks, and is not naturally optimized for ultra-low-latency or unmodeled signal classes."
+      }
+    },
+    {
+      "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+      "authors": [
+        "B. P. Abbott",
+        "R. Abbott",
+        "T. D. Abbott",
+        "M. R. Abernathy",
+        "F. Acernese"
+      ],
+      "year": 2016,
+      "venue": "Physical Review Letters (2016)",
+      "arxiv_id": "1602.03837",
+      "paper_type": "research",
+      "key_contribution": "This paper reported GW150914, the first direct detection of gravitational waves and of a binary black hole merger. It validated the matched-filter and coherent analysis framework on real Advanced LIGO O1 data and launched gravitational-wave astronomy as an observational field.",
+      "idea_genome": {
+        "problem_genome": "Can the advanced-detector matched-filter framework produce a confident astrophysical detection in real observing-run data?",
+        "mechanism_genome": "Modeled waveform searches and independent transient analyses were applied to O1 data, with significance assessed against empirical noise backgrounds.",
+        "observation_genome": "A highly significant binary-black-hole signal was detected, confirming both the existence of gravitational waves and stellar-mass black-hole mergers.",
+        "limitation_genome": "Detection succeeded, but the pipeline remained expensive and largely offline, with parameter estimation and alert generation still limited in latency."
+      }
+    },
+    {
+      "title": "GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral",
+      "authors": [
+        "B. P. Abbott",
+        "R. Abbott",
+        "T. D. Abbott",
+        "F. Acernese",
+        "K. Ackley"
+      ],
+      "year": 2017,
+      "venue": "Physical Review Letters (2017)",
+      "arxiv_id": "1710.05832",
+      "paper_type": "research",
+      "key_contribution": "This paper reported GW170817, the first binary neutron star detection, together with its broader multi-messenger context. It established the scientific premium on low-latency detection, sky localization, and rapid parameter estimation because electromagnetic counterparts could be observed within hours.",
+      "idea_genome": {
+        "problem_genome": "Why is low-latency gravitational-wave detection and analysis scientifically essential rather than merely computationally convenient?",
+        "mechanism_genome": "A network detection of a binary-neutron-star inspiral enabled rapid alerts and coordinated electromagnetic follow-up across observatories.",
+        "observation_genome": "The event inaugurated multi-messenger gravitational-wave astronomy and showed that rapid analysis pipelines directly determine counterpart science return.",
+        "limitation_genome": "The event exposed the need for even faster, more automated, and more robust end-to-end detection-to-inference systems for future observing runs."
+      }
+    },
+    {
+      "title": "Deep Neural Networks to Enable Real-time Multimessenger Astrophysics",
+      "authors": [
+        "Daniel George",
+        "E. A. Huerta"
+      ],
+      "year": 2018,
+      "venue": "Physics Letters B (2018)",
+      "arxiv_id": "1701.00008",
+      "paper_type": "research",
+      "key_contribution": "This paper introduced Deep Filtering, using convolutional neural networks for direct gravitational-wave detection and coarse parameter estimation from time-series strain data. It was one of the earliest influential demonstrations that deep learning could approximate matched-filter-like sensitivity while operating much faster at inference time.",
+      "idea_genome": {
+        "problem_genome": "Can gravitational-wave detection be accelerated beyond traditional matched filtering while retaining sensitivity in noisy data?",
+        "mechanism_genome": "Convolutional neural networks are trained on simulated compact-binary signals injected into noise to classify detections and regress source parameters.",
+        "observation_genome": "The study showed that deep networks could recover signals and estimate parameters rapidly, suggesting a path toward real-time analysis.",
+        "limitation_genome": "Training and evaluation were mostly on simulated or simplified noise conditions, leaving robustness to real detector glitches and calibration systematics unresolved."
+      }
+    },
+    {
+      "title": "Detection of gravitational-wave signals from binary neutron star mergers using machine learning",
+      "authors": [
+        "Marlin B. Schäfer",
+        "Frank Ohme",
+        "Alexander H. Nitz"
+      ],
+      "year": 2020,
+      "venue": "Physical Review D (2020)",
+      "arxiv_id": "2006.01509",
+      "paper_type": "research",
+      "key_contribution": "This paper developed a deep-learning architecture specifically targeting real-time detection of binary neutron star signals, which are long-duration and especially important for electromagnetic follow-up. The work emphasized low-latency inference relevant to multi-messenger astronomy in the Advanced LIGO/Virgo era.",
+      "idea_genome": {
+        "problem_genome": "How can deep learning be adapted to the more challenging, long-duration binary-neutron-star signals needed for prompt multi-messenger alerts?",
+        "mechanism_genome": "A specialized neural architecture processes strain data streams to identify binary-neutron-star inspirals with low inference latency.",
+        "observation_genome": "The paper demonstrated that deep models can target binary-neutron-star detection in a regime where rapid alerts are scientifically crucial.",
+        "limitation_genome": "Generalization to real nonstationary detector noise and integration with full production pipelines remained incomplete."
+      }
+    },
+    {
+      "title": "Real-time gravitational-wave science with neural posterior estimation",
+      "authors": [
+        "Maximilian Dax",
+        "Stephen R. Green",
+        "Jonathan Gair",
+        "Jakob H. Macke",
+        "Alessandra Buonanno",
+        "Bernhard Schölkopf"
+      ],
+      "year": 2021,
+      "venue": "Physical Review Letters (2021)",
+      "arxiv_id": "2106.12594",
+      "paper_type": "research",
+      "key_contribution": "DINGO introduced amortized Bayesian inference for gravitational-wave parameter estimation using deep generative modeling with normalizing flows, enabling orders-of-magnitude faster posterior estimation than standard stochastic samplers. It shifted ML for GW astronomy from detection alone to full rapid inference.",
+      "idea_genome": {
+        "problem_genome": "How can gravitational-wave parameter estimation be made fast enough for low-latency scientific interpretation and follow-up?",
+        "mechanism_genome": "A neural density-estimation framework is trained to map detector data directly to posterior distributions over source parameters.",
+        "observation_genome": "The method produced accurate posteriors at dramatically reduced runtime compared with conventional Bayesian samplers, analyzing events in ~20 seconds.",
+        "limitation_genome": "Performance depends on training-distribution coverage and careful handling of waveform systematics, detector artifacts, and out-of-distribution events."
+      }
+    },
+    {
+      "title": "Neural Importance Sampling for Rapid and Reliable Gravitational-Wave Inference",
+      "authors": [
+        "Maximilian Dax",
+        "Stephen R. Green",
+        "Jonathan Gair",
+        "Michael Pürrer",
+        "Jonas Wildberger",
+        "Jakob H. Macke",
+        "Alessandra Buonanno",
+        "Bernhard Schölkopf"
+      ],
+      "year": 2023,
+      "venue": "Physical Review Letters (2023)",
+      "arxiv_id": "2210.05686",
+      "paper_type": "research",
+      "key_contribution": "This paper demonstrated simulation-based, likelihood-free parameter estimation for binary black holes using neural posterior estimation combined with importance sampling for verification. It showed that high-fidelity Bayesian inference can be accelerated to timescales compatible with rapid analysis of observing-run events while maintaining reliability guarantees.",
+      "idea_genome": {
+        "problem_genome": "Can simulation-based inference deliver production-quality gravitational-wave posteriors without the cost of traditional likelihood sampling?",
+        "mechanism_genome": "Neural posterior estimation is trained on simulated waveform-data pairs to amortize inference over the binary-black-hole parameter space, with importance sampling for verification.",
+        "observation_genome": "The study achieved accurate and very fast parameter estimation on 42 BBH events, validating normalizing-flow-based SBI as a serious alternative to conventional samplers.",
+        "limitation_genome": "Extending the approach robustly across source classes, detector states, calibration uncertainty, and real-time deployment remains challenging."
+      }
+    },
+    {
+      "title": "Flexible Gravitational-Wave Parameter Estimation with Transformers",
+      "authors": [
+        "Annalena Kofler",
+        "Maximilian Dax",
+        "Stephen R. Green",
+        "Jonas Wildberger",
+        "Nihar Gupte",
+        "Jakob H. Macke",
+        "Jonathan Gair",
+        "Alessandra Buonanno",
+        "Bernhard Schölkopf"
+      ],
+      "year": 2025,
+      "venue": "arXiv preprint (2025)",
+      "arxiv_id": "2512.02968",
+      "paper_type": "research",
+      "key_contribution": "This paper introduces a transformer-based gravitational-wave parameter estimation framework (Dingo-T1) that flexibly adapts to varying analysis settings while delivering fast, accurate inference across 48 events from the third observing run.",
+      "idea_genome": {
+        "problem_genome": "Paper B addresses the need for scalable, low-latency gravitational-wave parameter estimation that remains robust and usable when detector data, observation quality, or scientific analysis requirements vary across events.",
+        "mechanism_genome": "Its core approach is a transformer neural network for amortized Bayesian inference on gravitational-wave signals, designed to condition on flexible analysis configurations rather than a single fixed setup. This lets one model handle changing detector availability, imperfect data segments, and specialized inference tasks without retraining separate bespoke networks for each case.",
+        "observation_genome": "The paper finds that the transformer achieves rapid parameter estimation with competitive accuracy across multiple analysis scenarios, demonstrating strong flexibility compared with more rigid earlier deep-learning approaches.",
+        "limitation_genome": "An open challenge is ensuring reliable calibration, uncertainty quantification, and generalization to rare real-detector artifacts or out-of-distribution signals in production astrophysical use."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "The second paper is the direct observational success of the mature matched-filter search framework developed in the first. It transforms a pre-detection methodology into a validated discovery pipeline on O1 data."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "GW170817 branches the detection paradigm from BBH to BNS, inaugurating multi-messenger astronomy and demonstrating that low-latency analysis is not merely convenient but scientifically essential for capturing electromagnetic counterparts."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "After GW170817 demonstrated the urgency of low-latency analysis, the field evolved from classical template matching toward deep-learning alternatives aimed at reducing latency and computational cost. Deep Filtering keeps the detection target but changes the mechanism from template matching to learned feature extraction."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "The BNS detection paper narrows the deep-learning idea to the binary-neutron-star regime, where long signals and rapid alerts matter most. It evolves generic deep detection into a low-latency architecture aligned with multi-messenger needs."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "Once deep learning was shown useful for detection, DINGO extends ML into a neighboring niche: parameter estimation. The focus shifts from 'is there a signal?' to 'what are the source properties?' under strict latency constraints."
+    },
+    {
+      "from_idx": 5,
+      "to_idx": 6,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "The later paper strengthens amortized inference with importance sampling for verification, pushing ML inference closer to production-grade GW analysis with reliability guarantees on real observing-run events."
+    },
+    {
+      "from_idx": 6,
+      "to_idx": 7,
+      "taxonomy_type": "Hybridization",
+      "evolution_focus": "The shift from A to B is a hybridization because the field synthesizes gravitational-wave normalizing-flow inference with flexible transformer-based deep learning that can operate across heterogeneous analysis conditions without retraining."
+    }
+  ],
+  "open_question": "Transformer-based parameter estimation can make gravitational-wave inference more flexible and faster, but real deployments still face non-Gaussian glitches, waveform-systematic error, detector drift, and low-latency follow-up pressure. What pipeline would jointly learn detection, denoising, simulation-based inference, and calibration so O4/O5 and next-generation detectors can trigger trustworthy multi-messenger decisions?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in Astrophysics / Gravitational Wave Astronomy."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 8 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2025,
+  "dynamics_distribution": {
+    "Mutation": 4,
+    "Speciation": 1,
+    "Adaptive Radiation": 1,
+    "Hybridization": 1
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "Flexible Gravitational-Wave Parameter Estimation with Transformers",
+      "year": 2025,
+      "venue": "arXiv preprint (2025)",
+      "identifier": "2512.02968",
+      "unresolved_gap": "Transformer-based parameter estimation improves flexibility, but robust deployment still requires calibrated inference under detector glitches, waveform uncertainty, nonstationary noise, and low-latency multi-messenger constraints.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a still-open limitation at the endpoint of this lineage, not a solved benchmark task."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: task-pool trace excluded from the current main arena configuration has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

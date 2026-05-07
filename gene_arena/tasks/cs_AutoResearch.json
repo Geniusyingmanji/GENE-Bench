@@ -1,0 +1,242 @@
+{
+  "trace_id": "cs_AutoResearch",
+  "domain": "cs",
+  "direction": "AutoResearch",
+  "subfield": "AI for Science / Automated Discovery",
+  "frontier_justification": "Automated AI research systems (AI Scientist, AgentRxiv, ARIS-type systems) are at the cutting edge in 2025-2026. The question of whether AI can autonomously generate, execute, and publish peer-review-quality research is actively being answered.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "AutoML-Zero: Evolving Machine Learning Algorithms From Scratch",
+      "authors": [
+        "Esteban Real",
+        "Chen Liang",
+        "David R. So",
+        "Quoc V. Le"
+      ],
+      "year": 2020,
+      "venue": "ICML 2020",
+      "arxiv_id": "2003.03384",
+      "paper_type": "research",
+      "key_contribution": "AutoML-Zero: uses evolutionary search to discover complete ML algorithms (data preprocessing, model, optimizer) from scratch with no human primitives beyond basic math ops.",
+      "idea_genome": {
+        "problem_genome": "Neural architecture search (NAS) still requires human-designed search spaces; can we discover ML algorithms with minimal human priors?",
+        "mechanism_genome": "Evolutionary algorithm over programs: random mutation (insert/remove/modify instructions) + tournament selection; programs executed on tasks as fitness evaluations.",
+        "observation_genome": "Re-discovers gradient descent, normalization, gradient clipping from scratch; finds novel algorithms competitive with hand-designed baselines.",
+        "limitation_genome": "Requires massive parallel compute (thousands of TPUs); limited to small task settings; cannot leverage language model priors or literature knowledge."
+      }
+    },
+    {
+      "title": "FunSearch: Mathematical discoveries from program search with large language models",
+      "authors": [
+        "Bernardino Romera-Paredes",
+        "Mohammadamin Barekatain",
+        "Alexander Novikov",
+        "Matej Balog",
+        "M. Pawan Kumar",
+        "Emilien Dupont",
+        "Francisco J.R. Ruiz",
+        "Jordan S. Ellenberg",
+        "Pengming Wang",
+        "Omar Fawzi",
+        "et al."
+      ],
+      "year": 2024,
+      "venue": "Nature 2024",
+      "arxiv_id": "N/A (Nature 2023.12)",
+      "paper_type": "research",
+      "key_contribution": "FunSearch: LLM proposes Python programs, evaluator scores against mathematical objective, best programs fed back to LLM; discovers new mathematics (cap set problem, bin packing).",
+      "idea_genome": {
+        "problem_genome": "Mathematical discovery requires creative program search; evolutionary search (AutoML-Zero) ignores language prior; LLMs alone cannot verify mathematical correctness.",
+        "mechanism_genome": "Iterative LLM-guided evolution: LLM proposes program mutations, evaluator (computer) runs and scores programs, best programs become context for next generation.",
+        "observation_genome": "FunSearch discovers new cap set bound (exceeding 60 years of human progress); finds better bin packing heuristics; code is mathematically verifiable.",
+        "limitation_genome": "Limited to domains with fast automatic evaluation; LLM proposal quality degrades without strong initial seed; cannot handle unverifiable scientific hypotheses."
+      }
+    },
+    {
+      "title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+      "authors": [
+        "Chris Lu",
+        "Cong Lu",
+        "Robert Tjarko Lange",
+        "Jakob Foerster",
+        "Jeff Clune",
+        "David Ha"
+      ],
+      "year": 2024,
+      "venue": "arXiv 2024 (Sakana AI)",
+      "arxiv_id": "2408.06292",
+      "paper_type": "research",
+      "key_contribution": "AI Scientist: end-to-end pipeline — LLM generates ideas, writes code, runs experiments, analyzes results, writes paper, conducts automated review; 14 papers at ~$15 each.",
+      "idea_genome": {
+        "problem_genome": "FunSearch requires verifiable objective; need AI that can do the full scientific research cycle including hypothesis generation, experimentation, and paper writing.",
+        "mechanism_genome": "Claude/GPT-4 generates ideas from literature seed; writes Python code; runs experiments via subprocess; reads results; writes LaTeX paper; LLM-as-reviewer.",
+        "observation_genome": "Produces 14 ML papers at ~$15/paper; some ideas novel and reviewable; demonstrates feasibility of automated research pipeline end-to-end.",
+        "limitation_genome": "Ideas often incremental; experiments limited to small-scale ML; no cross-paper synthesis; no real peer review; single-agent, no collaboration."
+      }
+    },
+    {
+      "title": "Can Large Language Models Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers",
+      "authors": [
+        "Chenglei Si",
+        "Diyi Yang",
+        "Tatsunori Hashimoto"
+      ],
+      "year": 2024,
+      "venue": "arXiv 2024",
+      "arxiv_id": "2409.04109",
+      "paper_type": "research",
+      "key_contribution": "LLM-generated research ideas rated more novel than human expert ideas by blind reviewers, but lower feasibility; structured AI-scientist pipeline validates idea quality at scale.",
+      "idea_genome": {
+        "problem_genome": "AI Scientist claims to generate research ideas, but are they actually novel? No rigorous human evaluation of AI idea quality vs expert humans.",
+        "mechanism_genome": "Blind comparison: 100+ NLP researchers generate and evaluate ideas; LLM ideas generated via structured prompt with literature; reviewers rate novelty and feasibility.",
+        "observation_genome": "LLM ideas rated more novel (p<0.05) but less feasible than expert ideas; confirms LLMs can explore idea space differently; validates AI Scientist quality.",
+        "limitation_genome": "Blind review on paper ideas, not full executed research; novelty ≠ actual contribution; no execution pipeline; single-domain (NLP)."
+      }
+    },
+    {
+      "title": "AgentRxiv: Towards Collaborative Autonomous Research",
+      "authors": [
+        "Samuel Schmidgall",
+        "Michael Moor"
+      ],
+      "year": 2025,
+      "venue": "arXiv 2025",
+      "arxiv_id": "2503.18102",
+      "paper_type": "research",
+      "key_contribution": "AgentRxiv: multi-agent AI research system with a shared preprint server; agents read each other's work and build on it collaboratively; enables cumulative AI knowledge.",
+      "idea_genome": {
+        "problem_genome": "AI Scientist is single-agent; cannot benefit from iterative feedback, peer discovery, or collaborative knowledge accumulation like human scientific communities.",
+        "mechanism_genome": "Decentralized preprint server shared among autonomous research agents; each agent reads recent papers, proposes ideas building on prior work, executes experiments.",
+        "observation_genome": "AgentRxiv agents show cumulative performance improvement over iterations; collaborative knowledge base improves idea quality vs isolated agents.",
+        "limitation_genome": "Communication overhead scales quadratically; agents may form echo chambers; cross-agent plagiarism and idea recycling; limited to code-executable domains."
+      }
+    },
+    {
+      "title": "Agent Laboratory: Using LLM Agents as Research Assistants",
+      "authors": [
+        "Samuel Schmidgall",
+        "Yusheng Su",
+        "Ze Wang",
+        "Ximeng Sun",
+        "Jialian Wu",
+        "Xiaodong Yu",
+        "Jiang Liu",
+        "Zicheng Liu",
+        "E. Barsoum"
+      ],
+      "year": 2025,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "arxiv_id": "2501.04227",
+      "paper_type": "research",
+      "key_contribution": "Agent Laboratory introduces an autonomous multi-agent LLM framework that takes a human research idea through literature review, experimentation, and report writing to complete the end-to-end research process.",
+      "idea_genome": {
+        "problem_genome": "Paper B addresses the problem of automating the full scientific research workflow in a way that reduces time, cost, and effort while improving the quality of research outputs.",
+        "mechanism_genome": "Its core approach is an LLM-based agent laboratory composed of specialized research assistant agents that coordinate across three stages: literature review, experimentation, and report generation. Rather than relying on a single search-based scientist, it structures the workflow into modular agent roles that execute and hand off subtasks across the research pipeline.",
+        "observation_genome": "The paper shows that the system can autonomously complete end-to-end research projects from a user-provided idea and generate full research reports across this staged pipeline.",
+        "limitation_genome": "A key limitation is that the system still depends on a human-provided research idea and likely inherits LLM weaknesses in reliability, experimental rigor, and literature grounding."
+      }
+    },
+    {
+      "title": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+      "authors": [
+        "Yutaro Yamada",
+        "Robert Tjarko Lange",
+        "Cong Lu",
+        "Shengran Hu",
+        "Chris Lu",
+        "Jakob Foerster",
+        "Jeff Clune",
+        "David Ha"
+      ],
+      "year": 2025,
+      "venue": "arXiv 2025",
+      "arxiv_id": "2504.08066",
+      "paper_type": "research",
+      "key_contribution": "End-to-end agentic system that produced the first entirely AI-generated paper accepted at a peer-reviewed ICLR workshop; uses agentic tree search to navigate hypothesis→experiment→paper pipeline; eliminates reliance on human-coded templates.",
+      "idea_genome": {
+        "problem_genome": "AgentRxiv enables multi-agent collaboration but individual agents still follow linear research pipelines; no systematic exploration of hypothesis space via search-based strategies.",
+        "mechanism_genome": "Tree search over hypothesis→experiment→paper pipeline; vision-language model feedback for figure refinement; expands across diverse ML domains without human-coded templates.",
+        "observation_genome": "One manuscript exceeded average human acceptance threshold at ICLR workshop — first fully AI-generated paper to pass peer review; demonstrates feasibility of workshop-quality automated research.",
+        "limitation_genome": "Operates in isolation without leveraging accumulated scientific community knowledge; single-agent tree search cannot parallelize across complementary research specializations; limited to ML domains with code-executable experiments."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Hybridization",
+      "evolution_focus": "FunSearch hybridizes AutoML-Zero's evolutionary program search with LLM proposal mechanism; LLM replaces blind mutation with semantically-guided program generation."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "FunSearch's LLM+evaluator feedback loop radiates from mathematical program discovery to the full scientific research cycle (hypothesis→experiment→paper)."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Niche Competition",
+      "evolution_focus": "Si et al. rigorously evaluates AI Scientist's core claim (novel ideas) via human study, providing empirical grounding; parallel work validating and extending the AI Scientist paradigm."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "AgentRxiv extends AI Scientist from single-agent to multi-agent with shared knowledge infrastructure; adds collaborative knowledge accumulation."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "From AgentRxiv's multi-agent collaboration paradigm, Agent Laboratory radiates into a broader research-assistant framework that decomposes the scientific process into specialized roles and stages (literature review, experimentation, report generation)."
+    },
+    {
+      "from_idx": 5,
+      "to_idx": 6,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "AI Scientist-v2 improves upon the linear multi-agent pipeline with agentic tree search navigation; same end-to-end automated research paradigm, adds systematic hypothesis space exploration and eliminates reliance on human-coded templates."
+    }
+  ],
+  "open_question": "AI Scientist-v2 produces workshop-accepted papers via tree search but operates in isolation without leveraging accumulated scientific community knowledge. What mechanism would enable a collaborative multi-agent research ecosystem — where AI scientists with complementary specializations build upon each other's results in a persistent shared knowledge base?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in AI for Science / Automated Discovery."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 7 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2025,
+  "dynamics_distribution": {
+    "Hybridization": 1,
+    "Adaptive Radiation": 2,
+    "Niche Competition": 1,
+    "Mutation": 2
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+      "year": 2025,
+      "venue": "arXiv 2025",
+      "identifier": "2504.08066",
+      "unresolved_gap": "Operates in isolation without leveraging accumulated scientific community knowledge; single-agent tree search cannot parallelize across complementary research specializations; limited to ML domains with code-executable experiments.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a limitation that remains unresolved at the endpoint of this lineage."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: task-pool trace excluded from the current main arena configuration has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

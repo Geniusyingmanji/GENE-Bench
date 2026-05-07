@@ -1,0 +1,205 @@
+{
+  "trace_id": "earth_science_EarthquakePrediction",
+  "domain": "earth_science",
+  "direction": "AI Earthquake Prediction",
+  "subfield": "AI-Driven Seismology / Earthquake Detection and Forecasting",
+  "frontier_justification": "This direction remains a May 2026 frontier because ML has renewed earthquake-forecasting research through laboratory precursors and large waveform models, but natural-fault prediction remains fundamentally unresolved. The scientifically defensible frontier is calibrated probabilistic forecasting that fuses lab physics, seismic catalogs, geodesy, and simulations without claiming deterministic short-term prediction.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "Machine Learning Predicts Laboratory Earthquakes",
+      "authors": [
+        "Bertrand Rouet-Leduc",
+        "Claudia Hulbert",
+        "Nicholas Lubbers",
+        "Kipton Barros",
+        "Colin Humphreys",
+        "Paul A. Johnson"
+      ],
+      "year": 2017,
+      "venue": "Geophysical Research Letters (2017)",
+      "arxiv_id": "1702.05774",
+      "paper_type": "research",
+      "key_contribution": "Demonstrated that machine learning can predict the time remaining before laboratory fault failure by listening to acoustic emissions, revealing a previously unrecognized continuous signal from fault zone grain motions that enables forecasting throughout the seismic cycle.",
+      "idea_genome": {
+        "problem_genome": "Can machine learning predict laboratory earthquakes from acoustic signals emitted by a simulated fault, and can it identify precursory signals that human analysts have overlooked?",
+        "mechanism_genome": "Trains gradient-boosted tree models on instantaneous statistical features of the acoustic emission signal from a laboratory shear experiment to predict time-to-failure of the fault.",
+        "observation_genome": "The model accurately predicts time-to-failure throughout the entire laboratory seismic cycle and identifies a low-amplitude continuous acoustic signal previously considered noise as the key predictive feature.",
+        "limitation_genome": "The results are restricted to controlled laboratory conditions with simple fault geometry; transferring the approach to natural earthquakes with complex, heterogeneous faults and sparse monitoring remains undemonstrated."
+      }
+    },
+    {
+      "title": "PhaseNet: A Deep-Neural-Network-Based Seismic Arrival-Time Picking Method",
+      "authors": [
+        "Weiqiang Zhu",
+        "Gregory C. Beroza"
+      ],
+      "year": 2019,
+      "venue": "Geophysical Journal International (2019)",
+      "arxiv_id": "1803.03211",
+      "paper_type": "research",
+      "key_contribution": "Introduced a U-Net-based deep neural network for seismic P- and S-wave arrival-time picking that achieves much higher accuracy and recall than traditional methods, trained on over 700,000 analyst-labelled waveforms from Northern California.",
+      "idea_genome": {
+        "problem_genome": "How to automatically and accurately pick P- and S-wave arrival times from seismic waveforms at scale, replacing labor-intensive manual analysis.",
+        "mechanism_genome": "Adapts the U-Net architecture from biomedical image segmentation to 1D three-component seismic waveforms, outputting probability distributions over P-arrival, S-arrival, and noise classes.",
+        "observation_genome": "PhaseNet achieves significantly higher picking accuracy and recall than existing automated methods and has the potential to dramatically increase the number of usable S-wave observations.",
+        "limitation_genome": "The model operates on single-station waveforms without leveraging multi-station spatial context, and generalization across different geological settings and noise conditions requires further validation."
+      }
+    },
+    {
+      "title": "Earthquake transformer—an attentive deep-learning model for simultaneous earthquake detection and phase picking",
+      "authors": [
+        "S. Mostafa Mousavi",
+        "William L. Ellsworth",
+        "Weiqiang Zhu",
+        "Lindsay Y. Chuang",
+        "Gregory C. Beroza"
+      ],
+      "year": 2020,
+      "venue": "Nature Communications (2020)",
+      "arxiv_id": "N/A",
+      "paper_type": "research",
+      "key_contribution": "Proposed EQTransformer, a multi-task deep learning model with hierarchical attention that simultaneously performs earthquake detection and P/S phase picking on single-station data, detecting twice as many earthquakes as conventional approaches using fewer stations.",
+      "idea_genome": {
+        "problem_genome": "How to simultaneously detect earthquake signals and pick P and S phases in a unified model that captures both local waveform features and global contextual dependencies.",
+        "mechanism_genome": "Combines a deep encoder with three separate decoders using 1D convolutions, bidirectional LSTMs, transformer self-attention, and hierarchical attention to jointly predict detection probability and P/S arrival times.",
+        "observation_genome": "EQTransformer outperforms both traditional and prior deep learning methods; when applied to continuous data from the 2000 Tottori earthquake sequence, it detects and locates twice as many events using less than one-third of the seismic stations.",
+        "limitation_genome": "The model still operates on single-station data and does not exploit spatial coherence across a seismic network; performance on very low signal-to-noise-ratio events and in regions with different geological characteristics needs further study."
+      }
+    },
+    {
+      "title": "SeisCLIP: A seismology foundation model pre-trained by multi-modal data for multi-purpose seismic feature extraction",
+      "authors": [
+        "Xu Si",
+        "Xinming Wu",
+        "Hanlin Sheng",
+        "Jun Zhu",
+        "Zefeng Li"
+      ],
+      "year": 2024,
+      "venue": "IEEE Transactions on Geoscience and Remote Sensing (2024)",
+      "arxiv_id": "2309.02320",
+      "paper_type": "research",
+      "key_contribution": "Introduced SeisCLIP, a CLIP-inspired seismology foundation model that uses contrastive learning across seismic spectrogram and event metadata modalities, enabling multi-purpose feature extraction that transfers effectively to diverse downstream tasks including event classification, localization, and focal mechanism analysis.",
+      "idea_genome": {
+        "problem_genome": "How to build a general-purpose pretrained representation for seismic waveforms that transfers to multiple downstream seismological tasks without task-specific architecture design.",
+        "mechanism_genome": "Uses a transformer encoder on time-frequency spectrograms and an MLP encoder on event metadata (phase and source parameters), jointly pretrained via contrastive learning on a large seismic dataset to align the two modalities.",
+        "observation_genome": "SeisCLIP surpasses task-specific baselines when fine-tuned on event classification, localization, and focal mechanism analysis across distinct geographic regions, demonstrating strong transferability.",
+        "limitation_genome": "The model is pretrained on catalog-derived metadata which may not capture all aspects of seismic waveform information; scalability to truly massive unlabeled waveform archives and real-time streaming applications remains unexplored."
+      }
+    },
+    {
+      "title": "SeisLM: a Foundation Model for Seismic Waveforms",
+      "authors": [
+        "Tianlin Liu",
+        "Jannes Münchmeyer",
+        "Laura Laurenti",
+        "Chris Marone",
+        "Maarten V. de Hoop",
+        "Ivan Dokmanić"
+      ],
+      "year": 2024,
+      "venue": "arXiv (2024)",
+      "arxiv_id": "2410.15765",
+      "paper_type": "research",
+      "key_contribution": "Introduced SeisLM, a BERT-style foundation model for seismic waveforms pretrained with self-supervised contrastive learning on large open-source seismic datasets, achieving state-of-the-art performance when fine-tuned on event detection, phase picking, onset regression, and foreshock-aftershock classification.",
+      "idea_genome": {
+        "problem_genome": "How to pretrain a single large-scale foundation model on raw seismic waveforms that can be efficiently adapted to a wide range of seismological analysis tasks.",
+        "mechanism_genome": "Uses an encoder-only transformer architecture inspired by Wav2Vec2 and BERT, pretrained with self-supervised contrastive learning on massive unlabeled seismic waveform collections, then fine-tuned on specific downstream tasks.",
+        "observation_genome": "SeisLM excels across multiple seismological tasks including event detection, phase picking, onset time regression, and foreshock-aftershock classification after fine-tuning, outperforming task-specific models.",
+        "limitation_genome": "The model is primarily evaluated on well-curated benchmark datasets; robustness under real-time operational conditions, noisy field data, and extreme events remains to be demonstrated at scale."
+      }
+    },
+    {
+      "title": "Machine learning predicts meter-scale laboratory earthquakes",
+      "authors": [
+        "Reiju Norisugi",
+        "Yoshihiro Kaneko",
+        "Bertrand Rouet-Leduc"
+      ],
+      "year": 2025,
+      "venue": "Nature Communications (2025)",
+      "arxiv_id": "N/A",
+      "paper_type": "research",
+      "key_contribution": "Demonstrated that machine learning trained on foreshock catalogs can accurately predict meter-scale laboratory earthquakes, bridging the critical scale gap between centimeter-scale lab experiments and natural faults and revealing that fault creep stress evolution is the key predictive signal.",
+      "idea_genome": {
+        "problem_genome": "Can ML-based earthquake prediction, previously demonstrated only on centimeter-scale lab faults, generalize to meter-scale experiments that better approximate the complexity of natural fault systems?",
+        "mechanism_genome": "Trains machine learning models on network representations of foreshock event catalogs from meter-scale biaxial shear experiments to predict time-to-failure of mainshocks, exploiting the evolution of shear stress on creeping fault regions.",
+        "observation_genome": "The model accurately predicts the time-to-failure of meter-scale mainshocks from seconds to milliseconds before failure, and identifies fault creep stress as the primary predictive variable, providing physical insight into the forecasting mechanism.",
+        "limitation_genome": "The experiments remain in controlled laboratory settings; transferring these insights to natural faults with heterogeneous materials, complex geometries, and sparse instrumentation is the central unsolved challenge."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "Rouet-Leduc et al. (2017) demonstrated that ML can predict laboratory earthquakes from acoustic signals, establishing the viability of data-driven seismology. PhaseNet (2019) represents an adaptive radiation of this paradigm into a fundamentally different ecological niche: instead of predicting fault failure from lab acoustics, it applies deep learning to the operational seismological task of arrival-time picking from field recordings at scale. The core insight that ML can extract meaningful seismic signals transfers, but the architecture (U-Net), data domain (field waveforms), and application (catalog building) are entirely new."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "EQTransformer mutates the PhaseNet paradigm by replacing the U-Net with a more complex multi-task architecture incorporating transformers, LSTMs, and hierarchical attention. While PhaseNet focused solely on phase picking, EQTransformer adds simultaneous earthquake detection as a joint objective. The key evolutionary change is the architectural mutation from convolutional segmentation to attention-based multi-task learning, achieving substantially higher detection completeness."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Hybridization",
+      "evolution_focus": "SeisCLIP hybridizes two previously separate paradigms: the task-specific seismic waveform processing exemplified by EQTransformer and the contrastive multi-modal pretraining framework from computer vision (CLIP). Instead of training a model end-to-end for one task, SeisCLIP aligns seismic spectrograms with event metadata in a shared embedding space, creating a general-purpose foundation that can be adapted to multiple downstream tasks. This cross-pollination of vision-language pretraining with seismology represents a genuine hybridization."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Niche Competition",
+      "evolution_focus": "SeisLM competes directly with SeisCLIP in the niche of seismology foundation models, but takes a fundamentally different pretraining approach. While SeisCLIP relies on multi-modal contrastive learning between spectrograms and metadata, SeisLM uses self-supervised masked prediction on raw waveforms inspired by BERT and Wav2Vec2, dispensing with the need for metadata. Both target the same downstream tasks, but SeisLM argues that waveform-only self-supervision is more scalable and captures richer temporal structure."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "The lineage speciates from the foundation-model-for-waveform-analysis branch back toward earthquake prediction. While SeisLM perfected general waveform understanding, Norisugi et al. (2025) returns to the original earthquake forecasting goal of Rouet-Leduc (2017) but at a qualitatively new scale. By demonstrating ML prediction of meter-scale laboratory earthquakes from foreshock catalogs, this work occupies a new species niche: bridging lab-scale and natural-scale earthquake prediction, informed by the decade of ML seismology advances but targeting temporal forecasting rather than waveform processing."
+    }
+  ],
+  "open_question": "Meter-scale laboratory earthquake prediction shows that ML can exploit precursory fault signals, but extrapolation to natural faults remains unresolved because sensors are sparse, fault states are hidden, and false alarms are costly. What physics-informed seismic foundation model would convert lab precursors, earthquake catalogs, geodesy, and simulations into calibrated probabilistic forecasting for natural faults without overclaiming deterministic prediction?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in AI-Driven Seismology / Earthquake Detection and Forecasting."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 6 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2025,
+  "dynamics_distribution": {
+    "Adaptive Radiation": 1,
+    "Mutation": 1,
+    "Hybridization": 1,
+    "Niche Competition": 1,
+    "Speciation": 1
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "Machine learning predicts meter-scale laboratory earthquakes",
+      "year": 2025,
+      "venue": "Nature Communications (2025)",
+      "identifier": "N/A",
+      "unresolved_gap": "Meter-scale laboratory results narrow the scale gap, but reliable natural-fault forecasting remains unresolved because real faults are heterogeneous, sparsely instrumented, and costly to false-alarm.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a still-open limitation at the endpoint of this lineage, not a solved benchmark task."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: active arena trace has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

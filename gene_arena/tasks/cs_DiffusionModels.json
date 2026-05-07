@@ -1,0 +1,198 @@
+{
+  "trace_id": "cs_DiffusionModels",
+  "domain": "cs",
+  "direction": "DiffusionModels",
+  "subfield": "Generative Models / Computer Vision",
+  "frontier_justification": "Diffusion models dominate image/video generation in 2025-2026. The shift from U-Net to DiT architectures (Sora, FLUX) and extension to video/3D world modeling is the active frontier, with physics-grounded generation and real-time inference as open challenges.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "Denoising Diffusion Probabilistic Models",
+      "authors": [
+        "Jonathan Ho",
+        "Ajay Jain",
+        "Pieter Abbeel"
+      ],
+      "year": 2020,
+      "venue": "NeurIPS 2020",
+      "arxiv_id": "2006.11239",
+      "paper_type": "research",
+      "key_contribution": "DDPM: establishes the modern diffusion framework — forward Markov chain adds Gaussian noise, reverse process learned by a U-Net predicting noise.",
+      "idea_genome": {
+        "problem_genome": "GANs are unstable to train and mode-collapse; VAEs have blurry outputs; need a principled probabilistic generative model for high-quality images.",
+        "mechanism_genome": "T-step Markov forward process q(x_t|x_{t-1}) = N(sqrt(1-β)x_{t-1}, βI); reverse p_θ(x_{t-1}|x_t) learned by U-Net noise predictor; ELBO training.",
+        "observation_genome": "DDPM achieves FID 3.17 on CIFAR-10, surpassing GANs; high perceptual quality; but slow inference (1000 steps).",
+        "limitation_genome": "1000 DDPM steps required for high-quality samples; sampling is extremely slow; operates in pixel space limiting resolution."
+      }
+    },
+    {
+      "title": "Denoising Diffusion Implicit Models",
+      "authors": [
+        "Jiaming Song",
+        "Chenlin Meng",
+        "Stefano Ermon"
+      ],
+      "year": 2021,
+      "venue": "ICLR 2021",
+      "arxiv_id": "2010.02502",
+      "paper_type": "research",
+      "key_contribution": "DDIM: non-Markovian forward process enables deterministic sampling in 10-50 steps instead of 1000, 10-50x speedup with similar quality.",
+      "idea_genome": {
+        "problem_genome": "DDPM requires 1000 inference steps; real-time or interactive generation is infeasible.",
+        "mechanism_genome": "Reparameterize forward process as non-Markovian; derive deterministic ODE-based reverse sampler (DDIM); reuse DDPM-trained model directly.",
+        "observation_genome": "DDIM achieves comparable FID with 50 steps vs DDPM 1000 steps; deterministic sampling enables meaningful latent interpolation.",
+        "limitation_genome": "Still operates in pixel space; high-resolution generation requires enormous U-Net; latent space not semantically structured."
+      }
+    },
+    {
+      "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "authors": [
+        "Robin Rombach",
+        "Andreas Blattmann",
+        "Dominik Lorenz",
+        "Patrick Esser",
+        "Björn Ommer"
+      ],
+      "year": 2022,
+      "venue": "CVPR 2022",
+      "arxiv_id": "2112.10752",
+      "paper_type": "research",
+      "key_contribution": "LDM (Stable Diffusion): run diffusion in a compressed VAE latent space; text conditioning via cross-attention; enables high-resolution generation at affordable compute.",
+      "idea_genome": {
+        "problem_genome": "Pixel-space diffusion is computationally prohibitive at high resolution; 512×512 generation too slow for practical use.",
+        "mechanism_genome": "Train VAE to compress images 8x; apply DDIM diffusion in latent space (64×64 latents); text conditioning via cross-attention with CLIP text encoder.",
+        "observation_genome": "Stable Diffusion achieves FID comparable to pixel-space models at 8x lower compute; enables 512×512 generation on consumer GPUs.",
+        "limitation_genome": "U-Net inductive bias limits scalability; text alignment can fail on complex compositions; video generation not supported natively."
+      }
+    },
+    {
+      "title": "Scalable Diffusion Models with Transformers",
+      "authors": [
+        "William Peebles",
+        "Saining Xie"
+      ],
+      "year": 2023,
+      "venue": "ICCV 2023",
+      "arxiv_id": "2212.09748",
+      "paper_type": "research",
+      "key_contribution": "DiT: replaces U-Net backbone with Vision Transformer; diffusion model quality scales predictably with transformer size (Gflops).",
+      "idea_genome": {
+        "problem_genome": "U-Net's inductive biases limit scalability; no clear relationship between model size and generation quality for diffusion models.",
+        "mechanism_genome": "Patchify latent space; apply standard ViT transformer blocks with adaLN-Zero conditioning for timestep and class; scale model parameters.",
+        "observation_genome": "DiT-XL/2 achieves FID 2.27 on ImageNet 256×256; generation quality scales as power law with Gflops; scalable architecture.",
+        "limitation_genome": "Original DiT is class-conditional only; text conditioning requires additional cross-attention; video generation requires 3D extension."
+      }
+    },
+    {
+      "title": "Sora: Video generation models as world simulators",
+      "authors": [
+        "OpenAI"
+      ],
+      "year": 2024,
+      "venue": "OpenAI Technical Report 2024",
+      "arxiv_id": "N/A",
+      "paper_type": "research",
+      "key_contribution": "Sora: extends DiT to video generation via spatiotemporal patches; generates up to 60-second consistent videos; positions video diffusion as world simulation.",
+      "idea_genome": {
+        "problem_genome": "Generating long, consistent, physically plausible videos with controllable camera motion and diverse content remains unsolved.",
+        "mechanism_genome": "Spatiotemporal patch tokenization; DiT architecture applied to compressed video latents; variable-length video generation via conditioning.",
+        "observation_genome": "Sora generates 1-minute HD videos with temporal consistency; emergent 3D consistency; physics-plausible scenes; controllable via text.",
+        "limitation_genome": "Physical simulation errors (object permanence, fluid dynamics); no interactive control; generation latency; limited open access for research."
+      }
+    },
+    {
+      "title": "DreamWorld: Unified World Modeling in Video Generation",
+      "authors": [
+        "Boming Tan",
+        "Xiangdong Zhang",
+        "Ning Liao",
+        "Yuqing Zhang",
+        "Shaofeng Zhang",
+        "Xue Yang",
+        "Qi Fan",
+        "Yanyong Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "arxiv_id": "2603.00466",
+      "paper_type": "research",
+      "key_contribution": "Joint World Modeling Paradigm: simultaneously predicts video pixels and world-model features (temporal dynamics, spatial geometry, semantic consistency); bridges diffusion video generation with world-model understanding; introduces Consistent Constraint Annealing and Multi-Source Inner-Guidance.",
+      "idea_genome": {
+        "problem_genome": "Sora generates visually consistent videos but lacks grounding in physical world structure; generated scenes are surface-level without explicit world-model understanding.",
+        "mechanism_genome": "Joint optimization over video pixels and foundation model world features; Consistent Constraint Annealing gradually applies world-level constraints during training; Multi-Source Inner-Guidance enforces learned priors at inference time.",
+        "observation_genome": "DreamWorld surpasses competing models on VBench benchmark; demonstrates measurable improvements in temporal dynamics and spatial geometry consistency over pixel-only generation.",
+        "limitation_genome": "Jointly models video and world features but cannot interact with or reason about the generated world; no mechanism for causal action-consequence modeling in generated worlds."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "DDIM derives non-Markovian forward process from DDPM theory; uses same trained U-Net but enables deterministic fast sampling. Same model, fundamentally different inference paradigm."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "DDIM's fast sampling mechanism radiates to latent space: apply diffusion on compressed VAE latents rather than pixels, enabling high-resolution generation in a new computational niche."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "DiT replaces LDM's U-Net backbone with pure Vision Transformer; shifts inductive bias from convolutional locality to global self-attention; establishes new scalable architecture paradigm."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "DiT's spatially scalable transformer paradigm radiates from image to video/world modeling domain via spatiotemporal patch tokenization."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "DreamWorld shifts from surface-level video pixel generation to physics-aware world model generation; paradigm shift from generating plausible appearances to jointly modeling world-model features."
+    }
+  ],
+  "open_question": "DreamWorld jointly models video pixels and world features but cannot interact with or reason about the generated world. What mechanism would enable an interactive world model — where actions taken in the generated world causally affect future world states in physically consistent ways?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in Generative Models / Computer Vision."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 6 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2026,
+  "dynamics_distribution": {
+    "Mutation": 1,
+    "Adaptive Radiation": 2,
+    "Speciation": 2
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "DreamWorld: Unified World Modeling in Video Generation",
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "identifier": "2603.00466",
+      "unresolved_gap": "Jointly models video and world features but cannot interact with or reason about the generated world; no mechanism for causal action-consequence modeling in generated worlds.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a limitation that remains unresolved at the endpoint of this lineage."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: active arena trace has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

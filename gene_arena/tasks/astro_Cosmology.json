@@ -1,0 +1,237 @@
+{
+  "trace_id": "astro_Cosmology",
+  "domain": "astronomy",
+  "direction": "Cosmological Simulation and Parameter Estimation",
+  "subfield": "Astrophysics / Computational Cosmology",
+  "frontier_justification": "This direction remains a May 2026 frontier because cosmology is moving from handcrafted summary statistics toward field-level simulation-based inference for Rubin/LSST, Euclid, and Roman-era surveys. The latest benchmarks clarify posterior quality and simulation efficiency, but trustworthy cosmological constraints still depend on robustness to baryonic feedback, intrinsic alignments, masks, selection effects, photometric-redshift uncertainty, and simulator misspecification.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "The IllustrisTNG simulations: public data release",
+      "authors": [
+        "Dylan Nelson",
+        "Volker Springel",
+        "Annalisa Pillepich",
+        "Vicente Rodriguez-Gomez",
+        "Paul Torrey",
+        "Lars Hernquist"
+      ],
+      "year": 2019,
+      "venue": "Computational Astrophysics and Cosmology (2019)",
+      "arxiv_id": "1812.05609",
+      "paper_type": "research",
+      "key_contribution": "This paper released the public data products of the IllustrisTNG cosmological magnetohydrodynamical simulations, providing a widely used high-fidelity forward model of galaxy formation and large-scale structure. It established a community benchmark for studying how baryonic physics affects cosmological observables relevant to parameter estimation.",
+      "idea_genome": {
+        "problem_genome": "Cosmological inference requires realistic simulations that include nonlinear structure formation and baryonic feedback, but such data products were not broadly accessible at scale.",
+        "mechanism_genome": "Large-volume, high-resolution cosmological MHD simulations with subgrid galaxy-formation physics were run and publicly released with catalogs, merger trees, and field data.",
+        "observation_genome": "The release enabled systematic studies of baryonic effects on matter and galaxy statistics and became a standard reference simulation suite for downstream inference work.",
+        "limitation_genome": "IllustrisTNG is high fidelity but computationally expensive and not designed as a dense parameter grid for rapid cosmological parameter exploration."
+      }
+    },
+    {
+      "title": "Modeling baryonic physics in future weak lensing surveys",
+      "authors": [
+        "Hung-Jin Huang",
+        "Tim Eifler",
+        "Rachel Mandelbaum",
+        "Scott Dodelson"
+      ],
+      "year": 2019,
+      "venue": "Monthly Notices of the Royal Astronomical Society (2019)",
+      "arxiv_id": "1809.01146",
+      "paper_type": "research",
+      "key_contribution": "Using hydrodynamical simulations, this paper quantified how baryonic physics biases weak-lensing two-point statistics and therefore cosmological parameter constraints. It helped motivate the need for simulation-aware inference pipelines that explicitly model baryonic uncertainty rather than ignoring it.",
+      "idea_genome": {
+        "problem_genome": "Weak-lensing cosmology can be biased if baryonic feedback alters the matter distribution relative to dark-matter-only predictions.",
+        "mechanism_genome": "The paper compared weak-lensing statistics derived from hydrodynamical and dark-matter-only simulations to estimate parameter biases induced by baryons.",
+        "observation_genome": "It showed that baryonic effects can significantly shift inferred cosmological parameters, especially for precision weak-lensing analyses.",
+        "limitation_genome": "The analysis demonstrated the problem but did not provide a scalable framework for jointly varying cosmology and astrophysical feedback across broad parameter spaces."
+      }
+    },
+    {
+      "title": "sbi: A toolkit for simulation-based inference",
+      "authors": [
+        "Alvaro Tejero-Cantero",
+        "Jan Boelts",
+        "Michael Deistler",
+        "Jan-Matthis Lueckmann",
+        "Conor Durkan",
+        "Pedro J. Gonçalves",
+        "David S. Greenberg",
+        "Jakob H. Macke"
+      ],
+      "year": 2020,
+      "venue": "Journal of Open Source Software (2020)",
+      "arxiv_id": "2007.09114",
+      "paper_type": "research",
+      "key_contribution": "This paper presented sbi, a general-purpose software toolkit implementing modern neural simulation-based inference methods such as neural posterior estimation, neural likelihood estimation, and neural ratio estimation. It provided the practical machinery needed to turn expensive cosmological simulators and simulation suites into posterior estimators without explicit likelihoods.",
+      "idea_genome": {
+        "problem_genome": "Many scientific simulators, including cosmological ones, have intractable likelihoods, making standard Bayesian inference difficult.",
+        "mechanism_genome": "The toolkit wraps simulators with neural density-estimation and classifier-based SBI algorithms, enabling amortized or sequential posterior inference from simulated data.",
+        "observation_genome": "It standardized and democratized SBI workflows, making them accessible for domains like cosmology where forward models are available but analytic likelihoods are not.",
+        "limitation_genome": "The toolkit is domain-agnostic; success in cosmology still depends on suitable simulation design, summary choices or field-level representations, and robustness to simulation mismatch."
+      }
+    },
+    {
+      "title": "The CAMELS project: Cosmology and Astrophysics with MachinE Learning Simulations",
+      "authors": [
+        "Francisco Villaescusa-Navarro",
+        "Daniel Anglés-Alcázar",
+        "Shy Genel",
+        "David N. Spergel",
+        "Rachel S. Somerville",
+        "Lars Hernquist"
+      ],
+      "year": 2021,
+      "venue": "The Astrophysical Journal (2021)",
+      "arxiv_id": "2010.00619",
+      "paper_type": "research",
+      "key_contribution": "CAMELS introduced a large suite of thousands of cosmological hydrodynamical and N-body simulations spanning cosmological and astrophysical feedback parameters, explicitly designed for machine learning and inference. It transformed the field from single high-fidelity simulations toward structured simulation ensembles suitable for emulation and likelihood-free inference.",
+      "idea_genome": {
+        "problem_genome": "Precision cosmology needs simulation suites that jointly vary cosmology and baryonic physics densely enough for learning-based inference.",
+        "mechanism_genome": "The project generated thousands of simulations across parameter grids using multiple galaxy-formation models, with standardized outputs for downstream ML tasks.",
+        "observation_genome": "CAMELS demonstrated that broad, simulation-based exploration of cosmology-plus-astrophysics parameter space is feasible and useful for training emulators and inference models.",
+        "limitation_genome": "Although far more scalable than flagship simulations, CAMELS still requires methods that can compress high-dimensional outputs and perform calibrated posterior inference efficiently."
+      }
+    },
+    {
+      "title": "DeepLSS: Breaking Parameter Degeneracies in Large-Scale Structure with Deep-Learning Analysis of Combined Probes",
+      "authors": [
+        "Tomasz Kacprzak",
+        "Janis Fluri"
+      ],
+      "year": 2022,
+      "venue": "Physical Review X (2022)",
+      "arxiv_id": "2203.09616",
+      "paper_type": "research",
+      "key_contribution": "DeepLSS developed a deep-learning framework for extracting cosmological information directly from large-scale-structure image data, moving beyond handcrafted summary statistics. It showed that neural networks can recover cosmological parameters from field-level maps more efficiently than traditional low-order summaries in simulation settings.",
+      "idea_genome": {
+        "problem_genome": "Traditional summary statistics such as power spectra can discard non-Gaussian information present in nonlinear large-scale-structure maps.",
+        "mechanism_genome": "Convolutional neural networks were trained on simulated image-like LSS data to regress or infer cosmological parameters directly from fields.",
+        "observation_genome": "The method demonstrated improved information extraction from map-level data relative to standard summary-based approaches in controlled experiments.",
+        "limitation_genome": "Neural field-level estimators need calibration, uncertainty quantification, and robustness to baryons, noise, and survey systematics before they can be trusted for precision cosmology."
+      }
+    },
+    {
+      "title": "Accurate field-level weak lensing inference for precision cosmology",
+      "authors": [
+        "Alan Junzhe Zhou",
+        "Xiangchong Li",
+        "Scott Dodelson",
+        "Rachel Mandelbaum"
+      ],
+      "year": 2024,
+      "venue": "Physical Review D (2024)",
+      "arxiv_id": "2312.08934",
+      "paper_type": "research",
+      "key_contribution": "This paper advanced weak-lensing parameter estimation by combining field-level map information with simulation-based inference and differentiable statistics. It pushed the lineage from simulation suites and neural summaries toward calibrated posterior inference directly from weak-lensing mass maps.",
+      "idea_genome": {
+        "problem_genome": "Weak-lensing analyses need to infer cosmological parameters from high-dimensional maps while preserving non-Gaussian information and obtaining valid posteriors.",
+        "mechanism_genome": "The method uses field-level inference on weak-lensing map representations enhanced by differentiable mass-map statistics to learn posteriors from simulations.",
+        "observation_genome": "It showed that field-level inference can tighten cosmological constraints over simpler summary-statistic pipelines in simulated weak-lensing settings.",
+        "limitation_genome": "The remaining challenge is trustworthy deployment on real survey data under domain shift, intrinsic alignments, baryonic uncertainty, masking, and photometric-redshift systematics."
+      }
+    },
+    {
+      "title": "Simulation-based inference benchmark for weak lensing cosmology",
+      "authors": [
+        "Justine Zeghal",
+        "Denise Lanzieri",
+        "François Lanusse",
+        "Alexandre Boucaud",
+        "Gilles Louppe",
+        "Eric Aubourg",
+        "Adrian E. Bayer",
+        "The LSST Dark Energy Science Collaboration"
+      ],
+      "year": 2025,
+      "venue": "Astronomy & Astrophysics 699, A327 (2025)",
+      "arxiv_id": "2409.17975",
+      "paper_type": "research",
+      "key_contribution": "This paper benchmarks full-field simulation-based inference for weak-lensing cosmology using the sbi_lens differentiable log-normal forward model for LSST Y10-like convergence maps. It compares explicit full-field inference with implicit neural-likelihood approaches and quantifies the simulation cost needed to recover calibrated cosmological posteriors.",
+      "idea_genome": {
+        "problem_genome": "Field-level weak-lensing inference can preserve non-Gaussian cosmological information, but the field lacks standardized benchmarks for posterior quality, simulation efficiency, and the role of differentiable forward models.",
+        "mechanism_genome": "The work builds a controlled weak-lensing SBI benchmark around differentiable log-normal convergence-map simulations, then compares explicit HMC-style full-field inference with implicit neural-likelihood estimation using compressed sufficient statistics.",
+        "observation_genome": "Explicit and implicit full-field inference produce consistent cosmological constraints in the benchmark; implicit inference requires far fewer simulations for posterior estimation after neural compression, while differentiability is most critical for explicit full-field sampling.",
+        "limitation_genome": "The benchmark still relies on a simplified log-normal forward model rather than the full complexity of real survey systematics, baryonic feedback, intrinsic alignments, masks, and photometric-redshift uncertainties."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "After high-fidelity hydrodynamical simulations became available, the next step was to quantify their impact on actual cosmological observables. The second paper specializes this capability to weak-lensing two-point statistics and shows that baryonic physics materially biases parameter estimation."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Hybridization",
+      "evolution_focus": "Once baryonic effects on lensing constraints were recognized as a major problem requiring simulation-aware pipelines, the sbi toolkit hybridized general neural density-estimation methods with simulation-based workflows, providing the practical machinery for likelihood-free Bayesian inference from simulators."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "With SBI tools available, CAMELS expanded the simulation paradigm from a few expensive runs to a broad ensemble of thousands of simulations spanning cosmology and feedback parameters. This made systematic learning and inference over joint parameter spaces possible at an unprecedented scale."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "With both simulation suites and SBI tools in hand, the field mutated from summary-based inference toward direct learning from high-dimensional structure maps. DeepLSS embodies this shift by using neural networks to extract cosmological information from image-like LSS data."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "DeepLSS showed that field-level neural methods can capture more information, and the next step was to turn that representational power into calibrated posteriors for weak lensing. The later paper does this by integrating field-level map statistics with simulation-based inference for cosmological parameter estimation."
+    },
+    {
+      "from_idx": 5,
+      "to_idx": 6,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "After field-level weak-lensing inference showed that map-level information can tighten cosmological constraints, the benchmark paper mutates the lineage toward evaluation methodology: it keeps the weak-lensing SBI mechanism but adds a controlled differentiable forward model, explicit-vs-implicit inference comparison, posterior-quality metrics, and simulation-cost accounting."
+    }
+  ],
+  "open_question": "The weak-lensing simulation-based-inference benchmark shows that field-level posterior estimation can be standardized, but its simplified log-normal simulator omits the systematics that dominate real Rubin, Euclid, and Roman analyses. What inference framework would remain calibrated under baryonic feedback, intrinsic alignments, masking, selection effects, and photometric-redshift uncertainty while preserving the non-Gaussian information needed for unbiased dark-energy and structure-growth constraints?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in Astrophysics / Computational Cosmology."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 7 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2025,
+  "dynamics_distribution": {
+    "Speciation": 1,
+    "Adaptive Radiation": 1,
+    "Hybridization": 1,
+    "Mutation": 3
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "Simulation-based inference benchmark for weak lensing cosmology",
+      "year": 2025,
+      "venue": "Astronomy & Astrophysics 699, A327 (2025)",
+      "identifier": "2409.17975",
+      "unresolved_gap": "The latest SBI benchmark standardizes field-level weak-lensing inference, but real survey deployment still requires calibration under baryonic feedback, intrinsic alignments, masks, selection effects, and photometric-redshift systematics.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a still-open limitation at the endpoint of this lineage, not a solved benchmark task."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: task-pool trace excluded from the current main arena configuration has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

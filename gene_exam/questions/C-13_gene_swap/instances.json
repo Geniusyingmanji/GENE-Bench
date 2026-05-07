@@ -1,0 +1,702 @@
+[
+  {
+    "instance_id": "C-13_gene_swap_000",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. Compared with prior two-track or staged pipelines, this work adds a third coordinate track with bidirectional coupling so structure prediction and complex assembly are handled in one integrated end-to-end model.\nG2. The method still relies on cropped or merged predictions for large proteins and does not fully eliminate accuracy and scaling challenges for very large or difficult targets.\nG3. RoseTTAFold uses a unified three-track neural network that jointly updates 1D sequence features, 2D distance-orientation representations, and 3D coordinates through attention-based information exchange and outputs atomic structures end-t [text omitted]\nG4. Accurate end-to-end prediction of monomeric and multimeric protein 3D structures directly from amino acid sequence for structure modeling and experimental structure determination.\n\nTarget genome genes:\nH1. Predicting accurate three-dimensional protein structures directly from amino acid sequences in template-free or weak-template settings.\nH2. The method still depends heavily on high-quality multiple sequence alignments and a hand-designed optimization pipeline rather than learning coordinates fully end-to-end.\nH3. Compared with prior contact-based or fragment-assembly approaches, it replaces sparse contact predictions with learned distograms and direct gradient-based minimization of a differentiable potential.\nH4. The system builds MSAs, extracts sequence/profile/covariation features, uses a deep residual dilated convolutional network to predict inter-residue distance distributions and torsion angles, converts these into a differentiable protein-s [text omitted]\n\nSwapped-out B gene: H4\nReplacement gene: The authors built a low-temperature particle-injection and fluorescence-imaging system that launches polymer particles with ultrasound into superfluid helium-4, tracks their gravity-driven trajectories, measures temperature-dependent velocity statistics acr [text omitted]\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "mechanism",
+      "result": "Lineage broken"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "driver_gene_replaced",
+      "source": "science_supplement",
+      "trace_id": "golden_1893_life_science_蛋白质结构预测",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "domain": "science",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Niche Competition"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_001",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. The method still depends on approximation-based linearization and evaluation is presented numerically rather than with guarantees or broad real-world validation, so robustness outside the tested conditions is unclear.\nG2. Compared with prior GaBP-based rigid body localization methods that required an accurate orientation prior, this work relaxes that requirement by replacing the small-error orientation linearization with a quadratic angle approximation.\nG3. Range-based rigid body localization in 3D using Gaussian belief propagation when the target orientation prior may be inaccurate or largely deviated from the true pose.\nG4. The paper introduces a quadratic angle approximation to linearize relative orientation errors and then derives Gaussian belief propagation message-passing rules to jointly estimate the rigid body's translation vector and rotation matrix [text omitted]\n\nTarget genome genes:\nH1. The work is limited to prototype demonstrations that still leave optimization challenges in layout, matching, and overall filter performance before broader practical deployment.\nH2. Compared with prior acoustic filter work centered on narrower-band or non-lattice resonator implementations, this paper extends XBAR technology to lattice architectures that realize substantially wider bandwidth at about 20 GHz with low [text omitted]\nH3. It implements direct-lattice and layout-balanced-lattice filter topologies using laterally excited bulk acoustic resonators fabricated in periodically poled piezoelectric film thin-film lithium niobate and evaluates them under conjugate [text omitted]\nH4. The paper addresses the design and demonstration of compact wideband RF acoustic lattice filters around 20 GHz using thin-film lithium niobate XBAR resonators for next-generation wireless and sensing front ends.\n\nSwapped-out B gene: H2\nReplacement gene: The paper proposes DAMSA as a beam-dump experiment at the PIP-II LINAC with an ultra-short baseline of about one meter and a compact rare-decay detector, plus a staged Little DAMSA Path-Finder test using 300 MeV electrons at FAST to validate detector and ba [text omitted]\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "observation",
+      "result": "Lineage preserved"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "passenger_gene_replaced",
+      "source": "science_supplement",
+      "trace_id": "golden_1880_energy_34",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "domain": "science",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Mutation"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_002",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. It develops a correction framework that removes correlated errors-in-variables from transaction-price-based signals and return denominators and eliminates asymmetric ex-post return filtering that leaks future information into factor cons [text omitted]\nG2. Compared with prior corporate bond factor work that used raw TRACE-style transaction prices and ex-post filtered returns, this study shows those standard practices mechanically inflate apparent factor performance and provides corrected e [text omitted]\nG3. This paper addresses the replication and validity of reported corporate bond factor premia in empirical asset pricing research.\nG4. The paper mainly diagnoses and corrects biases in existing factor studies rather than proposing many new economically motivated bond factors or testing all possible alternative data constructions.\n\nTarget genome genes:\nH1. High-dimensional financial return scenario generation under small-sample conditions using latent factor structure.\nH2. Compared with prior diffusion models and classical nonparametric approaches that suffer directly from ambient dimensionality, this work explicitly injects econometric factor structure into diffusion modeling and proves nonasymptotic guar [text omitted]\nH3. The paper builds a diffusion generative model whose score function is decomposed through time-varying orthogonal projections onto a low-dimensional latent factor subspace and encoded in a tailored neural architecture\nH4. The framework depends on the validity and recoverability of a low-dimensional factor structure, which may limit performance when returns exhibit weak, unstable, or misspecified factors.\n\nSwapped-out B gene: H2\nReplacement gene: It develops proof-theoretically tame logical systems and general proof-mining metatheorems, plus an intensional treatment of infinite unions and a transfer principle for convergence modes, to formalize probabilistic reasoning and extract uniform computation [text omitted]\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "observation",
+      "result": "Lineage preserved"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "passenger_gene_replaced",
+      "source": "science_supplement",
+      "trace_id": "golden_1873_economics_27",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "domain": "science",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Mutation"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_003",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. The attack depends on obtaining many timing samples and on implementation-specific data-dependent latency in arithmetic routines, so its effectiveness is reduced by low-resolution timing, high noise, or constant-time code.\nG2. This paper targets the problem of recovering long-term secret keys from practical implementations of public-key cryptosystems such as Diffie-Hellman, RSA, and DSS.\nG3. A timing side-channel attack statistically correlates many observed execution times of modular exponentiation and related arithmetic with hypotheses about secret-dependent intermediate operations caused by branches, loop lengths, carries\nG4. Compared with prior cryptanalysis focused on mathematical weaknesses or more invasive leakage channels, this work showed that ordinary software runtime alone can be exploited as a practical side channel against standard public-key implem [text omitted]\n\nTarget genome genes:\nH1. It introduces a cache-timing attack that repeatedly measures access latency to chosen memory locations to detect cache hits and evictions caused by victim secret-dependent table lookups\nH2. The attack depends on the adversary being able to run code on the same machine and repeatedly probe shared-cache behavior, so it is less applicable when such co-residency or repeated measurements are unavailable.\nH3. This paper targets the extraction of secret information from software cryptographic implementations running on shared hardware by exploiting microarchitectural side channels.\nH4. statistically maps those cache traces to key-dependent intermediate values\n\nSwapped-out B gene: H4\nReplacement gene: Starting from pretrained autoregressive language models, the method performs supervised instruction tuning on a large mixture of heterogeneous datasets rewritten as natural-language instruction–output pairs within a unified text-to-text format\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "mechanism",
+      "result": "Lineage broken"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "driver_gene_replaced",
+      "source": "golden_trace",
+      "trace_id": "golden_25_Side-Channel Attacks on Processors",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Niche Competition"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_004",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. This paper targets named entity recognition as a sequence labeling problem over sentences.\nG2. A neural end-to-end NER architecture composes each token from word embeddings plus character-level representations, contextualizes the sequence with a bidirectional recurrent encoder\nG3. Although it reduces manual feature design, the approach still depends on supervised labeled NER data and does not fully resolve domain shift when entity distributions and surface forms differ strongly across corpora.\nG4. often decodes jointly with a sequence-level label model to enforce valid tag transitions\n\nTarget genome genes:\nH1. The approach depends on the availability of suitably related auxiliary tasks and uses fixed hard sharing of lower layers, which may cause negative transfer or limit flexibility when task relatedness varies.\nH2. Compared with prior supervised neural taggers and separate pretraining-style semi-supervised approaches, this work adds simultaneous joint training with unlabeled data plus hard shared parameters across multiple sequence labeling tasks w [text omitted]\nH3. The paper targets low-resource sequence labeling tasks such as token-level tagging where annotated data is scarce but related tasks and unlabeled text are available.\nH4. It extends a BiLSTM-CRF sequence tagger with hard parameter sharing across related tagging tasks and a jointly optimized semi-supervised auxiliary objective on unlabeled sequences so that shared lower layers learn general token represent [text omitted]\n\nSwapped-out B gene: H4\nReplacement gene: The method converts human demonstration trajectories into an explicit dense reward-shaping signal that is used during reinforcement learning to guide exploration toward intermediate states and action sequences consistent with expert behavior, instead of rel [text omitted]\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "mechanism",
+      "result": "Lineage broken"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "driver_gene_replaced",
+      "source": "golden_trace",
+      "trace_id": "golden_46_Named Entity Recognition from CRF to BERT-NER to LLM-based",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Niche Competition"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_005",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. The method factorizes each long OverIVA separation filter into a bilinear product of two shorter filters and updates the coupled factors using an alternating iterative projection procedure\nG2. Online blind source separation for overdetermined multichannel mixtures with large microphone arrays is addressed in the context of independent vector analysis.\nG3. Compared with standard OverIVA, the proposed approach replaces direct estimation of long separation filters with bilinearly decomposed short filters optimized alternately to better handle large-array parameter growth.\nG4. The paper appears limited to simulation-based validation and introduces a coupled alternating optimization whose convergence behavior and real-world performance are not fully established in the abstract.\n\nTarget genome genes:\nH1. Emotion-aware text-to-speech synthesis needs precise, controllable emotional expression without heavy full-model fine-tuning or crude fixed embedding scaling.\nH2. EmoShift adds a lightweight EmoSteer layer that learns an emotion-specific steering vector in the output embedding space to shift latent representations toward target emotions\nH3. Unlike prior emotion-aware TTS approaches that scale fixed emotion embeddings or depend on external guidance, this work explicitly learns per-emotion latent offsets via activation steering.\nH4. The paper appears limited to activation steering in the output embedding space and does not establish whether the approach generalizes broadly across architectures, languages, or richer emotion taxonomies.\n\nSwapped-out B gene: H4\nReplacement gene: FactorMiner is a self-evolving agent that uses a modular skill architecture and structured experience memory within a retrieve-generate-evaluate-distill loop to guide factor proposal, assessment, and knowledge accumulation\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "limitation",
+      "result": "Lineage preserved"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "passenger_gene_replaced",
+      "source": "science_supplement",
+      "trace_id": "golden_1876_energy_30",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "domain": "science",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Mutation"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_006",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. The framework’s conclusions depend on the stability and correct specification of the estimated spillover network and are demonstrated primarily through empirical backtests rather than causal identification.\nG2. Estimating a firm-level stochastic discount factor that jointly captures predictive characteristics and cross-asset return spillovers in the cross section of equities.\nG3. The paper jointly estimates signal weights and directed spillover effects by maximizing the Sharpe ratio, producing an interpretable SDF that ranks characteristics and maps predictive influence across assets\nG4. Compared with prior characteristic-based or self-predictive asset-pricing models, this work integrates directed cross-asset spillovers directly into SDF estimation under a single Sharpe-ratio objective.\n\nTarget genome genes:\nH1. Compared with prior largely manual or less structured review approaches, this work introduces a more automated, reproducible, and explicitly assessable pipeline for systematic literature reviews.\nH2. It proposes an algorithmic SLR framework that combines NLP methods, clustering algorithms, and interpretability tools to automate publication selection, organization, and analysis from bibliographic data\nH3. The paper's main limitation is that it demonstrates the framework on a single case study and does not establish a unified theoretical model of financial narratives itself.\nH4. This paper addresses the problem of conducting systematic literature reviews in the domain of financial narratives more efficiently, reproducibly, and with structured quality assessment.\n\nSwapped-out B gene: H1\nReplacement gene: An end-to-end deep learning architecture jointly embeds MSA and pairwise residue features with Evoformer blocks\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "observation",
+      "result": "Lineage preserved"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "passenger_gene_replaced",
+      "source": "science_supplement",
+      "trace_id": "golden_1874_economics_28",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "domain": "science",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Mutation"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_007",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. Because AFL relies on coarse bitmap-based coverage and mutation without solving path constraints, it struggles with hard input checks and deep program states that require highly structured or constraint-satisfying inputs.\nG2. This paper targets automatic discovery of crashes and security-relevant bugs in native programs by generating high-value test inputs at scale.\nG3. retains inputs that trigger new coverage and mutates them with deterministic and randomized strategies in an evolutionary queue\nG4. AFL is a greybox fuzzing system that uses lightweight compile-time or binary instrumentation to record approximate edge coverage in a shared-memory bitmap\n\nTarget genome genes:\nH1. This paper targets the problem of improving greybox fuzzing guidance when many semantically different executions are collapsed into the same coarse coverage signal.\nH2. CollAFL is a path-sensitive greybox fuzzing method that augments traditional edge coverage with compact branch-behavior-derived path identifiers so the fuzzer can distinguish and prioritize inputs that follow different decision contexts [text omitted]\nH3. Its path sensitivity is only a lightweight approximation based on compact branch information, so executions that differ in deeper semantic state but map to the same encoded path variant can still be conflated.\nH4. Compared with prior AFL-style fuzzers that reward only new edge coverage, this work changes the feedback metric and seed ranking to also treat newly observed path variants within existing edges as valuable discoveries.\n\nSwapped-out B gene: H2\nReplacement gene: NodeMedic-FINE is a hybrid analysis-and-exploitation framework that statically finds attacker-controlled flows to dangerous Node.js sinks, refines them with semantic constraints from module resolution, asynchronous control flow\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "mechanism",
+      "result": "Lineage broken"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "driver_gene_replaced",
+      "source": "golden_trace",
+      "trace_id": "golden_33_Software Testing: From Random Testing to Fuzzing to LLM-Based Test Generation",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Niche Competition"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_008",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. compares it with the desparsified LASSO and LASSO projection estimator in simulations and real data\nG2. It reviews and replicates Javanmard and Montanari's debiased LASSO by constructing an optimized bias-correction that yields asymptotically normal coefficient estimates\nG3. The paper studies valid statistical inference for coefficients in high-dimensional linear regression where p greatly exceeds n and standard LASSO estimates are biased.\nG4. Because it is primarily a review and partial replication with limited extensions, the paper does not introduce a new inference method and its conclusions are constrained by the selected simulation scenarios and datasets.\n\nTarget genome genes:\nH1. The paper appears to be primarily a perspective or review article and therefore does not provide a new evaluated instructional method or causal evidence about which integrations most improve learning outcomes.\nH2. Compared with earlier discussions of technology in statistics education focused mainly on software adoption, this paper broadens the scope to include coding workflows, data infrastructure, machine learning, and especially generative AI.\nH3. The paper synthesizes recent technological developments in statistics education and proposes strategies for integrating tools such as R, Python, coding practices, database management, machine learning\nH4. This paper addresses how university-level statistics education should adapt curricula and pedagogy to rapid technological change, including programming, databases, machine learning, and generative AI.\n\nSwapped-out B gene: H1\nReplacement gene: It models a HoloCuRA as a curvature-controllable holographic surface and introduces a visibility-aware framework using PoVi-CMD, a two-stage subarray-screening procedure, Rényi-2 effective rank, isotropic-scattering correlation formulas\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "limitation",
+      "result": "Lineage preserved"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "passenger_gene_replaced",
+      "source": "science_supplement",
+      "trace_id": "golden_1865_statistics_19",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "domain": "science",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Mutation"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_009",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. FLOWR.root is an SE(3)-equivariant flow-matching foundation model jointly trained for structure-aware 3D ligand generation, confidence-aware affinity prediction, conditional sampling\nG2. Structure-based drug design requiring pocket-aware 3D ligand generation, scaffold editing, and multi-endpoint binding affinity prediction from hit finding through lead optimization.\nG3. The paper shows that the pretrained model alone does not reliably generalize to unseen structure-activity landscapes and therefore requires target- or project-specific domain adaptation for best performance.\nG4. parameter-efficient LoRA domain adaptation on protein-ligand data of mixed fidelity\n\nTarget genome genes:\nH1. Compared with earlier GRN reviews, it shifts focus toward the opportunities and challenges created by single-cell omics for modeling dynamics and perturbations rather than mainly static bulk-data network inference.\nH2. This paper addresses the problem of inferring gene regulatory networks from single-cell omics data with emphasis on cell type specificity, temporal dynamics, and perturbation-aware causal regulation.\nH3. It synthesizes and organizes recent computational approaches for single-cell GRN inference across modalities by comparing how they model regulatory interactions, dynamic state changes, and perturbation responses\nH4. As a review, the paper does not introduce a new inference algorithm or benchmark dataset and is limited by the current incompleteness, heterogeneity, and validation challenges of available single-cell GRN methods.\n\nSwapped-out B gene: H4\nReplacement gene: The authors combine angle-resolved photoemission spectroscopy with density-functional theory to resolve the reconstructed interface structure and trace how Sb-Au hybridization folds Au-derived bands and modifies spin splitting\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "limitation",
+      "result": "Lineage preserved"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "passenger_gene_replaced",
+      "source": "science_supplement",
+      "trace_id": "golden_1890_biology_44",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "domain": "science",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Mutation"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_010",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. Because the tracker jointly attends over template and search tokens in a unified transformer, it likely incurs substantial token-level computation and does not explicitly address efficiency or lightweight deployment compared with convent [text omitted]\nG2. This paper targets single-object visual tracking, i.e., localizing a designated target across video frames despite appearance changes, occlusion, and background clutter.\nG3. Transformer Tracking formulates tracking as joint sequence modeling by embedding template and search-region features into a shared token sequence with positional encodings, processing them through stacked self-attention layers\nG4. directly decoding the attended representation into the target bounding box\n\nTarget genome genes:\nH1. This paper targets single-object visual tracking across video frames under appearance changes, occlusion, deformation, and background clutter.\nH2. Compared with earlier transformer trackers that retained separate engineered stages or auxiliary modules for matching and box refinement, this work replaces them with a single consistent transformer pipeline for both target initializatio [text omitted]\nH3. Unified Transformer Tracker uses a single shared transformer encoder-decoder style architecture that jointly processes the initial target template and current search region with self-attention and cross-attention to learn target-aware re [text omitted]\nH4. Although the tracker is unified, it still depends on an initial template-based target representation and the description does not indicate explicit mechanisms for long-term memory or recovery after severe target loss.\n\nSwapped-out B gene: H3\nReplacement gene: It proposes a lakehouse-based repository architecture that organizes research assets into layered storage zones over low-cost object storage while using open table/metadata abstractions and transactional schema metadata to provide ingestion, versioning, dis [text omitted]\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "mechanism",
+      "result": "Lineage broken"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "driver_gene_replaced",
+      "source": "golden_trace",
+      "trace_id": "golden_12_Video Object Detection and Tracking Evolution",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Niche Competition"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_011",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. The method depends on predefined external control annotations or preprocessors for each control type and does not by itself solve how to obtain or unify such conditions automatically.\nG2. ControlNet augments a pretrained latent diffusion model with parallel copies of selected denoising blocks that ingest condition maps and are connected through zero-initialized convolutions so multi-scale control features can be learned w [text omitted]\nG3. Compared with prior latent diffusion systems that mainly used text or weaker conditioning interfaces, this work adds a reusable multi-resolution conditional branch with zero-conv initialization to inject spatial guidance into a frozen pr [text omitted]\nG4. This paper targets fine-grained spatially controllable text-to-image generation from structured external conditions such as edges, depth, segmentation, and pose.\n\nTarget genome genes:\nH1. This paper targets high-resolution text-to-image synthesis with strong prompt adherence, coherent composition, and robust handling of varied aspect ratios.\nH2. applies a separate refiner model to add local detail and perceptual sharpness\nH3. Despite these gains, the method still requires a two-stage generation pipeline with substantial model scale and training complexity, leaving efficiency and simplicity unresolved relative to smaller single-stage predecessors.\nH4. SDXL is a staged latent diffusion system that trains a larger high-resolution base model with a stronger text-conditioning pathway and revised denoising architecture in latent space\n\nSwapped-out B gene: H4\nReplacement gene: The method instruction-tunes a large generative language model to perform biomedical NER as an instruction-following text generation task, using natural-language task definitions, annotation guidelines\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "mechanism",
+      "result": "Lineage broken"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "driver_gene_replaced",
+      "source": "golden_trace",
+      "trace_id": "golden_1250_Generative Image Synthesis with Diffusion Models",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Niche Competition"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_012",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. This paper targets high-quality image synthesis with improved disentanglement and user control over semantic image attributes in GAN latent spaces.\nG2. Although it improves disentanglement and control, the method does not fully eliminate latent entanglement and relies on heuristic design choices such as style mixing and per-layer noise injection rather than an explicit disentanglement o [text omitted]\nG3. independent noise is injected at each layer and style mixing is used during training\nG4. StyleGAN replaces direct latent input to the generator with a learned mapping network that produces an intermediate latent code whose per-layer style parameters modulate each convolution via adaptive normalization\n\nTarget genome genes:\nH1. Compared with the original StyleGAN, it removes progressive growing, redesigns resampling with anti-aliasing filters around scale changes, and revisits normalization and stochastic detail injection while retaining style-based latent modu [text omitted]\nH2. Although it substantially reduces visible artifacts and improves fidelity, the work remains an architecture-level refinement of the existing style-based GAN framework and does not resolve broader issues like data dependence or remaining [text omitted]\nH3. StyleGAN2 replaces progressive growing and heuristic resolution changes with a fixed-resolution style-based generator that uses explicitly low-pass-filtered upsampling/downsampling and revised normalization/noise injection to preserve si [text omitted]\nH4. This paper targets the problem of diagnosing and improving characteristic image artifacts and perceptual quality in style-based GAN image synthesis.\n\nSwapped-out B gene: H4\nReplacement gene: ResNet uses residual blocks that learn a residual function F(x) and add it elementwise to an identity or projected shortcut x\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "niche",
+      "result": "Lineage preserved"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "passenger_gene_replaced",
+      "source": "golden_trace",
+      "trace_id": "golden_1715_Generative Adversarial Networks to 3D-Aware Image Synthesis",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Mutation"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_013",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. Because search is conducted in an over-parameterized continuous supernet and then projected to a discrete architecture by selecting strongest operations, the optimized relaxed solution can mismatch the final discrete model and bias searc [text omitted]\nG2. Compared with prior NAS methods that trained many sampled architectures via reinforcement learning, evolution, or less principled parameter sharing, this work replaces discrete candidate evaluation with a fully differentiable continuous [text omitted]\nG3. This paper targets efficient automatic design of high-performing neural network architectures for tasks such as image classification without exhaustive manual or black-box search.\nG4. DARTS performs neural architecture search by relaxing discrete operation and connection choices in a cell-based directed acyclic graph into continuous softmax-weighted mixtures and optimizing architecture parameters and network weights w [text omitted]\n\nTarget genome genes:\nH1. The method depends on a particular searched baseline architecture and fixed scaling exponents, which may not remain optimal for other tasks, hardware targets, or architectural families.\nH2. input resolution under a compute constraint\nH3. This paper targets improving image classification model accuracy under fixed computational and parameter budgets for convolutional neural networks across deployment scales.\nH4. EfficientNet uses a compound scaling method that starts from a NAS-discovered efficient baseline and applies a single global scaling coefficient with fixed exponents to jointly scale network depth, width\n\nSwapped-out B gene: H3\nReplacement gene: YOLO uses a single convolutional network to divide the image into a fixed grid and directly regress, in one forward pass, bounding box coordinates, objectness confidences\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "niche",
+      "result": "Lineage preserved"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "passenger_gene_replaced",
+      "source": "golden_trace",
+      "trace_id": "golden_338_Neural Architecture Search: NASNet to EfficientNetV2 and Beyond",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Mutation"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_014",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. This paper targets scalable learning and inference for continuous latent-variable probabilistic generative models on large datasets.\nG2. The method as presented is mainly suited to continuous latent variables with simple approximate posteriors such as diagonal Gaussians, limiting expressiveness and making discrete latents less directly tractable.\nG3. Compared with earlier variational Bayes methods that used per-datapoint variational parameters or expensive iterative inference, this work replaces them with a shared inference network and backpropagation-friendly reparameterized sampling.\nG4. Variational Autoencoder (Auto-Encoding Variational Bayes): jointly train an encoder network that amortizes variational posterior inference and a decoder generative network by maximizing the ELBO, using the reparameterization trick to exp [text omitted]\n\nTarget genome genes:\nH1. Diffusion probabilistic modeling defines a fixed forward Markov chain that gradually adds small Gaussian noise to data until it reaches a simple tractable distribution\nH2. The method requires many sequential diffusion steps for both training and sampling, making generation computationally slow and the variational bound relatively loose compared with exact-likelihood alternatives.\nH3. learns a parameterized reverse Markov chain with shared parameters by optimizing a variational log-likelihood bound to invert each noising step\nH4. This paper targets unsupervised generative modeling of complex high-dimensional data distributions such as natural images.\n\nSwapped-out B gene: H1\nReplacement gene: The paper combines joint group-penalized regression across groups with a high-dimensional Gaussian approximation parametric bootstrap to perform global inference on arbitrary subsets of graph edges without naive pooling\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "mechanism",
+      "result": "Lineage broken"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "driver_gene_replaced",
+      "source": "golden_trace",
+      "trace_id": "golden_1503_DDPM to DDIM: Accelerated Diffusion Sampling",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Niche Competition"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_015",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. This paper targets relation extraction from text without requiring manually labeled training sentences.\nG2. Distant supervision trains a multi-class relation classifier by aligning known entity-relation facts from a structured knowledge base with sentences in an unlabeled corpus that mention the corresponding entity pairs, using those co-occur [text omitted]\nG3. Its core labeling assumption is sentence-level and often false, because many sentences that mention a known entity pair do not actually express the database relation, introducing substantial noise.\nG4. Compared with prior relation extraction methods that relied on hand-labeled examples or handcrafted patterns, this work replaces sentence-level annotation with automatic supervision derived directly from existing database facts aligned t [text omitted]\n\nTarget genome genes:\nH1. weakly supervised relation extraction via aligning existing KB facts to text and schema-driven filtering and evidence aggregation across documents\nH2. Because the approach is organized as separately optimized pipeline components with noisy weak supervision, it remains vulnerable to error propagation and does not fully solve joint inference across subtasks.\nH3. It uses a pipeline-oriented KBP system that decomposes the task into document retrieval, entity and mention detection, coreference, slot filling, temporal reasoning\nH4. This paper targets end-to-end knowledge base population from large, heterogeneous text collections by constructing entity entries with attributes and relations.\n\nSwapped-out B gene: H1\nReplacement gene: Feature Pyramid Networks build an in-network multi-scale feature pyramid by sending high-level semantic features down a top-down pathway, merging them with corresponding bottom-up backbone features through lateral connections\n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": {},
+    "gold_answer": {
+      "swapped_gene_role": "mechanism",
+      "result": "Lineage broken"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_counterfactual",
+      "trap_type": "driver_gene_replaced",
+      "source": "golden_trace",
+      "trace_id": "golden_23_Relation Extraction and Information Extraction",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G9_gene_swap_counterfactual",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Niche Competition"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_900",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. Multi-head self-attention: Q, K, V projections; softmax(QK^T/√d)V; each head in parallel; positional encoding via sine/cosine.\nG2. RNNs cannot be parallelized over sequence length; long-range dependencies are hard to capture.\nG3. O(n²) memory in attention due to KV-cache; all heads use same dimensionality (multi-head wastes KV memory at inference).\n\nTarget genome genes:\nH1. A large autoregressive Transformer decoder with causal masked self-attention is trained on massive web text using next-token prediction, and downstream tasks are performed by formatting inputs and desired outputs as a single text prompt for conditional generation without parameter updates.\nH2. This paper targets general-purpose zero-shot transfer across many NLP tasks using only raw text pretraining and no task-specific supervision.\nH3. The approach relies entirely on zero-shot prompting without task-specific fine-tuning or calibrated output heads, so performance remains inconsistent and often below supervised systems on many benchmarks.\n\nSwapped-out B gene: H2\nReplacement gene: \n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": null,
+    "gold_answer": {
+      "swapped_gene_role": "niche",
+      "result": "Lineage preserved"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_reasoning",
+      "trap_type": "counterfactual",
+      "source": "supplement_v1",
+      "trace_id": "golden_1134_GPT to Codex to GitHub Copilot: Neural Code Completion at Scale",
+      "capability": "Lineage Verification",
+      "original_task_type": "C-13_gene_swap",
+      "domain": "information_science",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Adaptive Radiation"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_901",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. It extends attention-based sequence-to-sequence RNN summarization with stronger source alignment and copy-style decoding mechanisms, plus training and inference modifications that help preserve salient entities and phrases while generating summaries token by token.\nG2. This paper targets abstractive summarization of long, information-dense documents into concise fluent summaries.\nG3. Despite these extensions, the model still does not fully solve repetition, generic phrasing, and factual distortion on long documents, indicating incomplete control over content selection and faithfulness.\n\nTarget genome genes:\nH1. Pointer-generator networks augment an attention-based seq2seq summarizer with a learned timestep-wise gate that mixes fixed-vocabulary generation with copying from the source via the attention distribution, plus a coverage vector and penalty to discourage repeated attention.\nH2. This paper targets abstractive summarization of long source documents, especially improving factual faithfulness and handling of rare or unseen source words.\nH3. Although it reduces errors and repetition, the model still relies heavily on extraction through copying and does not fully solve genuinely abstractive generation or factual consistency.\n\nSwapped-out B gene: H2\nReplacement gene: \n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": null,
+    "gold_answer": {
+      "swapped_gene_role": "niche",
+      "result": "Lineage preserved"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_reasoning",
+      "trap_type": "counterfactual",
+      "source": "supplement_v1",
+      "trace_id": "golden_4_Summarization from Extractive to Abstractive to LLM-based",
+      "capability": "Lineage Verification",
+      "original_task_type": "C-13_gene_swap",
+      "domain": "cs",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Mutation"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_902",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. It synthesizes prior empirical results into seven stylized facts and evaluates cryptocurrency returns, cross-sectional factors, jumps, and blockchain-based information through the lens of standard asset-pricing analysis.\nG2. This paper studies whether cryptocurrencies have matured into an investable asset class using empirical asset-pricing evidence.\nG3. Its conclusions are constrained by data quality problems, the rapidly changing market structure, and uncertainty about future regulation and the broader crypto environment.\n\nTarget genome genes:\nH1. It proposes two segmentation methods: GPT4ItemSeg, which uses line-ID-based prompting with ChatGPT-4o, and BERT4ItemSeg, which combines BERT with a hierarchical Bi-LSTM to handle long-document context limits.\nH2. The paper addresses automatic segmentation of specific item sections in SEC 10-K reports despite highly variable document formatting and item presentation.\nH3. A main limitation is that GPT4ItemSeg underperforms the best supervised model and the study appears focused mainly on core 10-K items rather than demonstrating equally strong results across all possible sections.\n\nSwapped-out B gene: H2\nReplacement gene: \n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": null,
+    "gold_answer": {
+      "swapped_gene_role": "niche",
+      "result": "Speciation induced"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_reasoning",
+      "trap_type": "counterfactual",
+      "source": "supplement_v1",
+      "trace_id": "golden_1875_economics_29",
+      "capability": "Lineage Verification",
+      "original_task_type": "C-13_gene_swap",
+      "domain": "economics",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Speciation"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_903",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. The work tests multiple AstroPix v3 hardware configurations, from single-chip to nine-chip modules and multilayer stacks, using 500 um pitch pixels with in-pixel amplification and digitization, low-power operation, and a 25-700 keV designed dynamic range to assess scalability and detector performance.\nG2. This paper addresses evaluation of AstroPix HV-CMOS monolithic active pixel sensor modules for use as granular imaging layers in the ePIC Barrel Imaging Calorimeter and as detector planes in medium-energy space gamma-ray payloads.\nG3. The abstract does not provide quantitative performance metrics, comparative benchmarks, or detailed failure modes, so the strength of the demonstrated performance remains unclear.\n\nTarget genome genes:\nH1. The system combines a Python Plotly-Dash front end, VO-compliant TAP middleware, R-tree spatial indexing, real-time data ingestion, and mViewer-based image visualization to deliver archive search and exploration services.\nH2. This paper addresses scalable, user-friendly querying and visualization of rapidly growing astronomical data in the Keck Observatory Archive.\nH3. The paper presents a beta deployment description with limited quantitative evaluation and little evidence yet about robustness, user impact, or performance across diverse workloads.\n\nSwapped-out B gene: H2\nReplacement gene: \n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": null,
+    "gold_answer": {
+      "swapped_gene_role": "niche",
+      "result": "Speciation induced"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_reasoning",
+      "trap_type": "counterfactual",
+      "source": "supplement_v1",
+      "trace_id": "golden_1882_astronomy_36",
+      "capability": "Lineage Verification",
+      "original_task_type": "C-13_gene_swap",
+      "domain": "astronomy",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Speciation"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_904",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. T-step Markov forward process q(x_t|x_{t-1}) = N(sqrt(1-β)x_{t-1}, βI); reverse p_θ(x_{t-1}|x_t) learned by U-Net noise predictor; ELBO training.\nG2. GANs are unstable to train and mode-collapse; VAEs have blurry outputs; need a principled probabilistic generative model for high-quality images.\nG3. 1000 DDPM steps required for high-quality samples; sampling is extremely slow; operates in pixel space limiting resolution.\n\nTarget genome genes:\nH1. It introduces score-based generative modeling through stochastic differential equations, learning a time-conditioned score function over a continuous forward noising process and generating data by simulating the corresponding reverse-time SDE or its probability-flow ODE, with predictor-corrector refinement.\nH2. This paper targets high-quality deep generative modeling and likelihood-based sample generation from complex data distributions such as images.\nH3. The method depends on numerically integrating reverse-time dynamics and often using predictor-corrector steps, making sampling computationally expensive and sensitive to discretization and solver choices.\n\nSwapped-out B gene: H2\nReplacement gene: \n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": null,
+    "gold_answer": {
+      "swapped_gene_role": "niche",
+      "result": "Lineage preserved"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_reasoning",
+      "trap_type": "counterfactual",
+      "source": "supplement_v1",
+      "trace_id": "golden_1497_Score Matching to Score-Based SDEs: Continuous Diffusion Theory",
+      "capability": "Lineage Verification",
+      "original_task_type": "C-13_gene_swap",
+      "domain": "cs",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Hybridization"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_905",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. Latent Dirichlet Allocation is a hierarchical Bayesian generative model in which each document draws a topic-proportion vector from a Dirichlet prior, each word token draws a latent topic from that mixture, and the observed word is then drawn from the selected topic's multinomial word distribution, with approximate posterior inference via variational EM or sampling.\nG2. This paper targets the problem of discovering latent thematic structure in discrete data collections, especially representing documents that mix multiple topics.\nG3. A main limitation is that exact posterior inference is intractable, so the model depends on approximate variational or sampling procedures that add computational complexity and approximation error.\n\nTarget genome genes:\nH1. Hierarchical Dirichlet Processes use a corpus-level Dirichlet process to generate a shared discrete set of atoms and document- or group-level Dirichlet processes centered on that random measure so each group has its own mixing proportions over the same potentially unbounded components, with posterior inference via Chinese-restaurant-franchise-style sampling and marginalization.\nH2. This paper targets grouped mixture modeling such as topic discovery across multiple documents when the number of shared latent components is unknown in advance.\nH3. Inference relies on relatively intricate MCMC auxiliary-variable schemes whose computational cost and mixing behavior can be challenging compared with simpler fixed-K admixture models.\n\nSwapped-out B gene: H3\nReplacement gene: \n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": null,
+    "gold_answer": {
+      "swapped_gene_role": "limitation",
+      "result": "Lineage preserved"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_reasoning",
+      "trap_type": "counterfactual",
+      "source": "supplement_v1",
+      "trace_id": "golden_18_Bayesian Nonparametrics and Probabilistic Topic Models",
+      "capability": "Lineage Verification",
+      "original_task_type": "C-13_gene_swap",
+      "domain": "cs",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Hybridization"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_906",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. Improved DDPM trains a diffusion generative model by reversing a fixed Gaussian noising process with a neural network that predicts the added noise at each timestep, while using a hybrid variational-plus-simplified denoising objective, learned or controlled reverse variances, and importance-sampled timesteps.\nG2. This paper targets high-quality and likelihood-competitive generative modeling of complex data, especially images, with more stable training and practical sampling.\nG3. Although sampling is faster than earlier DDPMs, the method still requires many sequential denoising steps and exposes a persistent trade-off between optimizing likelihood and maximizing perceptual sample quality.\n\nTarget genome genes:\nH1. It uses a denoising diffusion probabilistic model in which a U-Net-like network with attention is trained across many timesteps to predict added Gaussian noise under a carefully designed variance schedule, then samples by iteratively reversing the fixed noising process from pure noise.\nH2. This paper targets high-quality and high-coverage natural image synthesis with strong likelihood performance.\nH3. The model still requires many sequential denoising steps for generation, making sampling substantially slower and more computationally expensive than adversarial generators.\n\nSwapped-out B gene: H2\nReplacement gene: \n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": null,
+    "gold_answer": {
+      "swapped_gene_role": "niche",
+      "result": "Lineage preserved"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_reasoning",
+      "trap_type": "counterfactual",
+      "source": "supplement_v1",
+      "trace_id": "golden_8_Diffusion Models from DDPM to Stable Diffusion to SDXL",
+      "capability": "Lineage Verification",
+      "original_task_type": "C-13_gene_swap",
+      "domain": "cs",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Hybridization"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_907",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. The authors factorize the generalized Dirac oscillator into supersymmetric partner Schrödinger-like equations to obtain real spatial eigenvalues and then reconstruct relativistic energies through deformed Magueijo-Smolin and Amelino-Camelia DSR energy maps.\nG2. This paper addresses the one-dimensional generalized Dirac oscillator with possibly complex interaction functions under doubly special relativity, focusing on pseudo-Hermitian and PT-symmetric solvable models such as the complexified Morse interaction.\nG3. The treatment is restricted to one dimension, representative MS and leading-order AC realizations, and mainly analytical exactly solvable cases, so its conclusions may not directly extend to higher-dimensional or more general DSR formulations.\n\nTarget genome genes:\nH1. It models consciousness-relevant physical implementations as effective causal graphs over a finite integration window τ and applies standard black hole causal structure to test whether a single strongly connected component can extend across the horizon.\nH2. The paper addresses whether a single unified conscious field, as defined by integration-based theories of consciousness, can persist when its physical substrate is distributed across a black hole event horizon.\nH3. The argument is purely structural and theory-internal, leaving open whether alternative consciousness theories, nonstandard horizon physics, or different notions of integration could avoid the conclusion.\n\nSwapped-out B gene: H3\nReplacement gene: \n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": null,
+    "gold_answer": {
+      "swapped_gene_role": "limitation",
+      "result": "Speciation induced"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_reasoning",
+      "trap_type": "counterfactual",
+      "source": "supplement_v1",
+      "trace_id": "golden_1849_physics_3",
+      "capability": "Lineage Verification",
+      "original_task_type": "C-13_gene_swap",
+      "domain": "physics",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Speciation"
+    }
+  },
+  {
+    "instance_id": "C-13_gene_swap_908",
+    "task_type": "C-13_gene_swap",
+    "prompt": "Counterfactual gene swap. Paper B's IdeaGenome descends from Paper A's IdeaGenome. Each genome contains slots that can be classified as one of four roles: mechanism (core technical approach — the heritable driver gene), niche (problem/task/domain targeted), observation (key empirical finding or contribution delta vs. predecessor), and limitation (known weakness or boundary condition). One of B's genome slots has been replaced by an unrelated gene. Identify which genome role was swapped, whether the lineage survives the swap, which role drives the original lineage, and the resulting evolutionary dynamics.\n\nSource genome genes:\nG1. The paper constructs XRP transaction graphs, extracts topological features from them, and uses those features to predict atypical future price dynamics.\nG2. Forecasting anomalous or extreme XRP price movements from XRP transaction-network structure is the specific task addressed.\nG3. The study appears narrowly focused on XRP and extreme surges, which may limit generalization across assets, market regimes, or non-anomalous price behavior.\n\nTarget genome genes:\nH1. It builds equilibrium models in binary and Gaussian settings where experts strategically report under unknown precision, information aggregates additively in log-likelihood ratios or linearly under filtering, and light-touch design uses proper scoring windows or small convex misreporting costs to induce informative reporting.\nH2. The paper studies social learning and expert ranking when multiple reputation-motivated experts provide signals about a persistent state but their precisions are unknown to the observer.\nH3. The framework relies on stylized signal structures and equilibrium assumptions about reputational motives and strategic reporting, which may limit direct applicability to richer institutional settings with multidimensional actions or bounded rationality.\n\nSwapped-out B gene: H1\nReplacement gene: \n\n--- Dynamics Definitions ---\nMutation: Direct inheritance with local modification of the mechanism gene.\nAdaptive Radiation: Inherited mechanism applied to a shifted niche.\nHybridization: Mechanism combines elements from 2+ distinct lineages.\nSpeciation: Mechanism replaced while targeting the same or related niche.\nNiche Competition: Same niche targeted without mechanism inheritance.\n\n--- Result Definitions ---\nLineage preserved: The swap does not break the mechanism inheritance chain.\nLineage broken: The swap destroys the mechanism inheritance, severing the lineage.\nHybridization induced: The swap introduces genetic material from a second lineage.\nSpeciation induced: The swap causes a new lineage-founding divergence.\n\nKey reasoning guide:\n- If the swapped gene is the mechanism (driver gene), the lineage is typically broken.\n- If the swapped gene is a non-mechanism slot (niche, observation, limitation), the mechanism inheritance is usually preserved.\nAnswer with exactly two lines:\nSwappedGeneRole = [mechanism|niche|observation|limitation]\nResult = [Lineage preserved|Lineage broken|Hybridization induced|Speciation induced]",
+    "choices": null,
+    "gold_answer": {
+      "swapped_gene_role": "mechanism",
+      "result": "Lineage broken"
+    },
+    "metadata": {
+      "target_skill": "gene_swap_reasoning",
+      "trap_type": "counterfactual",
+      "source": "supplement_v1",
+      "trace_id": "golden_1874_economics_28",
+      "capability": "Lineage Verification",
+      "original_task_type": "C-13_gene_swap",
+      "domain": "economics",
+      "display_title": "Gene Swap"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "hard_probe",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "driver": "mechanism",
+      "dynamics": "Speciation"
+    }
+  }
+]

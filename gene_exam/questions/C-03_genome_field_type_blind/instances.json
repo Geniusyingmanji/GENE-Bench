@@ -1,0 +1,641 @@
+[
+  {
+    "instance_id": "C-03_genome_field_type_blind_0029",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"The paper formulates a general PIAG framework that updates iterates using delayed aggregated compone [text omitted]\"\n  GenomeField2: \"The paper finds that replacing handcrafted correlation and locality-limited convolutional matching w [text omitted]\"\n  GenomeField3: \"Quantitatively predicting enhancer activity from raw 249-bp DNA sequence and extracting cis-regulato [text omitted]\"\n  GenomeField4: \"The study finds that many real-world sites contain postMessage handlers with inconsistent or missing [text omitted]\"\n  GenomeField5: \"Although simpler and faster, the method still depends on autoregressive decoding and post-inference [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "mechanism"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "mechanism",
+        "GenomeField2": "observation"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0030",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"Decadal-scale, monthly, high-resolution top-down inversion of NOx emissions over China from satellit [text omitted]\"\n  GenomeField2: \"Compared with prior pipelines that separated contact or distance prediction from downstream structur [text omitted]\"\n  GenomeField3: \"Segmenting wind speed regimes and assigning model weights accordingly improves forecast accuracy and [text omitted]\"\n  GenomeField4: \"Probabilistic programming represents a probabilistic model as an executable program with primitives [text omitted]\"\n  GenomeField5: \"A diversified hierarchical region-merging proposal method can achieve high recall for object locatio [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "niche"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "niche",
+        "GenomeField2": "delta"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0068",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"Because the approach depends on federated training over non-IID partitions, its accuracy and stabili [text omitted]\"\n  GenomeField2: \"The authors extend a prior agent-based artificial financial market model by adding additional agents [text omitted]\"\n  GenomeField3: \"The paper studies how to answer non-adaptive linear query workloads on databases under ε-differentia [text omitted]\"\n  GenomeField4: \"Because the approach still requires solving nonlinear algebraic systems built from truncated wavelet [text omitted]\"\n  GenomeField5: \"The key insight is that database-resident random samples can support unbiased estimation with quanti [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "limitation"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "limitation",
+        "GenomeField2": "mechanism"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0021",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"The central insight is that differential privacy noise complexity is governed by geometric quantitie [text omitted]\"\n  GenomeField2: \"A modular encoder-decoder library lets users choose among 15 compound/protein encoders, combine thei [text omitted]\"\n  GenomeField3: \"Because the approach depends on a predefined mass-constrained decoding formulation and token space, [text omitted]\"\n  GenomeField4: \"Inception-v3 refines the multi-branch Inception convolutional architecture by factorizing expensive spatial convolutions [text omitted]\"\n  GenomeField5: \"SRCNN uses a shallow three-layer fully convolutional network applied to an interpolated low-resoluti [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "observation"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "observation",
+        "GenomeField2": "mechanism"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0020",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"The method still depends on learning a sufficiently shared feature space between domains, so large e [text omitted]\"\n  GenomeField2: \"Unlike most prior characterizations that infer spherical or ellipsoidal structure from data attached [text omitted]\"\n  GenomeField3: \"If superconductivity in KTaO3 interfaces is driven partly by the soft transverse optic Slater mode, [text omitted]\"\n  GenomeField4: \"Because the method relies on automatically generated tests rather than ground-truth unit tests, its [text omitted]\"\n  GenomeField5: \"Transient two-dimensional electromagnetic scattering analysis for closed-curve and planar cylindrica [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "limitation"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "limitation",
+        "GenomeField2": "delta"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0034",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"Residual Non-local attention mechanism Networks use a deep hierarchy of residual groups and residual blocks with [text omitted]\"\n  GenomeField2: \"Unlike prior bottom-up reconstruction workflows that assemble models from genome annotations and the [text omitted]\"\n  GenomeField3: \"Compared with prior fragmented databases and ad hoc annotation efforts, VDJdb adds systematic litera [text omitted]\"\n  GenomeField4: \"Noise-conditional score-based generative modeling learns a neural network to estimate the score (gra [text omitted]\"\n  GenomeField5: \"Single-trial, subject-agnostic decoding of non-invasive fMRI for visual reconstruction, brain captio [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "mechanism"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "mechanism",
+        "GenomeField2": "delta"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0036",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"Cross-subject pretraining with shared functional alignment enables state-of-the-art image retrieval [text omitted]\"\n  GenomeField2: \"Using AVE to generate structured multiple estimates and an unsupervised DNN to adaptively match them [text omitted]\"\n  GenomeField3: \"The study finds an extended Bad Metal regime between the Fermi liquid and Mott insulator, along with [text omitted]\"\n  GenomeField4: \"The model still depends on distant-supervision bag labels and a fixed relation-query attention mechanism scheme, [text omitted]\"\n  GenomeField5: \"An adversarially trained conditional video diffusion super-resolution model uses neighboring-frame c [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "observation"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "observation",
+        "GenomeField2": "observation"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0047",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"A KV store that combines learned in-table key-position prediction with separated key and value stora [text omitted]\"\n  GenomeField2: \"The paper claims that a finance-specialized LLM trained with continued pre-training, instruction tun [text omitted]\"\n  GenomeField3: \"Compared with prior distantly supervised neural relation extractors that classified sentences indepe [text omitted]\"\n  GenomeField4: \"Measuring cosmological HI fluctuations from CHIME at 1.0 < z < 1.3 despite severe smooth-spectrum ra [text omitted]\"\n  GenomeField5: \"High-volume randomized generation of valid C programs exposes numerous deep compiler defects that ma [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "claim"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "claim",
+        "GenomeField2": "claim"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0066",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"Compared with prior learned indexes that use more adaptive multi-stage or retrained hierarchical str [text omitted]\"\n  GenomeField2: \"Segmenting wind speed regimes and assigning model weights accordingly improves forecast accuracy and [text omitted]\"\n  GenomeField3: \"This paper targets understanding when processing-in-memory actually scales and delivers end-to-end p [text omitted]\"\n  GenomeField4: \"The Volta V100 architecture introduces Tensor Cores inside each SM to execute mixed-precision matrix [text omitted]\"\n  GenomeField5: \"De novo peptide sequencing from tandem mass spectra in proteomics, especially for ambiguous and chal [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "delta"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "delta",
+        "GenomeField2": "observation"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0053",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"The key insight is that adding a coherent cache hierarchy and stronger architectural support for irr [text omitted]\"\n  GenomeField2: \"Compared with prior work that treats picking, association, location, and matched filtering as separa [text omitted]\"\n  GenomeField3: \"The key insight is that embedding learned semantic predicates and learned indexes inside the SQL opt [text omitted]\"\n  GenomeField4: \"ALOHA is an optimization framework that attaches auxiliary losses to intermediate representations or [text omitted]\"\n  GenomeField5: \"A combined unbiased-plus-fragment-guided ultralarge docking strategy can reliably identify and rapid [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "observation"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "observation",
+        "GenomeField2": "delta"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0050",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"Compared with earlier timing attacks that treated total runtime as a single noisy signal, this work [text omitted]\"\n  GenomeField2: \"The paper finds that injecting hardware feedback directly into differentiable search and removing re [text omitted]\"\n  GenomeField3: \"Because generation is atom-by-atom with learned occupancy and termination decisions, the approach ma [text omitted]\"\n  GenomeField4: \"Last-level cache side-channel attacks are practically exploitable on real systems under realistic co [text omitted]\"\n  GenomeField5: \"Its accuracy still depends on the quality and availability of MSAs and secondary-structure predictio [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "delta"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "delta",
+        "GenomeField2": "observation"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0037",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"Compared with earlier selective-attention mechanism slot-filling models that attended using content relevance alo [text omitted]\"\n  GenomeField2: \"It shows that inferential efficiency varies sharply across mechanisms, with histogram-based methods [text omitted]\"\n  GenomeField3: \"If transaction-price measurement error and future-information contamination are properly removed, th [text omitted]\"\n  GenomeField4: \"Adding explicit region-level interaction to graph-based knee contact-stress surrogates improves risk [text omitted]\"\n  GenomeField5: \"The framework appears to depend on the coverage and correctness of a manually or externally construc [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "delta"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "delta",
+        "GenomeField2": "observation"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0049",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"Robots built around soft, deformable bodies and morphology-mediated control can achieve greater robu [text omitted]\"\n  GenomeField2: \"The paper appears primarily theoretical and does not establish superiority through a dedicated new a [text omitted]\"\n  GenomeField3: \"Because the approach relies on generated structured outputs rather than constrained token-level deco [text omitted]\"\n  GenomeField4: \"The study is limited by relying on a relatively simple logistic aggregator over only three zero-shot [text omitted]\"\n  GenomeField5: \"EvalPlus augments benchmark tests by using LLM-generated seed inputs, type-aware mutation, program-c [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "claim"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "claim",
+        "GenomeField2": "limitation"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0040",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"RoseTTAFold uses a unified three-track neural network that jointly updates 1D sequence features, 2D [text omitted]\"\n  GenomeField2: \"The paper claims that dissipation is a relevant perturbation to the chaotic Krylov fixed point, caus [text omitted]\"\n  GenomeField3: \"If the identifying assumptions are approximately valid, then first CHF hospitalization induces susta [text omitted]\"\n  GenomeField4: \"An LLM-driven agent that repeatedly uses execution and coverage feedback to target uncovered code ca [text omitted]\"\n  GenomeField5: \"The method models docking as a diffusion generative process over the ligand pose manifold in SE(3) p [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "mechanism"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "mechanism",
+        "GenomeField2": "claim"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0038",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"Compared with prior AlphaFold-style and task-specific structure predictors, it replaces narrower mod [text omitted]\"\n  GenomeField2: \"A vectorized column-at-a-time execution architecture can significantly reduce the software-hardware [text omitted]\"\n  GenomeField3: \"Compared with earlier fragmented studies, this work provides a unified asset-pricing synthesis that [text omitted]\"\n  GenomeField4: \"Compared with prior work that mainly documented snap-through in arches or kirigami structures, this [text omitted]\"\n  GenomeField5: \"The key insight is that consensus safety can be reduced to a single invariant: once some value could [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "delta"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "delta",
+        "GenomeField2": "claim"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0042",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"Using a radiology-specialized visual encoder plus Indication-aware prompting yields state-of-the-art [text omitted]\"\n  GenomeField2: \"Injecting a hashed implicit TSDF prior into Gaussian splatting reduces floaters and local geometric [text omitted]\"\n  GenomeField3: \"The study finds that VI-based DPMs differ systematically in robustness and accuracy under changing s [text omitted]\"\n  GenomeField4: \"In sufficiently large deep feedforward networks, most optimization obstacles arise from saddle struc [text omitted]\"\n  GenomeField5: \"The method uses a solvent-free, scalable, one-pot three-stage process in which an anhydride-modified [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "observation"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "observation",
+        "GenomeField2": "observation"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0070",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"The paper addresses how nonstandard neutrino properties and BSM-induced flavor conversion in collaps [text omitted]\"\n  GenomeField2: \"It uses an adversarial representation-learning framework with an encoder, a target-label predictor, [text omitted]\"\n  GenomeField3: \"The study finds that Prism delivers robust and generalizable PDAC risk prediction across sites, raci [text omitted]\"\n  GenomeField4: \"The dense connectivity pattern improves information and gradient flow, promotes feature reuse, and a [text omitted]\"\n  GenomeField5: \"The paper addresses the characterization of parabolic Muckenhoupt A_1 weights with time-lag via geom [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "niche"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "niche",
+        "GenomeField2": "mechanism"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0046",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"Because the model trains independent generator-discriminator pairs at each pyramid level rather than [text omitted]\"\n  GenomeField2: \"Compared with prior learned indexes built for volatile DRAM, APEX changes the design by introducing [text omitted]\"\n  GenomeField3: \"Because the tracker predicts an intermediate point set and recovers the final object state from iter [text omitted]\"\n  GenomeField4: \"Explicitly aligning spectra and peptides while enforcing mass-aware decoding improves sequencing acc [text omitted]\"\n  GenomeField5: \"The paper is limited by its dependence on specific humidity-controlled conditions and selected elect [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "limitation"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "limitation",
+        "GenomeField2": "delta"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0026",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"De novo peptide sequencing from tandem mass spectrometry data, especially under heterogeneous datase [text omitted]\"\n  GenomeField2: \"The study is limited by a relatively modest human cohort and observational associations that, despit [text omitted]\"\n  GenomeField3: \"A rank-r matrix can be reconstructed efficiently and with provable sharp error bounds from near-mini [text omitted]\"\n  GenomeField4: \"The paper claims that a leader-based consensus protocol can safely use flexible erasure coding to ac [text omitted]\"\n  GenomeField5: \"The key finding is that combining demonstrations with reinforcement learning enables successful lear [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "niche"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "niche",
+        "GenomeField2": "limitation"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0059",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"It reformulates NER as word-word relation classification by encoding tokens with a pretrained langua [text omitted]\"\n  GenomeField2: \"This paper targets the problem of diagnosing and improving characteristic image artifacts and percep [text omitted]\"\n  GenomeField3: \"The method uses Histograms of Oriented Gradients (HOG), computing dense local gradient orientation h [text omitted]\"\n  GenomeField4: \"Compared with prior X-pinch studies that often interpreted compact x-ray sources as extremely compre [text omitted]\"\n  GenomeField5: \"Early vocabulary-level integration of DNA k-mers into an LLM is more effective than conventional emb [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "mechanism"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "mechanism",
+        "GenomeField2": "niche"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0043",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"This paper targets wide-field maritime visual perception for autonomous surface vehicles, specifical [text omitted]\"\n  GenomeField2: \"Localizing hard-constraint optimization across parallel experts yields stricter, more stable, and mo [text omitted]\"\n  GenomeField3: \"It introduces a genetic-programming-based repair method that evolves populations of source-level pro [text omitted]\"\n  GenomeField4: \"It introduces a benchmark that constructs diverse summarization prompts with layered constraints on [text omitted]\"\n  GenomeField5: \"Experiments indicate that MIM substantially improves both solution accuracy and derivative accuracy [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "niche"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "niche",
+        "GenomeField2": "observation"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0052",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"Because the model must handle extremely long byte sequences with aggressive early reduction, it capt [text omitted]\"\n  GenomeField2: \"Compared with prior work that mainly sought broader detection coverage and more sophisticated huntin [text omitted]\"\n  GenomeField3: \"The approach depends on manually specifying definitional versus neutral words and a binary bias dire [text omitted]\"\n  GenomeField4: \"Compared with broader machine learning reviews in genomics, this work narrows the focus specifically [text omitted]\"\n  GenomeField5: \"Constrained Gaussian Splatting couples anisotropic Gaussian radiance primitives with an implicit TSD [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "limitation"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "limitation",
+        "GenomeField2": "delta"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0031",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"Embedding Pd2+ as a strong proton-adsorption dopant in Co3O4 causally lowers the neutral-seawater OE [text omitted]\"\n  GenomeField2: \"The framework is mainly foundational and metatheoretic, so its practical scope is limited to probabi [text omitted]\"\n  GenomeField3: \"A bosonic t-J-V model accessible with Rydberg atoms supports a robust double supersolid phase and a [text omitted]\"\n  GenomeField4: \"This paper targets the extraction of secret information from software cryptographic implementations [text omitted]\"\n  GenomeField5: \"It uses a large-scale repository-mining before/after observational design that identifies the point [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "claim"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "claim",
+        "GenomeField2": "limitation"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0041",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"The method empirically achieves better reconstruction quality and robustness than prior modulo recov [text omitted]\"\n  GenomeField2: \"Compared with prior technical literature focused mainly on either dark matter phenomenology or speci [text omitted]\"\n  GenomeField3: \"Compared with prior general-purpose row-oriented relational systems, C-Store replaces tuple-wise sto [text omitted]\"\n  GenomeField4: \"This paper targets unsupervised detection of abnormal samples and localization of atypical regions i [text omitted]\"\n  GenomeField5: \"The work is primarily a theoretical reduction for idealized coupled Izhikevich populations and does [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "observation"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "observation",
+        "GenomeField2": "delta"
+      }
+    }
+  },
+  {
+    "instance_id": "C-03_genome_field_type_blind_0054",
+    "task_type": "C-03_genome_field_type_blind",
+    "prompt": "Classify the type of each genome field below.\nOptions: mechanism, niche, limitation, observation, delta, claim\n\n  GenomeField1: \"The paper is limited by the practical constraints typical of thermoresponsive gel electrolytes, incl [text omitted]\"\n  GenomeField2: \"ControlNet augments a pretrained latent diffusion model with parallel copies of selected denoising b [text omitted]\"\n  GenomeField3: \"Compared with prior Orb-v2 and closely related MLIPs that typically fix architectural priors such as [text omitted]\"\n  GenomeField4: \"Compared with earlier continuous integration-centered perspectives, this paper expands the focus to [text omitted]\"\n  GenomeField5: \"Compared with prior de novo sequencing models that use fixed loss weighting, AdaNovo introduces per- [text omitted]\"\n\nAnswer with one line per genome field:\nGenomeField1Type = [mechanism|niche|limitation|observation|delta|claim]",
+    "choices": {},
+    "gold_answer": {
+      "GenomeField1Type": "limitation"
+    },
+    "metadata": {
+      "baseline": "~0.01%",
+      "capability": "Genome Abstraction",
+      "original_task_type": "L1-22_genome_field_type_no_context",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Blind Genome-Field Type"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "genome_abstraction",
+    "diagnostic_gold": {
+      "genome_field_types": {
+        "GenomeField1": "limitation",
+        "GenomeField2": "mechanism"
+      }
+    }
+  }
+]

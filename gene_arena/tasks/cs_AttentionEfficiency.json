@@ -1,0 +1,206 @@
+{
+  "trace_id": "cs_AttentionEfficiency",
+  "domain": "cs",
+  "direction": "AttentionEfficiency",
+  "subfield": "Systems / Efficient LLM",
+  "frontier_justification": "Attention efficiency (memory bandwidth, KV-cache compression) is a critical bottleneck as models scale to 1M+ context. MLA (DeepSeek), GQA (Llama 3), and custom hardware-aware kernels are actively competing in 2025-2026.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "Attention Is All You Need",
+      "authors": [
+        "Ashish Vaswani",
+        "Noam Shazeer",
+        "Niki Parmar",
+        "Jakob Uszkoreit",
+        "Llion Jones",
+        "Aidan N. Gomez",
+        "Łukasz Kaiser",
+        "Illia Polosukhin"
+      ],
+      "year": 2017,
+      "venue": "NeurIPS 2017",
+      "arxiv_id": "1706.03762",
+      "paper_type": "research",
+      "key_contribution": "Transformer: multi-head self-attention replacing RNNs; enables parallelizable training; defines the O(n²) KV-cache bottleneck that all subsequent work addresses.",
+      "idea_genome": {
+        "problem_genome": "RNNs cannot be parallelized over sequence length; long-range dependencies are hard to capture.",
+        "mechanism_genome": "Multi-head self-attention: Q, K, V projections; softmax(QK^T/√d)V; each head in parallel; positional encoding via sine/cosine.",
+        "observation_genome": "Transformer outperforms RNN/CNN on translation; parallelization enables large-scale training; foundational architecture.",
+        "limitation_genome": "O(n²) memory in attention due to KV-cache; all heads use same dimensionality (multi-head wastes KV memory at inference)."
+      }
+    },
+    {
+      "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "authors": [
+        "Tri Dao",
+        "Daniel Y. Fu",
+        "Stefano Ermon",
+        "Atri Rudra",
+        "Christopher Ré"
+      ],
+      "year": 2022,
+      "venue": "NeurIPS 2022",
+      "arxiv_id": "2205.14135",
+      "paper_type": "research",
+      "key_contribution": "FlashAttention: IO-aware tiled kernel computation avoids materializing the N×N attention matrix; 2-4x speedup, sublinear memory in sequence length.",
+      "idea_genome": {
+        "problem_genome": "Standard attention writes/reads the full N×N matrix to/from slow HBM memory; memory bandwidth is the bottleneck, not FLOPs.",
+        "mechanism_genome": "Tile Q, K, V into SRAM-sized blocks; compute attention block-by-block with online softmax normalization; fuse forward+backward into single kernel.",
+        "observation_genome": "2-4x end-to-end speedup on GPT-2; enables 4x longer sequences at same memory budget; exact (not approximate) attention.",
+        "limitation_genome": "Requires custom CUDA kernels; hardware-specific optimization; does not reduce KV-cache size at inference; per-head full dimensionality maintained."
+      }
+    },
+    {
+      "title": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
+      "authors": [
+        "Tri Dao"
+      ],
+      "year": 2023,
+      "venue": "ICLR 2024",
+      "arxiv_id": "2307.08691",
+      "paper_type": "research",
+      "key_contribution": "FlashAttention-2: better parallelism over sequence dimension and improved work partitioning across thread blocks; achieves ~70% A100 MFU.",
+      "idea_genome": {
+        "problem_genome": "FlashAttention-1 underutilizes GPU parallelism; work not evenly partitioned across warps; memory bottleneck remains for long sequences.",
+        "mechanism_genome": "Partition sequence dimension across thread blocks; reduce non-matmul operations; async prefetching for overlapping compute and memory.",
+        "observation_genome": "FlashAttention-2 achieves 2x speedup over FlashAttention-1; 73% MFU on A100; standard in all major LLM training frameworks.",
+        "limitation_genome": "Still O(n²) compute; does not reduce the number of KV-heads; KV-cache size at inference scales with sequence length × num_heads."
+      }
+    },
+    {
+      "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+      "authors": [
+        "Joshua Ainslie",
+        "James Lee-Thorp",
+        "Michiel de Jong",
+        "Yury Zemlyanskiy",
+        "Federico Lebrón",
+        "Sumit Sanghai"
+      ],
+      "year": 2023,
+      "venue": "EMNLP 2023",
+      "arxiv_id": "2305.13245",
+      "paper_type": "research",
+      "key_contribution": "GQA: group query attention — share one K/V head across G query heads; reduces KV-cache memory by G× while maintaining quality near MHA.",
+      "idea_genome": {
+        "problem_genome": "At inference, KV-cache memory is proportional to num_heads × sequence_length × batch; limits throughput and context length.",
+        "mechanism_genome": "Group G query heads to share one K/V projection; interpolate MHA↔MQA by choosing G; convert existing MHA models via uptraining.",
+        "observation_genome": "GQA matches MHA quality with 8× KV-cache reduction (G=8); adopted in LLaMA 3, Mistral, and all major open-source LLMs.",
+        "limitation_genome": "Reduces but does not eliminate KV-cache scaling with sequence length; still n×d_kv per group; no further compression of KV representation."
+      }
+    },
+    {
+      "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+      "authors": [
+        "DeepSeek-AI"
+      ],
+      "year": 2024,
+      "venue": "arXiv 2024",
+      "arxiv_id": "2405.04434",
+      "paper_type": "research",
+      "key_contribution": "MLA (Multi-head Latent Attention): compress KV cache via low-rank joint projection, 93.3% KV-cache reduction while outperforming MHA quality.",
+      "idea_genome": {
+        "problem_genome": "Even GQA maintains linear KV-cache growth; at 128K context and large batch size, KV memory dominates GPU memory.",
+        "mechanism_genome": "Low-rank joint projection: project K,V into a shared low-rank latent c (dimension d_c << d_kv × n_heads); decompress at attention time.",
+        "observation_genome": "MLA reduces KV-cache by 93.3% vs MHA at same parameter count; DeepSeek-V2 achieves same or better quality than MHA baselines.",
+        "limitation_genome": "RoPE must be decoupled and applied separately (ROPE keys need special treatment); training complexity; not yet widely adopted outside DeepSeek."
+      }
+    },
+    {
+      "title": "AsyncTLS: Efficient Generative LLM Inference with Asynchronous Two-level Sparse Attention",
+      "authors": [
+        "Yuxuan Hu",
+        "Jianchao Tan",
+        "Jiaqi Zhang",
+        "Wen Zan",
+        "Pingwei Sun",
+        "Yifan Lu",
+        "Yerui Sun",
+        "Yuchen Xie",
+        "Xunliang Cai",
+        "Jing Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "arxiv_id": "2604.07815",
+      "paper_type": "research",
+      "key_contribution": "Asynchronous block+token sparse attention specifically optimized for MLA architectures; achieves 1.2×-10.0× operator speedup and 1.3×-4.7× end-to-end throughput improvement on MLA-based models by decoupling block-level and token-level sparsity computation with asynchronous memory transfer.",
+      "idea_genome": {
+        "problem_genome": "MLA's low-rank KV compression reduces memory but inference on long sequences (48K-96K tokens) remains memory-bandwidth-bound; existing sparse attention methods are not optimized for MLA's unique KV structure.",
+        "mechanism_genome": "Two-level sparsity: block-level pruning followed by precise token selection; asynchronous data transfer overlaps memory operations with computation; tested on Qwen3 and GLM-4.7-Flash MLA models.",
+        "observation_genome": "AsyncTLS achieves 1.2×-10.0× operator speedup and 1.3×-4.7× end-to-end throughput over standard attention on 48K-96K context lengths while maintaining accuracy comparable to full attention.",
+        "limitation_genome": "Sparsity pattern is fixed at inference time and does not adapt to query content; cannot select different attention patterns per token and layer based on query semantics."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "FlashAttention keeps the same O(n²) attention algorithm but mutates the implementation to be IO-aware, eliminating memory bandwidth as the bottleneck via block-wise kernel fusion."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "FlashAttention-2 improves parallelism and work partitioning within FlashAttention's kernel design; same IO-aware tiling strategy, better GPU utilization."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Niche Competition",
+      "evolution_focus": "GQA addresses the same KV-cache bottleneck as FlashAttention but via orthogonal mechanism: reduces the number of KV heads rather than optimizing kernel IO. Parallel competing approach."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "MLA extends GQA's insight of reducing KV dimensionality to its logical conclusion: joint low-rank KV projection compresses much more aggressively than grouped heads."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "AsyncTLS mutates MLA inference with a hardware-aware two-level sparse attention kernel specifically optimized for MLA's KV structure; same latent attention paradigm, asynchronous sparse execution for throughput."
+    }
+  ],
+  "open_question": "AsyncTLS achieves inference speedup via sparse attention on MLA but the sparsity pattern is fixed at inference time. What mechanism would enable dynamic, content-adaptive sparsity that selects different attention patterns per token and layer based on query semantics while preserving answer fidelity, long-context retrieval reliability, and hardware-efficient scheduling under distribution shift?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in Systems / Efficient LLM."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 6 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2026,
+  "dynamics_distribution": {
+    "Mutation": 4,
+    "Niche Competition": 1
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "AsyncTLS: Efficient Generative LLM Inference with Asynchronous Two-level Sparse Attention",
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "identifier": "2604.07815",
+      "unresolved_gap": "Sparsity pattern is fixed at inference time and does not adapt to query content; cannot select different attention patterns per token and layer based on query semantics.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a limitation that remains unresolved at the endpoint of this lineage."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: active arena trace has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

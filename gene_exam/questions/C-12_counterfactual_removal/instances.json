@@ -1,0 +1,502 @@
+[
+  {
+    "instance_id": "C-12_counterfactual_removal_000",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. Adaptive Radix Tree (ART) indexes keys bytewise in a radix trie whose internal nodes dynamically switch among multiple node layouts of different capacities, combined with path compression and lazy expansion to keep the structure compact [text omitted]\nG2. Because ART is specialized for in-memory bytewise key processing, its benefits depend on key decomposition and local fanout patterns, and the paper leaves open how well the design transfers to other memory hierarchies or less prefix-stru [text omitted]\nG3. This paper targets ordered index structures for low-latency main-memory databases that must support point lookups, updates, and range scans efficiently.\nG4. Compared with prior fixed-node radix tries and comparison-based balanced trees, ART replaces uniform radix-node layouts with occupancy-dependent node types plus path compression and lazy expansion tuned for main-memory execution.\n\nGenome B gene candidates:\nG1. Because updates accumulate as delta chains that must later be consolidated, the design introduces extra indirection and chain-traversal overhead whose performance depends on keeping those chains short.\nG2. This paper targets the problem of providing a high-throughput ordered index for concurrent range and point operations on multicore, main-memory, and flash-oriented systems.\nG3. Compared with earlier main-memory B-tree variants that mainly changed node layout or branching structure, this work shifts to a lock-free indirection-mapped tree where splits, merges, inserts, and deletes are encoded as append-only delta [text omitted]\nG4. BwTree is a lock-free B-tree variant that replaces in-place page updates with append-only delta records and uses an atomically updated mapping table to decouple each logical node from its physical storage location while preserving ordere [text omitted]\n\nRemoved source gene: G1\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "driver",
+      "source": "golden_trace",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G1"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_001",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. PMForce is a hybrid static-dynamic analysis system that extracts postMessage event listeners, reconstructs their message-processing logic, systematically explores message formats and control-flow paths\nG2. checks end-to-end flows from message receipt through origin validation and sanitization to security-sensitive sinks\nG3. This paper targets the large-scale security analysis of client-side postMessage handlers in web applications, focusing on whether cross-origin messages are safely validated before triggering dangerous actions.\nG4. To remain scalable across many sites, PMForce uses approximations for highly dynamic JavaScript behavior and message semantics, which can miss some handlers or imprecisely model complex validation logic.\n\nGenome B gene candidates:\nG1. Compared with prior work focused on browser message handlers as a single communication primitive, this paper generalizes the same empirical security methodology to a wider set of client-side APIs and request-generation mechanisms involve [text omitted]\nG2. This paper targets the detection and characterization of client-side request hijacking vulnerabilities in web applications, where attacker-controlled browser inputs can alter outbound requests.\nG3. It introduces a hybrid client-side request-flow analysis framework that statically traces untrusted inputs through event-driven JavaScript to security-sensitive request-construction sinks and then dynamically validates candidate flows in [text omitted]\nG4. Because exploitability confirmation relies on targeted dynamic validation in realistic browser contexts, the framework may miss vulnerabilities whose triggering conditions or execution paths are not exercised during validation.\n\nRemoved source gene: G1\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "driver",
+      "source": "golden_trace",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G1"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_002",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. The authors build or use a global patent citation network to quantify the bias from missing cross-border citations and adjust country-level CD index estimates accordingly\nG2. This paper addresses cross-country measurement of disruptive innovation when the CD index is computed from patent citation data that omit international citations.\nG3. Compared with prior work relying mainly on USPTO-based citation data, this study introduces globally integrated citation information to correct international measurement bias in disruptiveness comparisons.\nG4. The paper's conclusions depend on the completeness and comparability of the global citation network and remain tied to the assumptions and validity limits of the CD index itself.\n\nGenome B gene candidates:\nG1. It links All of Us electronic health records with continuous Fitbit step counts across a four-year perioperative window and applies piecewise linear mixed-effects models plus Kaplan-Meier and Cox models under remote and immediate preoper [text omitted]\nG2. This paper addresses long-term objective characterization of perioperative physical activity trajectories before and after total knee and total hip arthroplasty using wearable step-count data.\nG3. The study is an observational analysis with a modest wearable-linked sample that may be affected by selection bias, device adherence variability, and limited causal interpretability or generalizability.\nG4. Compared with prior arthroplasty outcome studies that relied on short follow-up and subjective or sparse functional measures, this work uses continuous real-world wearable monitoring over two years before and after surgery to distinguish [text omitted]\n\nRemoved source gene: G1\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "driver",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G1"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_003",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. This paper addresses the problem of inferring gene regulatory networks from single-cell omics data with emphasis on cell type specificity, temporal dynamics, and perturbation-aware causal regulation.\nG2. It synthesizes and organizes recent computational approaches for single-cell GRN inference across modalities by comparing how they model regulatory interactions, dynamic state changes, and perturbation responses\nG3. Compared with earlier GRN reviews, it shifts focus toward the opportunities and challenges created by single-cell omics for modeling dynamics and perturbations rather than mainly static bulk-data network inference.\nG4. As a review, the paper does not introduce a new inference algorithm or benchmark dataset and is limited by the current incompleteness, heterogeneity, and validation challenges of available single-cell GRN methods.\n\nGenome B gene candidates:\nG1. The paper uses a commentary-style overview to synthesize recent developments in generative AI and synthetic data and map their potential uses and risks for infectious disease research\nG2. Because this is a high-level commentary, it does not present new datasets, algorithms, experiments, or quantitative validation of synthetic data performance in infectious disease settings.\nG3. This paper addresses how synthetic data generated by modern generative AI could be applied to infectious disease research while considering privacy, bias, and misuse concerns.\nG4. Compared with prior general discussions of synthetic data in healthcare, this paper specifically reframes the topic around current and future opportunities in infectious disease research.\n\nRemoved source gene: G2\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "driver",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G2"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_004",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. The method depends on heuristic sentence-importance extraction during pre-training, so its effectiveness is tied to how well those heuristics approximate truly summary-worthy content.\nG2. PEGASUS pre-trains a standard encoder-decoder by removing heuristic-selected salient sentences from a document and training the model to generate those missing gap sentences from the remaining context\nG3. This paper targets improving abstractive document summarization, particularly transfer and low-resource fine-tuning performance.\nG4. Compared with earlier encoder-decoder pre-training that corrupted random tokens or spans, this work changes the self-supervised target to generation of omitted salient whole sentences chosen to mimic summaries.\n\nGenome B gene candidates:\nG1. BRIO trains a summarization model with a hybrid objective that combines standard maximum-likelihood loss with a margin-based ranking loss over multiple model-generated candidate summaries, using externally scored quality preferences and [text omitted]\nG2. This paper targets abstractive summarization, specifically the mismatch between training objectives and the quality of summaries produced at decoding time.\nG3. The method depends on generating multiple candidate summaries and scoring them with an external metric against references, making training more computationally expensive and tied to the fidelity of that metric.\nG4. Compared with prior summarization fine-tuning that optimizes only token-level likelihood on a single reference, this work adds preference-based ranking supervision over multiple candidate summaries with length-normalized sequence scoring.\n\nRemoved source gene: G3\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "passenger",
+      "source": "golden_trace",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G2"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_005",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. independent noise is injected at each layer and style mixing is used during training\nG2. This paper targets high-quality image synthesis with improved disentanglement and user control over semantic image attributes in GAN latent spaces.\nG3. Although it improves disentanglement and control, the method does not fully eliminate latent entanglement and relies on heuristic design choices such as style mixing and per-layer noise injection rather than an explicit disentanglement o [text omitted]\nG4. StyleGAN replaces direct latent input to the generator with a learned mapping network that produces an intermediate latent code whose per-layer style parameters modulate each convolution via adaptive normalization\n\nGenome B gene candidates:\nG1. Although it substantially reduces visible artifacts and improves fidelity, the work remains an architecture-level refinement of the existing style-based GAN framework and does not resolve broader issues like data dependence or remaining [text omitted]\nG2. Compared with the original StyleGAN, it removes progressive growing, redesigns resampling with anti-aliasing filters around scale changes, and revisits normalization and stochastic detail injection while retaining style-based latent modu [text omitted]\nG3. StyleGAN2 replaces progressive growing and heuristic resolution changes with a fixed-resolution style-based generator that uses explicitly low-pass-filtered upsampling/downsampling and revised normalization/noise injection to preserve si [text omitted]\nG4. This paper targets the problem of diagnosing and improving characteristic image artifacts and perceptual quality in style-based GAN image synthesis.\n\nRemoved source gene: G2\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "passenger",
+      "source": "golden_trace",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G4"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_006",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. Controlled and directed propulsion of nanoscale particles in three-dimensional fluids despite strong Brownian motion is addressed for active matter and nanomedicine contexts.\nG2. Compared with prior active colloid studies focused largely on micrometer-scale or fuel-driven systems, this work shows light-controlled self-propulsion at the true nanoscale without chemical fuel.\nG3. The paper uses optically excited gold-silica Janus nanoparticles whose asymmetric photothermal heating generates self-thermophoretic propulsion, quantified by single-particle tracking\nG4. The work is mainly a proof-of-concept on a specific nanoparticle design and does not yet demonstrate complex navigation, cargo function, or in vivo applicability.\n\nGenome B gene candidates:\nG1. The paper addresses proactive anomaly detection and data quality monitoring for multiple longitudinal clinical trial endpoints within electronic data capture workflows.\nG2. Compared with standard edit checks and manual review, this work shifts monitoring from simple rule-based or retrospective detection to multivariate Bayesian predictive screening that anticipates anomalies before they occur.\nG3. The approach appears specialized to modeled endpoints and depends on correct latent class and longitudinal model specification, which may limit robustness and generalizability across diverse trial settings.\nG4. It uses a Bayesian latent class joint model for primary and key secondary endpoints with risk-factor adjustment to generate individualized dynamic k-step-ahead predictions and flag conflicting or anomalous future observations\n\nRemoved source gene: G3\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "driver",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G3"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_007",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. It characterizes the optimal dynamic mechanism by frontloading expected surplus extraction before realizations occur and, under FOSD ordering, regularity\nG2. invariant dependence across goods, decoupling the problem into independent per-good sequential screening mechanisms\nG3. The paper studies multidimensional sequential screening by a monopolist selling multiple goods to a buyer who first privately knows the distribution of future valuations and later privately learns realized valuations.\nG4. The decoupling result relies on strong structure—common FOSD ordering, regularity for each good, and invariant dependence—so it may not extend to environments with changing cross-good dependence or non-ordered type distributions.\n\nGenome B gene candidates:\nG1. Compared with prior corporate bond factor work that used raw TRACE-style transaction prices and ex-post filtered returns, this study shows those standard practices mechanically inflate apparent factor performance and provides corrected e [text omitted]\nG2. It develops a correction framework that removes correlated errors-in-variables from transaction-price-based signals and return denominators and eliminates asymmetric ex-post return filtering that leaks future information into factor cons [text omitted]\nG3. This paper addresses the replication and validity of reported corporate bond factor premia in empirical asset pricing research.\nG4. The paper mainly diagnoses and corrects biases in existing factor studies rather than proposing many new economically motivated bond factors or testing all possible alternative data constructions.\n\nRemoved source gene: G2\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "passenger",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G1"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_008",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. The results are specialized to northeast diagrams and do not provide equally general classifications for arbitrary diagram classes indexing Kohnert polynomials and posets.\nG2. shows these criteria are decidable in polynomial time in the number of cells\nG3. It derives separate combinatorial classification criteria for when the Kohnert poset of a northeast diagram is bounded, ranked, or multiplicity-free\nG4. The paper studies how to characterize structural properties of Kohnert polynomials and Kohnert posets when the indexing objects are northeast diagrams, with special attention to lock diagrams.\n\nGenome B gene candidates:\nG1. This paper studies a run-and-tumble particle on the half-line with stochastic resetting and a sticky boundary that allows temporary binding, desorption, and eventual absorption at the target.\nG2. Compared with prior RTP resetting studies that typically use purely absorbing or reflecting boundaries, this work adds a partially reactive sticky boundary with stochastic residence times and explicitly compares two distinct desorption m [text omitted]\nG3. It uses a renewal-theoretic decomposition over successive boundary-binding events to derive nonequilibrium stationary states and mean first-passage statistics under two desorption protocols: reset-to-initial-state and continuous release [text omitted]\nG4. The model is restricted to a one-dimensional RTP with constant tumbling and resetting rates, a single sticky boundary, and analytically idealized desorption/absorption kinetics, which may limit direct applicability to more complex geomet [text omitted]\n\nRemoved source gene: G3\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "driver",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G3"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_009",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. Graph structure learning in Gaussian Graphical Models when each node has both observed signals and auxiliary textual metadata.\nG2. The evidence is limited to a real-world financial setting and focuses mainly on clustering gains, leaving generalization to other domains and tasks insufficiently validated.\nG3. Unlike prior Laplacian-constrained or standard GGM graph learning methods that ignore node text or use a single modality, this approach explicitly integrates textual node metadata into the graph estimation process.\nG4. The paper formulates a Laplacian-constrained GGM that jointly incorporates node signal data and text-derived metadata and solves the resulting optimization with a majorization-minimization algorithm using closed-form updates\n\nGenome B gene candidates:\nG1. The paper addresses grokking in quadratic neural networks trained on modular arithmetic tasks by analyzing the transition from memorization to generalization.\nG2. Compared with prior grokking work that was largely empirical or mechanistic, this paper provides a Singular Learning Theory account with closed-form LLC derivations and empirical LLC trajectory validation.\nG3. It applies Singular Learning Theory and the local learning coefficient to characterize competing near-zero-loss basins and track training dynamics as a phase transition between them\nG4. The study is limited by its focus on quadratic networks and modular arithmetic settings, leaving unclear how broadly the LLC-based explanation extends to more realistic architectures and tasks.\n\nRemoved source gene: G4\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "driver",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G4"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_010",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. sagittal slice views while standardizing PET SUVRs by scanner manufacturer to improve volumetric consistency and preserve clinically relevant uptake patterns\nG2. The paper addresses synthesis of 3D tau PET SUVR maps from routine 3D T1-weighted MRI for Alzheimer's disease and related dementias when PET is unavailable or impractical.\nG3. The method still depends on paired MRI-PET training data and is validated mainly on tau PET synthesis in ADRD cohorts, so its broader clinical generalizability and utility beyond this setting remain uncertain.\nG4. It introduces a cyclic 2.5D perceptual loss that alternates training supervision across axial, coronal\n\nGenome B gene candidates:\nG1. The method combines a decentralized k-hop prescribed-performance state observer to estimate non-communicating agents' states with robustness-tightened STL semantics and a decentralized continuous-time feedback controller designed against [text omitted]\nG2. The paper appears limited to bounded-disturbance settings with guarantees that depend on conservative worst-case observer error bounds and is validated only through simulation.\nG3. Compared with prior decentralized STL control that typically assumes direct communication or full state availability, this work adds k-hop observer-based estimation and robustness modification to handle non-communicating agents.\nG4. Decentralized control of large-scale heterogeneous multi-agent systems under bounded disturbances to satisfy cooperative Signal Temporal Logic tasks without direct inter-agent communication.\n\nRemoved source gene: G1\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "passenger",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G4"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_011",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. The results are specialized to the parabolic A_1 time-lag framework and distance-to-set weights, leaving broader weight classes and more general geometries untreated.\nG2. Compared with prior Euclidean or non-parabolic porosity-weight correspondences, this work extends the equivalence to the anisotropic parabolic setting with time-lag and develops new stopping time machinery for that context.\nG3. The paper addresses the characterization of parabolic Muckenhoupt A_1 weights with time-lag via geometric properties of closed sets in the parabolic setting.\nG4. It introduces parabolic weak porosity and proves the characterization using a stopping time argument together with translation and doubling properties for parabolic weakly porous sets\n\nGenome B gene candidates:\nG1. The results are confined to the normalized iteration and a specific recursive encoding, so the argument may not fully resolve the broader Collatz conjecture outside this formulation.\nG2. Compared with prior Collatz work that mainly analyzes trajectories or stopping times directly, this paper reframes the problem through unique recursive binary-sequence admissibility and uses it to bound cycles.\nG3. It develops a recursive characterization of admissible binary parity sequences to uniquely generate such integers and derive bounds on their stopping and cycle numbers\nG4. The paper studies stopping times and possible cycle structure in the normalized 3n+1/Collatz process, especially for integers congruent to 3 modulo 4.\n\nRemoved source gene: G4\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "driver",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G4"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_012",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. Using Gaia DR3 astrometry, the authors compare HV 11417's proper motion and inferred transverse motion to the SMC and to nearby massive and evolved stellar populations to assess membership and runaway status\nG2. This paper addresses whether the TZO candidate HV 11417 is truly a member of the Small Magellanic Cloud and what its kinematics imply about its evolutionary history.\nG3. Compared with prior Gaia DR2-based doubts driven by large proper-motion uncertainties, this work uses improved Gaia DR3 measurements to argue much more strongly for SMC membership and runaway classification.\nG4. The kinematic evidence supports a past dynamical disruption but does not by itself confirm that HV 11417 is a genuine Thorne-Zytkow Object.\n\nGenome B gene candidates:\nG1. The paper is a theoretical and comparative modeling study, so its conclusions are limited by the adopted atmosphere-model assumptions and by validation being tied primarily to existing SDSS DR17 observations rather than independent exper [text omitted]\nG2. It systematically recomputes and compares DB white dwarf analyses under different He I profile assumptions, including frequency sampling, Doppler broadening, line dissolution, neutral broadening, 3D hydrodynamical corrections\nG3. semi-analytical versus simulation-based Stark-broadened profiles\nG4. The paper addresses how He I line-profile modeling affects the photometric and spectroscopic determination of atmospheric parameters in DB white dwarfs, especially for the SDSS DR17 sample.\n\nRemoved source gene: G3\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "passenger",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G1"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_013",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. Because TFix generates repairs directly from source text rather than enforcing explicit edit constraints or program semantics, it may produce unconstrained outputs whose correctness depends on learned patterns rather than guaranteed vali [text omitted]\nG2. TFix uses an encoder-decoder Transformer to perform conditional text-to-text generation, taking buggy code plus surrounding context as input and autoregressively producing the corrected code with subword tokenization\nG3. Compared with prior neural repair systems that used hand-crafted edit templates, token tagging, or candidate-patch classification, this work replaces restricted fix prediction with a unified Transformer-based text-to-text generation fram [text omitted]\nG4. This paper targets automatic repair of coding errors in source code across diverse syntax and semantic bug types.\n\nGenome B gene candidates:\nG1. A two-stage error-identification-and-correction evaluation protocol prompts a model first to localize and explain invalid mathematical steps in a proposed derivation\nG2. This paper targets evaluation of large language models' mathematical reasoning by assessing their ability to detect and repair errors in multi-step solution traces.\nG3. The approach appears constrained to evaluating model behavior on provided reasoning traces and does not establish whether strong error correction reliably transfers to fully independent end-to-end mathematical problem solving.\nG4. to generate a minimally revised continuation or corrected solution path\n\nRemoved source gene: G2\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "driver",
+      "source": "golden_trace",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G2"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_014",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. uses a smoothing map from discrete outcomes to continuous surrogates for discrete-response settings\nG2. It reformulates quantile OTR estimation as successive classification by training a sequence of classifiers whose later stages depend on earlier outputs\nG3. The method depends on a smoothing design for discrete outcomes and on sequential classifier estimation, which may introduce tuning sensitivity and error propagation across stages.\nG4. The paper addresses estimation of quantile optimal treatment regimes that maximize a chosen outcome quantile, including the difficult case of discrete outcomes.\n\nGenome B gene candidates:\nG1. Its evidence is mainly a case study in motor insurance and practical procedures rather than a broadly validated algorithmic framework with extensive comparative experiments or formal guarantees across settings.\nG2. It formulates fairness as conditional mean independence and combines it with autocalibration into multicalibration, then proposes practical implementation via local regression and within-group bias correction with credibility adjustments\nG3. The paper addresses nonlife insurance pricing by seeking premiums that are simultaneously balanced within premium-homogeneous groups and fair with respect to protected attributes.\nG4. Compared with prior work focused mainly on autocalibration or separate fairness constraints, this paper explicitly unifies them through multicalibration and adapts the concept to actuarial insurance pricing practice.\n\nRemoved source gene: G1\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "passenger",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G2"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_015",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. The authors develop and compare three recovery algorithms for SPHINCS_BSSN with tabulated EOSs: a 3D Newton-Raphson solver, a 2D Newton-Raphson solver\nG2. The paper reports no clear advantage for the 2D method and still relies on a slower fallback algorithm because the default 3D solver is not completely failure-free.\nG3. This paper addresses conservative-to-primitive variable recovery for tabulated high-density equations of state in binary neutron star merger simulations performed with the particle-based numerical relativity code SPHINCS_BSSN.\nG4. a 1D Ridders-based root-finding method used as a robust fallback\n\nGenome B gene candidates:\nG1. Compared with prior RD-AIC work focused mainly on eccentric MSP + helium white dwarf binaries, this paper extends the scenario to subdwarf B companions and quantifies their expected Galactic demographics and orbital properties.\nG2. The paper addresses the predicted existence and properties of eccentric millisecond pulsar plus subdwarf B star binaries in the Galaxy under the rotationally delayed accretion-induced collapse formation channel.\nG3. It applies the RD-AIC framework together with two detailed binary population synthesis calculations to predict orbital parameters, birth rates, ages, and population fractions for eccentric MSP\nG4. A main limitation is that the work is purely theoretical and population-synthesis based, with no observed eccentric MSP + sdB systems yet available to validate the assumptions or predictions.\n\nRemoved source gene: G1\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "driver",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G1"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_016",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. This paper targets unsupervised learning of a data distribution for realistic sample generation without requiring explicit density evaluation.\nG2. the generator updated through gradients propagated across the discriminator\nG3. Generative Adversarial Nets train a generator that maps latent noise to synthetic data and a discriminator that predicts real versus generated inputs in a simultaneous differentiable minimax game\nG4. The original formulation is difficult to optimize in practice because the minimax game can be unstable and the generator may receive weak gradients when the discriminator becomes too strong.\n\nGenome B gene candidates:\nG1. Variational Autoencoder (Auto-Encoding Variational Bayes): jointly train an encoder network that amortizes variational posterior inference and a decoder generative network by maximizing the ELBO, using the reparameterization trick to exp [text omitted]\nG2. Compared with earlier variational Bayes methods that used per-datapoint variational parameters or expensive iterative inference, this work replaces them with a shared inference network and backpropagation-friendly reparameterized sampling.\nG3. This paper targets scalable learning and inference for continuous latent-variable probabilistic generative models on large datasets.\nG4. The method as presented is mainly suited to continuous latent variables with simple approximate posteriors such as diagonal Gaussians, limiting expressiveness and making discrete latents less directly tractable.\n\nRemoved source gene: G3\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "driver",
+      "source": "golden_trace",
+      "level": "L2",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G3"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_017",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. It defines several aura-specific compactness and connectedness notions, constructs subspace and product aura topologies\nG2. The strongest results depend on transitivity or additional aura separation assumptions, and the paper mainly provides structural theory and counterexamples rather than broader applications or complete equivalence among the new compactnes [text omitted]\nG3. The paper studies compactness, convergence, connectedness, subspaces, and products in aura topological spaces equipped with a scope function.\nG4. equivalence theorems under conditions such as transitivity and aura separation axioms\n\nGenome B gene candidates:\nG1. The evidence is primarily empirical on tested synthetic benchmarks and does not establish theoretical guarantees, full optimality certification, or robustness across all possible p-spin instance families.\nG2. Compared with prior ML or annealing-based solvers focused mainly on pairwise interactions or lacking explicit symmetry handling, this work introduces a symmetry-aware hypergraph RL framework that natively optimizes arbitrary p-body terms [text omitted]\nG3. The paper addresses scalable ground-state optimization of generic high-order p-spin glass models and related NP-hard combinatorial optimization problems on hypergraphs.\nG4. It proposes PLANCK, a physics-inspired deep reinforcement learning solver built on hypergraph neural networks that directly models arbitrary high-order interactions and exploits gauge symmetry during training and inference\n\nRemoved source gene: G1\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "No"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "driver",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G1"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_018",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. The paper appears to offer no operational definitions, formal model, or empirical validation that would test whether its physics-to-society and consciousness-based analogies are scientifically predictive.\nG2. Compared with classical Marxist materialism and prior reductionist social theories, it replaces Newtonian-mechanical assumptions with a quantum-emergent, non-dual dialectic grounded in 20th-century physics and Vedantic metaphysics.\nG3. This paper addresses the problem of reinterpreting scientific socialism and dialectical social theory using concepts from modern condensed matter physics and Advaita Vedanta.\nG4. It proposes an analogical synthesis that maps emergence, geometric frustration, competing interactions, spin-glasses, and Mott insulators onto social dynamics and collective-individual relations within a universal consciousness framework\n\nGenome B gene candidates:\nG1. his extension of Pauli's Exclusion Principle to non-interacting particle systems\nG2. It reconstructs Fermi's path by analyzing his early interests in the absolute entropy constant, his engagement with shortcomings of Sommerfeld's quantization for identical particles\nG3. This paper addresses the historical and conceptual origins of Enrico Fermi's formulation of the statistics of an ideal monatomic gas.\nG4. As a historical reconstruction, the paper does not introduce new physical formalism or experimentally testable results and depends on interpretation of historical sources.\n\nRemoved source gene: G2\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "passenger",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G4"
+    }
+  },
+  {
+    "instance_id": "C-12_counterfactual_removal_019",
+    "task_type": "C-12_counterfactual_removal",
+    "prompt": "Counterfactual lineage test. Genome B is a candidate successor of Genome A. If the named source gene were removed from Genome A, would the A→B lineage claim still be justified?\n\nGenome A gene candidates:\nG1. his extension of Pauli's Exclusion Principle to non-interacting particle systems\nG2. It reconstructs Fermi's path by analyzing his early interests in the absolute entropy constant, his engagement with shortcomings of Sommerfeld's quantization for identical particles\nG3. This paper addresses the historical and conceptual origins of Enrico Fermi's formulation of the statistics of an ideal monatomic gas.\nG4. As a historical reconstruction, the paper does not introduce new physical formalism or experimentally testable results and depends on interpretation of historical sources.\n\nGenome B gene candidates:\nG1. The authors combine molecular dynamics simulations of Lennard-Jones and covalently bonded nanoclusters with a continuum-theory treatment of oblique impact that incorporates elasticity, bulk viscosity, and surface tension\nG2. This paper addresses how to correctly characterize the normal restitution coefficient in oblique collisions of nanoclusters, where standard macroscopic definitions can fail.\nG3. The study is limited to idealized nanocluster models and collision conditions, so its conclusions may not directly generalize to more complex materials, shapes, environments, or strongly plastic regimes.\nG4. Compared with prior work that applied standard restitution concepts from macroscopic collisions, this paper identifies their breakdown at the nanoscale for oblique impacts and introduces a corrected definition supported by theory and sim [text omitted]\n\nRemoved source gene: G1\n\nQuestion:\nIs the lineage claim still valid after removing the named source gene?\n\nAnswer with exactly one line:\nAnswer = [Yes|No]",
+    "choices": {},
+    "gold_answer": {
+      "binary_answer": "Yes"
+    },
+    "metadata": {
+      "target_skill": "counterfactual_gene_ablation",
+      "removed_role": "passenger",
+      "source": "science_supplement",
+      "capability": "Lineage Verification",
+      "original_task_type": "G3_counterfactual_gene_removal",
+      "domain": "science",
+      "display_title": "Counterfactual Removal"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "counterfactual_synthesis",
+    "diagnostic_gold": {
+      "critical_gene": "G2"
+    }
+  }
+]

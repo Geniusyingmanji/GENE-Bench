@@ -1,0 +1,530 @@
+[
+  {
+    "instance_id": "C-09_intruder_basic_043",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of econ.GN.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: It develops a correction framework that removes correlated errors-in-variables from transaction-price-based signals and return denominators and eliminates asymmetric ex-post return filtering that leaks future information into factor construction.\n[2] Mech: Using Japanese survey data, the authors compare pre-pandemic and post-pandemic attitudes toward redistribution and analyze how these attitudes vary with institutional trust and income level.\n[3] Mech: Using linked population-wide administrative records from Romagna (2017-2023), it anchors event time at each patient's first CHF admission and applies dynamic event-study methods plus an interaction-weighted staggered-adoption difference-in-differences design, with HonestDiD sensitivity checks for parallel-trends violations.\n[4] Mech: It applies a fourth-order compact finite-difference discretization for the local spatial operators within an IMEX Crank-Nicolson time-stepping scheme and uses Simpson quadrature to evaluate the jump integral.\n[5] Mech: The paper derives pricing formulas that use Black-76 where applicable and reformulates index option valuation in a way that remains internally consistent across CDS-related instruments without special handling of default-triggered armageddon cases.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 1
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "econ.GN",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_042",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of stat.ML.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: The paper formulates a Laplacian-constrained GGM that jointly incorporates node signal data and text-derived metadata and solves the resulting optimization with a majorization-minimization algorithm using closed-form updates.\n[2] Mech: The paper formulates streaming inference as a forward-KL projection in predictive-distribution space and derives a fully recursive deterministic beam-search algorithm that keeps the renormalized top-S posterior-weighted regime paths with closed-form predictive updates.\n[3] Mech: The paper uses a Gaussian process surrogate and acquisition functions derived from the joint posterior of GP gradients to sequentially select new evaluations that improve Sobol' index and DGSM estimation.\n[4] Mech: It decomposes calibration variance with a frequentist component analysis over 292 million trades and validates the structure with a Bayesian hierarchical model.\n[5] Mech: The paper builds a tensor from daily precipitation, maximum temperature, and minimum temperature data and uses a spatio-temporal principal component analysis to initialize CP decomposition while explicitly incorporating spatial and temporal structure.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 1
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "stat.ML",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_001",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of Deep Learning.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: Inception-v3 refines the multi-branch Inception convolutional architecture by factorizing expensive spatial convolutions into smaller and asymmetric operations, using in-branch dimensionality reduction, bottleneck-avoiding grid-size reduction, auxiliary classifier regularization, and label smoothing during training.\n[2] Mech: It introduces score-based generative modeling through stochastic differential equations, learning a time-conditioned score function over a continuous forward noising process and generating data by simulating the corresponding reverse-time SDE or its probability-flow ODE, with predictor-corrector refinement.\n[3] Mech: Neural Architecture Search with Reinforcement Learning uses an recurrent architecture controller policy to sequentially emit architectural decisions, trains each sampled architecture to obtain validation reward, and updates the controller with policy-gradient optimization to favor better designs.\n[4] Mech: Network In Network replaces simple linear convolutional filters with per-location micro multilayer perceptrons implemented by stacked 1×1 convolutions and nonlinearities, and uses global average pooling instead of large fully connected classifier layers.\n[5] Mech: GoogLeNet/Inception uses repeated multi-branch modules that run 1×1, 3×3, 5×5, and pooling paths in parallel, applies 1×1 convolutions for dimensionality reduction before costly spatial filters, concatenates branch outputs, and trains with auxiliary classifiers plus global average pooling.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 2
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "Deep Learning",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_028",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of math.GN.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: It formulates fixed point theorems under the perturbed metric space framework for F-perturbed mappings, proves them analytically, tests necessity through a counterexample, and then uses the theorem to derive existence of a boundary value problem solution.\n[2] Mech: It defines res-constructible extensions via definable closure from a tuple in the valuation ring whose residues are dcl-independent over the base residue field, and then analyzes intermediate models through residue-field and value-group structure.\n[3] Mech: It constructs linear orders from either refining chains witnessing chainability or inverse-limit representations by arcs, each combined with a fixed non-principal ultrafilter on the natural numbers, and then analyzes their order-theoretic and descriptive-set-theoretic properties.\n[4] Mech: The paper applies Bayesian optimization over five TFT pulse-operation parameters using normalized degree of separation as the objective, then validates the resulting settings on 4-bit and 6-bit temporal encoding and image-sequence reconstruction, with SHAP used for parameter-importance analysis.\n[5] Mech: It develops constructive and structural arguments in metric geometry and topological group settings to show non-plasticity for countable dense subsets of normed spaces and to build plastic dense subspaces or subgroups inside broader separable spaces and groups.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 4
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "math.GN",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_018",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of Database Systems.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: Paxos uses numbered proposals and a two-phase quorum protocol in which proposers first obtain promises from a majority of acceptors not to accept lower-numbered proposals, then submit a value constrained by the highest-numbered prior acceptance reported, with learners determining the chosen value from quorum intersections.\n[2] Mech: It implements a production Paxos-based replication system that separates the core safety protocol from engineering subsystems such as persistent logging, leader failover, replica recovery and catch-up, membership handling, checksums, retransmission/timeout control, monitoring, and service interfaces around an ordered durable log.\n[3] Mech: Paxos uses proposers, acceptors, and learners in a two-phase protocol with monotonically increasing proposal numbers, where prepare requests establish an ordering and accept requests are constrained to preserve any value that may already have been chosen.\n[4] Mech: It introduces an R* distributed transaction management architecture in which a global transaction coordinator drives two-phase commit and distributed concurrency control across sites while local resource managers independently handle execution, locking, logging, and recovery for subordinate actions.\n[5] Mech: Adaptive Radix Tree (ART) indexes keys bytewise in a radix trie whose internal nodes dynamically switch among multiple node layouts of different capacities, combined with path compression and lazy expansion to keep the structure compact and fast.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 5
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "Database Systems",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_032",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of econ.GN.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: Using linked population-wide administrative records from Romagna (2017-2023), it anchors event time at each patient's first CHF admission and applies dynamic event-study methods plus an interaction-weighted staggered-adoption difference-in-differences design, with HonestDiD sensitivity checks for parallel-trends violations.\n[2] Mech: It incorporates the ISEW into the COMPASS ecological macroeconomic model and simulates business-as-usual and policy scenarios involving a carbon tax, income redistribution, working-time reduction, and their combination.\n[3] Mech: The paper builds a diffusion generative model whose score function is decomposed through time-varying orthogonal projections onto a low-dimensional latent factor subspace and encoded in a tailored neural architecture.\n[4] Mech: It develops a correction framework that removes correlated errors-in-variables from transaction-price-based signals and return denominators and eliminates asymmetric ex-post return filtering that leaks future information into factor construction.\n[5] Mech: It characterizes the optimal dynamic mechanism by frontloading expected surplus extraction before realizations occur and, under FOSD ordering, regularity, and invariant dependence across goods, decoupling the problem into independent per-good sequential screening mechanisms.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 1
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "econ.GN",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_030",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of stat.CO.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: It uses atomistic simulations of a generic uncharged linear polymer in water with non-specific van der Waals polymer-water and polymer-ion interactions while varying NaSCN or NaI concentration at fixed Na2SO4 background to analyze ion accumulation, depletion, and polymer conformational changes.\n[2] Mech: It develops a pairing theory in which electrons in the KTaO3 2DEG interact via exchange of the soft transverse optic Slater mode characteristic of a quantum paraelectric and evaluates the resulting superconducting coupling and gap anisotropy for different interface orientations.\n[3] Mech: The paper develops a composite-likelihood EM procedure that uses importance-sampling estimates, alongside a Monte Carlo EM baseline, to approximate maximum-likelihood inference without full high-dimensional integration.\n[4] Mech: It proposes a simulation-based imputation procedure that combines Markov chain transition modeling with random-walk principles to fill in unobserved fish positions over time.\n[5] Mech: The paper computes second-order reliability method estimates by finding the most probable path and numerically evaluating the associated infinite-dimensional fluctuation corrections, including operator traces and Carleman-Fredholm determinants, using scalable discretization-aware algorithms implemented with automatic differentiation in JAX.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 5
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "stat.CO",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_040",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of cond-mat.quant-gas.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: It probes the dynamics of non-local observables, especially magnetization fluctuations and a semilocal string observable, and compares Rydberg-array experiments with numerical simulations and a simplified classical stochastic model.\n[2] Mech: It introduces a preconditioned iPEPS optimization scheme that uses an efficient approximation to the metric tensor based on its leading term to rescale gradients and accelerate convergence.\n[3] Mech: It solves the time-dependent Schrödinger equation in the vector-potential gauge by expanding the state in instantaneous eigenstates of the electric-field-dependent Bloch Hamiltonian and analyzing distinct early-, intermediate-, and long-time regimes.\n[4] Mech: It uses large-scale quantum Monte Carlo simulations to map the model’s phase diagram under tunable long-range tunneling and repulsive hole-hole interactions.\n[5] Mech: It introduces a variational framework that decomposes Bloch bands into generalized Landau levels and applies it, together with first-principles-derived moire Hamiltonians, Hartree-Fock band renormalization, exact-diagonalization-style spectral diagnostics, entanglement spectra, and interpolation to conventional Landau levels.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 3
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "cond-mat.quant-gas",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_034",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of astro-ph.GA.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: The authors compute the two-point correlation function of transmitted flux in the CIV forest of the UVES spectrum of HE0940-1050, deabsorb strong CGM-associated systems, and compare the measured signal against 1000 shuffled-line mock spectra and additional synthetic-noise tests.\n[2] Mech: It takes CompOSE tabulated equations of state with a first-order hadron-quark transition, smooths them via a percolation construction into two second- or third-order transitions, and compares merger simulations across binaries matched in single-star mass, radius, and tidal deformability.\n[3] Mech: It combines extended Phase-II GLEAM-X observations with earlier GLEAM survey data to produce 72-231 MHz multi-band images sensitive to angular scales from 45 arcseconds to 15 degrees and performs source-finding on a 170-231 MHz wide-band image.\n[4] Mech: It uses multiple-lens-plane simulations with Monte Carlo generated cluster light cones modeled by truncated NFW halos, combined with semi-numerical and EOS source light cones, and measures lensed versus unlensed bubble size distributions via the Mean Free Path method.\n[5] Mech: It extends SMICA beyond second-order statistics by incorporating bispectrum information and introduces a binned multi-frequency bispectrum estimator that jointly infers multiple components directly from channel maps.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 2
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "astro-ph.GA",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_031",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of stat.ML.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: It decomposes calibration variance with a frequentist component analysis over 292 million trades and validates the structure with a Bayesian hierarchical model.\n[2] Mech: The paper uses a Gaussian process surrogate and acquisition functions derived from the joint posterior of GP gradients to sequentially select new evaluations that improve Sobol' index and DGSM estimation.\n[3] Mech: The paper builds a tensor from daily precipitation, maximum temperature, and minimum temperature data and uses a spatio-temporal principal component analysis to initialize CP decomposition while explicitly incorporating spatial and temporal structure.\n[4] Mech: The paper formulates a Laplacian-constrained GGM that jointly incorporates node signal data and text-derived metadata and solves the resulting optimization with a majorization-minimization algorithm using closed-form updates.\n[5] Mech: The paper formulates streaming inference as a forward-KL projection in predictive-distribution space and derives a fully recursive deterministic beam-search algorithm that keeps the renormalized top-S posterior-weighted regime paths with closed-form predictive updates.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 4
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "stat.ML",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_009",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of Natural Language Processing.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: The Indra Representation Hypothesis introduces a factorized multimodal latent space in which encoders decompose inputs into modality-agnostic semantic factors and modality-specific surface factors, trained with reconstruction, cross-modal agreement, and topology-preserving alignment regularization over latent units and their relations.\n[2] Mech: Model-B pre-trains a deep transformer architecture encoder with fully bidirectional self-attention mechanism using masked language modeling and next sentence prediction over inputs represented by summed token, segment, and position embeddings, then fine-tunes the same network with minimal task-specific heads.\n[3] Mech: XLM pretrains a single shared transformer architecture encoder over multilingual text using masked language modeling plus translation-aware objectives on parallel sentences, with shared subword vocabulary, shared parameters, and language embeddings to align token and sentence representations across languages.\n[4] Mech: Multilingual Model-B pretrains one shared transformer architecture encoder on concatenated multilingual corpora using a shared subword vocabulary plus masked language modeling and next-sentence prediction, with language-balanced sampling to encourage cross-lingual parameter sharing.\n[5] Mech: It trains a single shared multilingual encoder over monolingual corpora with a joint subword vocabulary, combining masked/denoising language modeling and cross-lingual reconstruction objectives to induce a common latent space across languages.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 1
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "Natural Language Processing",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_017",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of Machine Learning.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: It introduces a certify-and-repair preprocessing method that tests disparate impact by measuring how accurately the protected class can be inferred from non-protected features, then optimizes a transformed representation—via rank-preserving distributional repair for ordered attributes—to reduce that predictability while retaining task utility.\n[2] Mech: Fairness Through Awareness imposes a Lipschitz-style individual fairness constraint requiring that a randomized decision rule map nearby individuals under a task-specific similarity metric to similar outcome distributions while optimizing utility subject to that constraint.\n[3] Mech: A disparate-impact analysis framework evaluates fairness by comparing group-level selection rates and acceptance probabilities, then studies mitigation through constrained rules, threshold adjustment, and post hoc auditing rather than by changing the predictive model itself.\n[4] Mech: The method introduces equality of opportunity, a fairness constraint requiring equal true positive rates across protected groups conditional on the true label being positive, and analyzes satisfying it via group-specific thresholds on calibrated risk scores.\n[5] Mech: VGG uses a homogeneous deep convolutional architecture that stacks many small 3x3 convolutions, with occasional 1x1 convolutions and sparse pooling, followed by fully connected classification layers.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 5
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "Machine Learning",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_041",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of stat.CO.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: The paper implements mixture-of-experts distributional regression in an R package using TensorFlow-based stochastic first-order optimization with adaptive learning-rate schedules and robust estimation procedures across multiple response families.\n[2] Mech: The paper uses optically excited gold-silica Janus nanoparticles whose asymmetric photothermal heating generates self-thermophoretic propulsion, quantified by single-particle tracking.\n[3] Mech: It uses a Bayesian latent class joint model for primary and key secondary endpoints with risk-factor adjustment to generate individualized dynamic k-step-ahead predictions and flag conflicting or anomalous future observations.\n[4] Mech: The paper computes second-order reliability method estimates by finding the most probable path and numerically evaluating the associated infinite-dimensional fluctuation corrections, including operator traces and Carleman-Fredholm determinants, using scalable discretization-aware algorithms implemented with automatic differentiation in JAX.\n[5] Mech: The paper develops a composite-likelihood EM procedure that uses importance-sampling estimates, alongside a Monte Carlo EM baseline, to approximate maximum-likelihood inference without full high-dimensional integration.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 5
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "stat.CO",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_008",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of Computer Vision.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: It introduces a discriminatively trained deformable part-based model that scores detections with a coarse root filter plus higher-resolution part filters over gradient features, jointly optimizing appearance and part deformation under a latent max-margin training procedure with mixture components and hard negative mining.\n[2] Mech: R-convolutional architecture uses bottom-up category-agnostic region proposals, warps each proposed region to a fixed size, extracts deep convolutional architecture features from each region with a network pretrained for image classification, then applies class-specific linear classifiers and bounding-box regression, with region-to-pixel projection for segmentation.\n[3] Mech: SRCNN uses a shallow three-layer fully convolutional network applied to an interpolated low-resolution image to jointly perform patch feature extraction, nonlinear low-to-high feature mapping, and high-resolution image reconstruction under supervised pixel-wise loss.\n[4] Mech: The method uses Histograms of Oriented Gradients (HOG), computing dense local gradient orientation histograms over small cells, normalizing them within overlapping blocks, and classifying fixed-size sliding windows across position and scale with a linear margin-based classifier.\n[5] Mech: Selective Search generates object proposals by oversegmenting an image into small regions and hierarchically merging adjacent regions using hand-crafted similarity measures over color, texture, size, and fill, while diversifying across multiple similarity functions and initial segmentations.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 3
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "Computer Vision",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_035",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of q-bio.BM.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: The authors use Q-learning agents in repeated two-person Prisoner's Dilemma games and compare cooperative dynamics across three information perception scenarios, including asymmetric information.\n[2] Mech: It combines a generative procedure for synthetic functional landscapes with a graph neural network that explicitly represents domain connectivity and then uses transfer learning to adapt to biological datasets.\n[3] Mech: FLOWR.root is an SE(3)-equivariant flow-matching foundation model jointly trained for structure-aware 3D ligand generation, confidence-aware affinity prediction, conditional sampling, and parameter-efficient LoRA domain adaptation on protein-ligand data of mixed fidelity.\n[4] Mech: VCWorld builds a white-box biological world model by combining structured biological knowledge with the iterative reasoning of large language models to simulate perturbation-driven signaling cascades step by step and generate mechanistic hypotheses.\n[5] Mech: It builds an OWL ontology in Protege, augments it with SWRL rules for rule-based inference, and evaluates reasoning using SPARQL queries over six sample patient scenarios.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 3
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "q-bio.BM",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_005",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of Computer Security.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: It performs a forensic statistical audit of the KDD Cup 99 dataset by quantifying duplicate and near-duplicate records, class imbalance, feature and class distributions, and train-test composition mismatches at record and attack-category levels.\n[2] Mech: It proposes a staged benchmark-generation framework that treats dataset creation as an engineering process with explicit requirements, environment modeling, benign behavior synthesis, attack injection, traffic capture, provenance-preserving labeling, and validation to ensure realism, coverage, reproducibility, and traceable ground truth.\n[3] Mech: It applies supervised statistical learning to network traffic features and evaluates multiple classifiers using train/test protocols that explicitly separate known attacks from temporally or semantically novel attack classes to measure out-of-distribution detection.\n[4] Mech: A statistical anomaly detection method uses counting Bloom filters to compactly sketch packet or flow feature frequencies over successive time windows and applies statistical deviation tests to these compressed distributions to flag abnormal traffic patterns.\n[5] Mech: A theoretical-and-empirical analysis of multilayer nonlinear networks trained with standard gradient descent examines loss-surface geometry, overparameterization, random initialization, and signal propagation by varying depth, width, and parameter scaling.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 5
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "Computer Security",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_026",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of physics.pop-ph.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: The method separates neutron transport geometry from nuclear reaction processes and uses a neutron balance threshold condition with average path length, scattering distance, and leakage/absorption arguments to derive the critical radius without solving the diffusion equation.\n[2] Mech: It models consciousness-relevant physical implementations as effective causal graphs over a finite integration window τ and applies standard black hole causal structure to test whether a single strongly connected component can extend across the horizon.\n[3] Mech: It uses a Schwinger-Keldysh full-counting-statistics formulation of Krylov position to derive an effective emergent phase-space action for operator growth in the presence of environmental coupling.\n[4] Mech: The authors factorize the generalized Dirac oscillator into supersymmetric partner Schrödinger-like equations to obtain real spatial eigenvalues and then reconstruct relativistic energies through deformed Magueijo-Smolin and Amelino-Camelia DSR energy maps.\n[5] Mech: It reconstructs Fermi's path by analyzing his early interests in the absolute entropy constant, his engagement with shortcomings of Sommerfeld's quantization for identical particles, and his extension of Pauli's Exclusion Principle to non-interacting particle systems.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 5
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "physics.pop-ph",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_039",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of math.GN.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: It proposes PLANCK, a physics-inspired deep reinforcement learning solver built on hypergraph neural networks that directly models arbitrary high-order interactions and exploits gauge symmetry during training and inference.\n[2] Mech: It defines several aura-specific compactness and connectedness notions, constructs subspace and product aura topologies, and proves implication, preservation, and equivalence theorems under conditions such as transitivity and aura separation axioms.\n[3] Mech: The paper builds a terahertz time-domain spectroscopy setup integrated with a Bluefors dilution refrigerator and a 7 T split-coil magnet, then measures terahertz waveforms from a GaAs single quantum well between 0 and 6 T at 145 mK.\n[4] Mech: It formulates fixed point theorems under the perturbed metric space framework for F-perturbed mappings, proves them analytically, tests necessity through a counterexample, and then uses the theorem to derive existence of a boundary value problem solution.\n[5] Mech: The paper applies Bayesian optimization over five TFT pulse-operation parameters using normalized degree of separation as the objective, then validates the resulting settings on 4-bit and 6-bit temporal encoding and image-sequence reconstruction, with SHAP used for parameter-importance analysis.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 4
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "math.GN",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_014",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of Robotics.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: Learning from Demonstration is formulated as recording demonstration trajectories, encoding task-relevant state and action variables, and fitting a policy that maps observed states to motor commands so the robot can autonomously reproduce the demonstrated behavior.\n[2] Mech: PTAM uses a two-thread monocular SLAM architecture in which one thread tracks camera pose by projecting mapped features and minimizing reprojection error on each frame, while a parallel thread selects keyframes, triangulates new points, and runs local bundle adjustment to refine a sparse map.\n[3] Mech: MonoSLAM uses a single extended Kalman filter to recursively estimate a joint state over camera pose, motion, and sparse feature landmarks, with explicit motion dynamics, inverse-depth landmark initialization, and active uncertainty-guided feature search and update.\n[4] Mech: FAB-MAP represents each place as a bag of quantized visual words from local invariant features and performs Bayesian place inference with a generative model over binary word detections using a Chow-Liu tree to capture word co-occurrence dependencies and explicit false-positive/false-negative observation noise.\n[5] Mech: DTAM alternates dense direct camera tracking by photometric image alignment against a reconstructed scene with variational per-pixel depth-map estimation for keyframes using multi-view photoconsistency cost volumes regularized by spatial smoothness, accelerated on the GPU.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 1
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "Robotics",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_029",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of cond-mat.quant-gas.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: It introduces a preconditioned iPEPS optimization scheme that uses an efficient approximation to the metric tensor based on its leading term to rescale gradients and accelerate convergence.\n[2] Mech: It probes the dynamics of non-local observables, especially magnetization fluctuations and a semilocal string observable, and compares Rydberg-array experiments with numerical simulations and a simplified classical stochastic model.\n[3] Mech: It introduces a variational framework that decomposes Bloch bands into generalized Landau levels and applies it, together with first-principles-derived moire Hamiltonians, Hartree-Fock band renormalization, exact-diagonalization-style spectral diagnostics, entanglement spectra, and interpolation to conventional Landau levels.\n[4] Mech: It uses large-scale quantum Monte Carlo simulations to map the model’s phase diagram under tunable long-range tunneling and repulsive hole-hole interactions.\n[5] Mech: It solves the time-dependent Schrödinger equation in the vector-potential gauge by expanding the state in instantaneous eigenstates of the electric-field-dependent Bloch Hamiltonian and analyzing distinct early-, intermediate-, and long-time regimes.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 5
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "cond-mat.quant-gas",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_023",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of Computer Architecture.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: It uses a systematic empirical workload characterization methodology that implements representative kernels and applications in CUDA and analyzes their behavior under the GPU execution model, including thread grouping, shared memory use, memory access regularity, branch divergence, latency hiding, and host-device transfer costs.\n[2] Mech: Brook for GPUs introduces a stream programming system in which programmers write kernels over stream elements while a compiler and runtime map streams to textures and kernels to fragment programs, managing execution through the graphics pipeline.\n[3] Mech: FLUSH+RELOAD repeatedly flushes a chosen shared last-level-cache line with a cross-core invalidating instruction and then reloads the same shared address while timing the access, so fast reloads reveal that the victim accessed that exact cache line in the interim.\n[4] Mech: CUDA is a GPU programming system that exposes a hierarchy of kernels, threads, thread blocks, grids, and distinct memory spaces so programmers can write data-parallel code whose blocks are dynamically scheduled across multiprocessors and whose cooperating threads use fast shared memory with local synchronization.\n[5] Mech: Fermi is a many-core CUDA architecture that scales streaming multiprocessors while adding coherent hardware-managed caches, configurable on-chip local memory, improved warp scheduling, stronger atomics and concurrency, ECC memory, and much higher double-precision capability.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 3
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "Computer Architecture",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_003",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of Computer Security.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: The method builds a process-specific self model from fixed-length contiguous sequences of system calls observed during normal runs and flags execution as anomalous when newly seen sequences are absent from that learned reference set.\n[2] Mech: It introduces a host-based anomaly-detection method that builds adaptive statistical profiles from operating-system audit records for users or system components, updates those summaries over time, and flags thresholded deviations across metrics such as logins, command use, resource consumption, and access frequency.\n[3] Mech: Bro is a real-time network monitoring architecture that reconstructs application- and transport-level protocol semantics from packet streams, maintains per-connection state, emits high-level events, and applies a separate scriptable policy layer to detect suspicious behavior as sessions unfold.\n[4] Mech: A systematic intrusion-detection framework decomposes the task into selecting audit data sources, analyzing events, modeling behavior, and generating alarms, while separating detectors into misuse-based signature matching and anomaly-based deviation-from-normal profiling.\n[5] Mech: DREBIN performs lightweight static analysis of Android application packages to extract sparse, interpretable manifest- and code-derived features and applies a linear classifier that scores apps by weighted feature presence for efficient, explainable malware detection.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 5
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "Computer Security",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_038",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of math.GR.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: The paper develops inverse scattering for these nonzero step-like boundary conditions, formulates the solution as a Riemann-Hilbert problem, and applies nonlinear steepest descent to extract asymptotics in distinct space-time regions.\n[2] Mech: It proves structural results by analyzing spherical conjugacy classes and growth in abelian-by-cyclic semidirect products, then contrasts these with an explicit one-sided Følner sequence construction in BS(1,2).\n[3] Mech: It uses formal-language and group-theoretic arguments to prove non-EDT0Lness for the infinite cyclic group's word problem and to derive invariance under changing generators and passing to finitely generated subgroups.\n[4] Mech: It derives sufficient geometric conditions by comparing corresponding sections or projections of the nested pair and by analyzing support cones or point-source shadow boundaries with apexes on the boundary of K.\n[5] Mech: It derives similarity variables and an analytical local self-similar solution by reducing general strictly hyperbolic dynamics near shock onset to Burgers-like behavior.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 2
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "math.GR",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "source": "science_supplement",
+      "domain": "science",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_013",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of Robotics.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: An end-to-end deep visuomotor imitation policy combines a convolutional network over raw images with fully connected layers that fuse proprioceptive state and predict motor torques or control commands, with the visual front end often pretrained on auxiliary perception objectives before joint fine-tuning on demonstrations.\n[2] Mech: It learns a stable nonlinear dynamical system by fitting a Gaussian mixture model to joint state-velocity data and using Gaussian-mixture regression to blend locally affine linear dynamics whose parameters are constrained through optimization to guarantee global asymptotic convergence to the target equilibrium.\n[3] Mech: A constructive grasp-synthesis optimization searches over contact placements and associated wrench constraints using geometric wrench-space structure and algebraic form-closure conditions to jointly enforce feasibility and maximize grasp-quality criteria without exhaustive contact enumeration.\n[4] Mech: DAgger iteratively runs a mixture of the current policy and the expert, queries the expert on learner-visited states, aggregates all collected state-action pairs across rounds, and reduces policy learning to a no-regret online learning problem over the growing dataset.\n[5] Mech: One-Shot Imitation Learning uses meta-imitation learning to train a task-conditioned policy that encodes one demonstration with temporal visual/state encoders and correspondence-style attention mechanism, then maps current observations plus the inferred task embedding to actions with optional one-step gradient-based adaptation.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 3
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "Robotics",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  },
+  {
+    "instance_id": "C-09_intruder_basic_000",
+    "task_type": "C-09_intruder_basic",
+    "prompt": "Below are 5 genomes from the subfield of Deep Learning.\n4 belong to the SAME research lineage. 1 is an INTRUDER.\nAnswer ALL parts.\n\n[1] Mech: Denoising Diffusion Probabilistic Models define a fixed Gaussian forward Markov chain that gradually corrupts data and train a timestep-conditioned neural network to parameterize the reverse chain by predicting the added noise under a simplified variational objective.\n[2] Mech: Network In Network replaces simple linear convolutional filters with per-location micro multilayer perceptrons implemented by stacked 1×1 convolutions and nonlinearities, and uses global average pooling instead of large fully connected classifier layers.\n[3] Mech: Noise-conditional score-based generative modeling learns a neural network to estimate the score (gradient of log density) of Gaussian-perturbed data at multiple noise scales and generates samples by annealed Langevin dynamics that progressively denoise random initialization from coarse to fine scales.\n[4] Mech: Diffusion probabilistic modeling defines a fixed forward Markov chain that gradually adds small Gaussian noise to data until it reaches a simple tractable distribution, then learns a parameterized reverse Markov chain with shared parameters by optimizing a variational log-likelihood bound to invert each noising step.\n[5] Mech: It introduces score-based generative modeling through stochastic differential equations, learning a time-conditioned score function over a continuous forward noising process and generating data by simulating the corresponding reverse-time SDE or its probability-flow ODE, with predictor-corrector refinement.\n\nSelect the intruder genome number.\n\n--- Dynamics Label Definitions ---\nMutation: Direct inheritance with local modification of the driver gene.\nAdaptive Radiation: The inherited mechanism is applied to a shifted problem niche.\nHybridization: The driver gene combines elements from 2+ distinct lineages.\nSpeciation: A new lineage-founding mechanism replaces the predecessor's approach.\nNiche Competition: Papers target the same niche without inheriting the driver gene.\n\nKey distinction — Mutation requires that the successor's mechanism is clearly derived from (extends/refines) the predecessor's mechanism. If mechanisms are fundamentally different approaches even for a related problem, classify as Speciation.\nHybridization vs Speciation: if the successor's mechanism combines recognizable elements from the predecessor with ideas from another lineage, use Hybridization. Speciation means the mechanism shares no ancestry with the predecessor.\nSpeciation vs Niche Competition: Speciation means the successor IS in the same lineage but replaced the mechanism. Niche Competition means no lineage relationship — independent work targeting the same niche.\n\nAnswer with exactly one line:\nIntruder = [1|2|3|4|5]",
+    "choices": {},
+    "gold_answer": {
+      "intruder": 2
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "subfield": "Deep Learning",
+      "capability": "Lineage Verification",
+      "original_task_type": "L1-5_intruder_only",
+      "display_title": "Basic Intruder Detection"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "evidence_integrity"
+  }
+]

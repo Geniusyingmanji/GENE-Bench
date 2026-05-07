@@ -1,0 +1,1290 @@
+[
+  {
+    "instance_id": "C-04_mech_lim_match_0001",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"It extends a BiLSTM-CRF sequence tagger with hard parameter sharing across related tagging tasks and a jointly optimized semi-supervised auxiliary objective on unlabeled sequences so that shared lower layers learn general token representations while task-specific output layers handle each label space.\"\n  M2: \"XLM pretrains a single shared transformer architecture encoder over multilingual text using masked language modeling plus translation-aware objectives on parallel sentences, with shared subword vocabulary, shared parameters, and language embeddings to align token and sentence representations across languages.\"\n  M3: \"A shared multilingual encoder is jointly finetuned on multiple supervised tasks with mostly shared parameters and task-specific output heads, using multitask adaptation to induce language-agnostic task abstractions during downstream training.\"\n  M4: \"A neural end-to-end NER architecture composes each token from word embeddings plus character-level representations, contextualizes the sequence with a bidirectional recurrent encoder, and often decodes jointly with a sequence-level label model to enforce valid tag transitions.\"\n  M5: \"It trains a single shared multilingual encoder over monolingual corpora with a joint subword vocabulary, combining masked/denoising language modeling and cross-lingual reconstruction objectives to induce a common latent space across languages.\"\n\nLimitations (shuffled):\n  L1: \"The approach depends on the availability of suitably related auxiliary tasks and uses fixed hard sharing of lower layers, which may cause negative transfer or limit flexibility when task relatedness varies.\"\n  L2: \"The approach depends on carefully balancing heterogeneous supervised tasks during finetuning, and the description leaves unclear how robust performance is to task selection and weighting choices.\"\n  L3: \"Although it reduces manual feature design, the approach still depends on supervised labeled NER data and does not fully resolve domain shift when entity distributions and surface forms differ strongly across corpora.\"\n  L4: \"Its alignment quality depends on shared subword structure and careful balancing of vocabulary, model capacity, and language sampling, which can limit robustness for typologically distant or low-overlap languages.\"\n  L5: \"The approach depends on the availability and quality of parallel text for its strongest alignment objectives, which limits gains for language pairs with little or no bitext.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L1",
+        "M2": "L5",
+        "M3": "L2",
+        "M4": "L3",
+        "M5": "L4"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 4,
+        "similarity_min": 0.3575,
+        "similarity_avg": 0.3704,
+        "similarity_max": 0.3907
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0002",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"Constitutional AI trains an assistant with a written constitution by having the model self-critique and revise its answers under those rules for supervised finetuning, then generate constitution-based preference comparisons to train a preference model and optimize the assistant with reinforcement learning.\"\n  M2: \"Self-Instruct is a self-bootstrapping instruction-tuning pipeline in which a pretrained language model, prompted with a small seed set of tasks, generates new instructions plus optional inputs and outputs, then heuristic filtering, deduplication, and validation select synthetic examples for fine-tuning the same model.\"\n  M3: \"FLEX is a forward-learning continual evolution framework that stores a persistent history of agent-environment interactions, converts accumulated experience and self-generated trajectories into reusable training targets, and incrementally updates the policy with stabilization mechanisms to prevent drift under nonstationary long-horizon learning.\"\n  M4: \"A large autoregressive transformer architecture decoder with causal masked self-attention mechanism is trained on massive web text using next-token prediction, and downstream tasks are performed by formatting inputs and desired outputs as a single text prompt for conditional generation without parameter updates.\"\n  M5: \"Instruction tuning finetunes a large pretrained sequence-to-sequence model on a diverse mixture of heterogeneous NLP datasets reformatted into a unified text-to-text instruction/output format so the model learns to map natural-language instructions directly to task behavior.\"\n\nLimitations (shuffled):\n  L1: \"The method's behavior is only as good as the hand-specified constitution, and the paper leaves open how complete, unbiased, and robust those rules are across diverse harmful or ambiguous cases.\"\n  L2: \"The approach depends on access to a broad, manually curated collection of supervised instruction-formatted tasks, leaving open how well it scales to truly novel capabilities or domains not represented in the tuning mixture.\"\n  L3: \"Because FLEX depends on deriving effective learning targets from an ever-growing nonstationary experience buffer, its performance is likely sensitive to memory quality and target-construction design, which remain unresolved in the description.\"\n  L4: \"The approach relies entirely on zero-shot prompting without task-specific fine-tuning or calibrated output heads, so performance remains inconsistent and often below supervised systems on many benchmarks.\"\n  L5: \"Because the synthetic corpus is produced by the same base model being trained, the generated tasks and answers can inherit that model's errors, biases, and limited diversity despite heuristic filtering.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L1",
+        "M2": "L5",
+        "M3": "L3",
+        "M4": "L4",
+        "M5": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 4,
+        "similarity_min": 0.304,
+        "similarity_avg": 0.3174,
+        "similarity_max": 0.34
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0003",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"An efficient multi-modal distribution alignment distillation framework trains the student to match the teacher across multiple representational views—such as output probability distributions, intermediate hidden states, and modality-informed semantic signals—using selective layer-wise alignment, lightweight projections, and divergence-based regularization to reduce full matching cost.\"\n  M2: \"ALOHA is an optimization framework that attaches auxiliary losses to intermediate representations or partial predictions and jointly selects or weights them based on their gradient-level alignment with the main objective so they help rather than interfere with primary-task optimization.\"\n  M3: \"It introduces a cache-timing attack that repeatedly measures access latency to chosen memory locations to detect cache hits and evictions caused by victim secret-dependent table lookups, then statistically maps those cache traces to key-dependent intermediate values.\"\n  M4: \"KD-Model-B distills a large Model-B-style bidirectional transformer architecture teacher into a smaller student model for network traffic classification using tokenized flow or packet-feature sequences, combining hard label loss with soft teacher-output supervision and likely intermediate representation or attention mechanism alignment.\"\n  M5: \"FedMamba uses local modality-aware encoders to map partially observed multimodal client data into a shared latent space, then performs robust federated optimization with consistency regularization and corrupted-update-resistant aggregation so clients with different modality subsets can jointly train an intrusion detector.\"\n\nLimitations (shuffled):\n  L1: \"The framework depends on designing candidate auxiliary objectives and estimating their useful interaction with the primary loss, so its effectiveness can vary when the auxiliary losses are poorly chosen or hard to coordinate.\"\n  L2: \"The method appears to depend on successful latent-space alignment and consistency assumptions across highly heterogeneous clients, which may break down when modality overlap is minimal or client semantics are strongly mismatched.\"\n  L3: \"The method depends on access to auxiliary multi-modal semantic cues and carefully chosen alignment points, leaving unclear how well it works when such signals are unavailable or mismatched to the teacher's internal representations.\"\n  L4: \"The attack depends on the adversary being able to run code on the same machine and repeatedly probe shared-cache behavior, so it is less applicable when such co-residency or repeated measurements are unavailable.\"\n  L5: \"The approach depends on a strong pretrained or separately trained teacher and appears to use Model-B-style sequence encoding and distillation losses whose exact alignment design and robustness across diverse IoT traffic distributions remain unclear.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L3",
+        "M2": "L1",
+        "M3": "L4",
+        "M4": "L5",
+        "M5": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 4,
+        "similarity_min": 0.3588,
+        "similarity_avg": 0.3678,
+        "similarity_max": 0.3785
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0004",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"Randomized smoothing converts any base classifier into a smoothed classifier that predicts the most likely class under isotropic Gaussian input noise, and certifies an ℓ2 robustness radius by Monte Carlo estimation of class probabilities with confidence bounds mapped through Gaussian concentration.\"\n  M2: \"Fast Gradient Sign Method (FGSM): linearize the loss around the input, compute the gradient of the loss with respect to the input, take its elementwise sign, and add a small epsilon-sized perturbation in that direction to generate an approximate worst-case example under an L-infinity constraint, including for adversarial training.\"\n  M3: \"NEUZZ trains branch-level neural surrogate models on execution traces from seed inputs and mutations to smooth the discrete input-to-branch relationship, then uses gradients of these learned functions to perturb input bytes toward flipping unsatisfied predicates within a hybrid fuzzing loop.\"\n  M4: \"A timing side-channel attack statistically correlates many observed execution times of modular exponentiation and related arithmetic with hypotheses about secret-dependent intermediate operations caused by branches, loop lengths, carries, and reduction behavior.\"\n  M5: \"DeepFool iteratively linearizes the classifier around the current input and, in the binary or multiclass case, computes the smallest norm-bounded step to the nearest locally affine decision boundary, repeating until the label changes.\"\n\nLimitations (shuffled):\n  L1: \"The attack depends on obtaining many timing samples and on implementation-specific data-dependent latency in arithmetic routines, so its effectiveness is reduced by low-resolution timing, high noise, or constant-time code.\"\n  L2: \"The method provides certificates only for ℓ2 perturbations and often must abstain or use many noisy samples when class probability gaps are small, making certification computationally expensive and sometimes conservative.\"\n  L3: \"The proposed attack and training procedure are based on a single first-order linearization and primarily target L-infinity-bounded perturbations, so they do not fully address stronger iterative attacks or broader threat models.\"\n  L4: \"Because its guidance depends on surrogate models learned from observed traces and decomposed per branch, NEUZZ can misguide exploration when the learned approximations are inaccurate or fail to capture complex global interactions among input bytes and control flow.\"\n  L5: \"Because the method relies on local first-order linearization and available gradients, its perturbation estimates can degrade for highly nonlinear regions and it is not directly applicable to non-differentiable models.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L2",
+        "M2": "L3",
+        "M3": "L4",
+        "M4": "L1",
+        "M5": "L5"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 4,
+        "similarity_min": 0.3374,
+        "similarity_avg": 0.3439,
+        "similarity_max": 0.3628
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0005",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"The Kepler GK110 architecture redesigns the streaming multiprocessor and memory subsystem by increasing warp residency, instruction issue width, register capacity, double-precision and atomic throughput, concurrent kernel execution, and cache/shared-memory flexibility to raise delivered performance per watt and programmability.\"\n  M2: \"The Volta V100 architecture introduces Tensor Cores inside each SM to execute mixed-precision matrix fused multiply-add operations at very high throughput, alongside a redesigned SM, cache/memory hierarchy, and high-bandwidth HBM2 memory system to keep those units fed efficiently.\"\n  M3: \"Fermi is a many-core CUDA architecture that scales streaming multiprocessors while adding coherent hardware-managed caches, configurable on-chip local memory, improved warp scheduling, stronger atomics and concurrency, ECC memory, and much higher double-precision capability.\"\n  M4: \"An Ampere A100 GPU architecture combines third-generation Tensor Cores, expanded reduced-precision formats, structured sparsity support, higher-bandwidth HBM and revised cache/interconnect design, and hardware Multi-Instance GPU partitioning to raise throughput and shared-device efficiency.\"\n  M5: \"Brook for GPUs introduces a stream programming system in which programmers write kernels over stream elements while a compiler and runtime map streams to textures and kernels to fragment programs, managing execution through the graphics pipeline.\"\n\nLimitations (shuffled):\n  L1: \"Because the work is primarily a hardware characterization, it does not fully quantify how broadly real applications can exploit the new low-precision modes, structured sparsity constraints, and MIG partitioning without software or model changes.\"\n  L2: \"The largest gains depend on workloads that can exploit reduced-precision matrix operations and sufficient software support, so applications dominated by non-matrix code or strict full-precision execution benefit less from the new hardware.\"\n  L3: \"The paper emphasizes architectural capability and relative gains over the prior generation but leaves unresolved how performance and efficiency vary across specific application classes and under what workloads the added hardware resources are underutilized.\"\n  L4: \"Despite broadening applicability, the architecture still fundamentally inherits SIMT execution behavior, so performance remains sensitive to thread divergence and irregular access patterns rather than eliminating those costs.\"\n  L5: \"The model is constrained by then-current graphics hardware, supporting mainly gather-style access and only limited reduction-like patterns, so many computations still fit awkwardly or require workarounds.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L3",
+        "M2": "L2",
+        "M3": "L4",
+        "M4": "L1",
+        "M5": "L5"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 4,
+        "similarity_min": 0.3453,
+        "similarity_avg": 0.3674,
+        "similarity_max": 0.3895
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "system",
+        "G2": "system",
+        "G3": "system",
+        "G4": "system",
+        "G5": "system"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0006",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"Fairness-constrained classification augments empirical risk minimization with explicit optimization constraints based on statistical dependence between predictions, labels, and protected attributes, using tractable surrogate forms so standard classifier training can directly enforce group fairness criteria.\"\n  M2: \"The method replaces empirical risk minimization with a distributionally robust optimization objective that minimizes worst-case group loss over divergence-bounded reweightings of the empirical distribution, using high-loss examples as a proxy for latent underserved subgroups.\"\n  M3: \"It uses an adversarial representation-learning framework with an encoder, a target-label predictor, and a sensitive-attribute adversary, training the encoder to maximize target performance while minimizing the adversary’s ability to recover protected information from the latent code.\"\n  M4: \"The method introduces equality of opportunity, a fairness constraint requiring equal true positive rates across protected groups conditional on the true label being positive, and analyzes satisfying it via group-specific thresholds on calibrated risk scores.\"\n  M5: \"Parametric UMAP replaces pointwise optimization of embedding coordinates with a neural encoder trained end-to-end on the UMAP fuzzy simplicial set objective so that embedding-space pairwise similarities match input-space neighbor affinities, optionally with a learned decoder for inverse mapping.\"\n\nLimitations (shuffled):\n  L1: \"Because the method depends on a learned neural mapping and graph construction, it introduces extra model-training complexity and only provides approximate inverse reconstruction rather than the direct non-parametric embedding quality of standard UMAP.\"\n  L2: \"The framework relies on surrogate, often approximately convex formulations of fairness criteria, so the enforced constraints may only imperfectly match the intended fairness definitions and can depend on the chosen classifier family.\"\n  L3: \"Because the approach infers latent groups only through elevated loss and a chosen divergence radius, it may misidentify which examples correspond to persistent disadvantaged subpopulations and depends on robustness hyperparameters that are not directly tied to true group structure.\"\n  L4: \"The framework is tailored to settings where fairness is primarily about access for truly qualified positives, so it does not by itself address harms arising from unequal false positive rates unless the stronger equalized-odds variant is imposed.\"\n  L5: \"The method relies on the chosen adversary and fairness objective to define what protected information is removed, so any sensitive structure not captured by that adversarial game may remain in the learned representation.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L2",
+        "M2": "L3",
+        "M3": "L5",
+        "M4": "L4",
+        "M5": "L1"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 4,
+        "similarity_min": 0.3242,
+        "similarity_avg": 0.3375,
+        "similarity_max": 0.351
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0007",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"R-convolutional architecture uses bottom-up category-agnostic region proposals, warps each proposed region to a fixed size, extracts deep convolutional architecture features from each region with a network pretrained for image classification, then applies class-specific linear classifiers and bounding-box regression, with region-to-pixel projection for segmentation.\"\n  M2: \"Fast R-convolutional architecture computes a single convolutional feature map for the whole image, uses RoI pooling to extract fixed-length features for each region proposal, and jointly trains classification and bounding-box regression with one end-to-end multi-task network.\"\n  M3: \"Faster R-convolutional architecture uses a Region Proposal Network attached to shared convolutional feature maps to slide over the image features and jointly predict objectness scores and bounding-box offsets for multi-scale, multi-aspect-ratio anchor boxes, whose proposals are then fed to a Fast R-convolutional architecture detection head.\"\n  M4: \"It introduces a discriminatively trained deformable part-based model that scores detections with a coarse root filter plus higher-resolution part filters over gradient features, jointly optimizing appearance and part deformation under a latent max-margin training procedure with mixture components and hard negative mining.\"\n  M5: \"Selective Search generates object proposals by oversegmenting an image into small regions and hierarchically merging adjacent regions using hand-crafted similarity measures over color, texture, size, and fill, while diversifying across multiple similarity functions and initial segmentations.\"\n\nLimitations (shuffled):\n  L1: \"The method depends on latent-variable optimization from only bounding-box supervision, making training non-convex and sensitive to local optima in inferred part layouts and component assignments.\"\n  L2: \"The method requires a nontrivial alternating or approximate joint training procedure to coordinate the RPN and detector, rather than a simple fully unified optimization scheme.\"\n  L3: \"The method depends on manually designed low-level similarity cues and multiple segmentation/grouping configurations, which increases complexity and can still miss objects when these heuristics fail to align with true object boundaries.\"\n  L4: \"Fast R-convolutional architecture still depends on an external region proposal method, so proposal generation remains a separate computational bottleneck outside the learned detector.\"\n  L5: \"The method relies on an external hand-engineered selective search proposal stage and independently runs the convolutional architecture on each region, making the pipeline slow, multi-stage, and not end-to-end trainable.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L5",
+        "M2": "L4",
+        "M3": "L2",
+        "M4": "L1",
+        "M5": "L3"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 4,
+        "similarity_min": 0.371,
+        "similarity_avg": 0.4002,
+        "similarity_max": 0.4642
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0008",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"TrustVisor is a thin hypervisor-based architecture that uses hardware virtualization to isolate small security-sensitive modules in measured execution environments, reuses a one-time secure setup instead of repeated late launches, and provides software-based attestation bound to the module's measured state.\"\n  M2: \"Flicker is a hardware-assisted execution architecture that invokes small application-specific security modules in short-lived late-launch sessions, temporarily suspending the normal OS/VMM, measuring the module, restricting memory exposure, and using attestation plus sealed storage to verify and persist trusted state across invocations.\"\n  M3: \"The architecture combines a small set of new processor instructions for enclave creation, entry, exit, measurement, and attestation with a minimal security monitor that manages protected compartments and enforces hardware-backed resource ownership outside the main software stack.\"\n  M4: \"Gramine-TDX adapts a library OS to run inside a TDX-style confidential VM, keeping only a minimal kernel-like runtime and sensitive services inside the protected boundary while exposing a narrow host interface for untrusted external handling of non-sensitive functionality, system calls, memory interactions, and attestation plumbing.\"\n  M5: \"Terra is a virtual machine monitor-based trusted computing architecture that partitions one host into isolated open and closed VMs, binds each guest to launch-time cryptographic measurements, and extends attestation and sealed storage so trust and secrets are managed per guest rather than per machine.\"\n\nLimitations (shuffled):\n  L1: \"The design requires applications to be refactored into compact security-sensitive modules with narrow interfaces and depends on a specialized minimal security layer beneath the commodity OS, limiting transparency and ease of adoption for unmodified applications.\"\n  L2: \"Because Flicker relies on short-lived isolated sessions that suspend the normal software stack, applications must be refactored into self-contained security modules and may incur practical overhead and interface constraints across repeated invocations.\"\n  L3: \"The design still relies on the virtual machine monitor and trusted I/O paths as critical trusted components, so compromise or incompleteness in these mechanisms can undermine the per-guest guarantees.\"\n  L4: \"The design depends on processor ISA extensions and a dedicated security monitor, limiting deployability on existing commodity systems and leaving security contingent on the correctness of this new hardware-software interface.\"\n  L5: \"The design still depends on carefully mediated interactions with an untrusted host for externalized services and Linux compatibility, leaving residual complexity and potential performance or semantic gaps at the host interface.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L1",
+        "M2": "L2",
+        "M3": "L4",
+        "M4": "L5",
+        "M5": "L3"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 4,
+        "similarity_min": 0.3615,
+        "similarity_avg": 0.4063,
+        "similarity_max": 0.4773
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "system",
+        "G2": "system",
+        "G3": "system",
+        "G4": "system",
+        "G5": "system"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0009",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"Implicit Behavioral Cloning learns a temporally conditioned policy with an implicit sampling- or energy-based behavior-matching objective so the policy directly maps observation history to a multi-modal action distribution without explicitly inferring intermediate latent plans.\"\n  M2: \"The method learns a hierarchical latent-plan model from play data by inferring a discrete latent variable from an initial observation and a future goal state, then training a goal-conditioned low-level imitation policy to reproduce the intervening actions over variable horizons conditioned on the current state and inferred plan.\"\n  M3: \"The method converts human demonstration trajectories into an explicit dense reward-shaping signal that is used during reinforcement learning to guide exploration toward intermediate states and action sequences consistent with expert behavior, instead of relying solely on supervised state-action matching.\"\n  M4: \"Dispersive MeanFlow Policy Optimization performs a one-step or near-one-step policy update using a mean-field aggregation of trajectory-level action tendencies and a dispersive regularizer that preserves action-mode diversity while improving the policy.\"\n  M5: \"DAgger iteratively runs a mixture of the current policy and the expert, queries the expert on learner-visited states, aggregates all collected state-action pairs across rounds, and reduces policy learning to a no-regret online learning problem over the growing dataset.\"\n\nLimitations (shuffled):\n  L1: \"The method requires repeated expert action queries on states encountered during iterative rollouts, making it dependent on an available and affordable expert during training.\"\n  L2: \"Because the latent plans are learned only from offline play segments without explicit task supervision, the discovered discrete modes are not guaranteed to align with human-interpretable subgoals or to cover rare task-critical behaviors absent from the play distribution.\"\n  L3: \"By avoiding explicit plan variables, the method sacrifices interpretable intermediate plans and leaves high-level intent unobserved and unsupervised within the policy.\"\n  L4: \"The approach depends on designing or learning a shaping reward from demonstrations that faithfully reflects successful human trajectories, so mismatched or low-quality demonstrations can bias policy optimization toward suboptimal behavior.\"\n  L5: \"Because the method compresses improvement into a one-step surrogate based on aggregated trajectory statistics, it may lose fine-grained sequential credit assignment and can be sensitive when the mean-flow estimate poorly represents highly nonstationary or sharply multimodal behaviors.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L3",
+        "M2": "L2",
+        "M3": "L4",
+        "M4": "L5",
+        "M5": "L1"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 4,
+        "similarity_min": 0.3303,
+        "similarity_avg": 0.3381,
+        "similarity_max": 0.3465
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0010",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"Spectre is a transient-execution attack method that mistrains branch prediction or branch target prediction so the CPU speculatively executes a wrong-path disclosure gadget, accesses secret data, and encodes it into cache state that is later decoded via timing.\"\n  M2: \"Meltdown performs a faulting load from kernel-mapped memory in user mode, lets transient out-of-order instructions use the fetched secret to touch a cache-line-indexed probe array, then recovers from the exception and decodes the secret via cache timing.\"\n  M3: \"FLUSH+RELOAD repeatedly flushes a chosen shared last-level-cache line with a cross-core invalidating instruction and then reloads the same shared address while timing the access, so fast reloads reveal that the victim accessed that exact cache line in the interim.\"\n  M4: \"ThinK prunes the key cache online by using the current decoding query to estimate which past keys will meaningfully affect the attention mechanism score distribution, then retaining only a compact high-utility subset through a lightweight eviction policy compatible with standard attention mechanism pipelines.\"\n  M5: \"DTC-SpMM restructures unstructured sparse operands into fine-grained compact tiles and schedules them onto tensor core matrix instructions through sparse reordering, workload decomposition, and pipelined on-chip accumulation to reduce padding, divergence, and control overhead.\"\n\nLimitations (shuffled):\n  L1: \"The attack depends on attacker and victim sharing physical pages such as shared libraries or deduplicated memory, so it does not directly apply when no shared cache lines are available.\"\n  L2: \"Because ThinK's pruning decisions are driven by the current query under a low-overhead approximation, it may discard keys whose importance is not immediately apparent but becomes relevant for later queries.\"\n  L3: \"Because the approach depends on preprocessing, tiling, and mapping sparse patterns into tensor-core-friendly fragments, its benefit is likely sensitive to sparsity structure and may incur nontrivial metadata and transformation overhead on poorly packable matrices.\"\n  L4: \"The paper mainly demonstrates two representative Spectre variants using suitable victim gadgets and cache timing, leaving broad, complete, and practical mitigations against all speculation-based gadgets unresolved.\"\n  L5: \"The attack depends on processors that both transiently forward data from faulting privileged loads and expose a usable cache-timing channel, so it does not universally affect all architectures or microarchitectural designs.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L4",
+        "M2": "L5",
+        "M3": "L1",
+        "M4": "L2",
+        "M5": "L3"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "cs",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 4,
+        "similarity_min": 0.2854,
+        "similarity_avg": 0.315,
+        "similarity_max": 0.3449
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0018",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"The paper builds MLE-bench, an open-source offline evaluation system that runs agents in isolated Docker environments on 75 curated Kaggle-style competitions with data access, code execution, local validation, CSV submission generation, and private-leaderboard-referenced scoring under controlled compute and time budgets.\"\n  M2: \"The framework trains an LLM agent with exploration-enriched fine-tuning on diverse expert trajectories, step-wise PPO updates from expert-sampled states instead of full online rollouts, and an ML-specific reward module that converts heterogeneous feedback into unified scaled rewards.\"\n  M3: \"AIDE treats ML engineering as tree search in code space, where an LLM applies draft, debug, and improve operators to solution nodes, evaluates candidates statelessly, and uses concise summaries to pass forward relevant context.\"\n  M4: \"The paper combines massively parallel polysome profiling of transfected IVT mRNA libraries with a convolutional neural network called Optimus 5-Prime that maps 5' UTR sequence to mean ribosome load or full polysome occupancy profiles, supported by in silico mutagenesis for interpretation and design.\"\n  M5: \"The paper couples feature extraction from natural 5' UTRs and Ribo-seq/RNA-seq data, random-forest translation-efficiency prediction, genetic-algorithm sequence evolution, and recombinase-mediated single-copy genomic integration screening of reporter libraries in landing-pad cell lines.\"\n\nLimitations (shuffled):\n  L1: \"Because MLE-bench is restricted to a fixed set of offline Kaggle-derived competitions and leaderboard metrics, it may not fully capture broader real-world ML engineering settings, online interaction, or non-Kaggle success criteria.\"\n  L2: \"AIDE still depends on LLM-generated code quality and search heuristics, which may limit efficiency, reliability, and generalization on harder or more open-ended engineering tasks.\"\n  L3: \"The study is limited by dependence on model-based TE predictions and reporter-based landing-pad assays, which may not fully capture endogenous transcript regulation or generalize to all genes, cell types, and therapeutic settings.\"\n  L4: \"Because the platform is based on transfected IVT mRNAs and learned sequence-function relationships in a controlled assay, its predictions may not fully capture translation behavior shaped by native cellular context, transcript features outside the 5' UTR, or broader regulatory biology.\"\n  L5: \"The paper still relies on expert trajectories and handcrafted ML-specific reward design, which may constrain scalability and transfer to settings with different feedback structures.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L1",
+        "M2": "L5",
+        "M3": "L2",
+        "M4": "L4",
+        "M5": "L3"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "life_science",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 2,
+        "same_contribution_type": 2,
+        "similarity_min": 0.243,
+        "similarity_avg": 0.2514,
+        "similarity_max": 0.2594
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "system",
+        "G2": "method",
+        "G3": "method",
+        "G4": "system",
+        "G5": "system"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0019",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"The system builds MSAs, extracts sequence/profile/covariation features, uses a deep residual dilated convolutional network to predict inter-residue distance distributions and torsion angles, converts these into a differentiable protein-specific potential, and optimizes structures with L-BFGS.\"\n  M2: \"The work runs the AlphaFold pipeline over the human proteome using MSA construction, PDB template search, an ensemble of deep neural network structure predictors, ranking by mean pLDDT, and final constrained relaxation with computed pLDDT and pTM confidence scores.\"\n  M3: \"RoseTTAFold uses a unified three-track neural network that jointly updates 1D sequence features, 2D distance-orientation representations, and 3D coordinates through attention mechanism-based information exchange and outputs atomic structures end-to-end.\"\n  M4: \"An end-to-end deep learning architecture jointly embeds MSA and pairwise residue features with Evoformer blocks, then iteratively generates and refines 3D coordinates using a structure module based on Invariant Point attention mechanism, trained with FAPE and auxiliary losses plus self-distillation on unlabelled sequences.\"\n  M5: \"The system performs end-to-end CAD by preprocessing CT scans, segmenting pancreas and tumor with a 3D convolutional architecture, and classifying the segmented volume using an ensemble of five independent 3D CNNs whose votes and positive likelihood ratios determine malignancy confidence.\"\n\nLimitations (shuffled):\n  L1: \"The method still relies on cropped or merged predictions for large proteins and does not fully eliminate accuracy and scaling challenges for very large or difficult targets.\"\n  L2: \"The paper still depends on supervised segmentation training with multi-institutional labeled data and its evidence is limited to retrospective CT-based evaluation rather than prospective clinical deployment.\"\n  L3: \"The paper is limited by dependence on prediction rather than experimental validation and by uneven confidence across proteins or regions, especially where sequence information or structural constraints are weak.\"\n  L4: \"Its performance still depends on the availability and quality of evolutionary information and it does not fully solve protein dynamics, alternative conformations, or complex multimeric and context-dependent structures in this paper.\"\n  L5: \"The method still depends heavily on high-quality multiple sequence alignments and a hand-designed optimization pipeline rather than learning coordinates fully end-to-end.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L5",
+        "M2": "L3",
+        "M3": "L1",
+        "M4": "L4",
+        "M5": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "life_science",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 3,
+        "same_contribution_type": 2,
+        "similarity_min": 0.2552,
+        "similarity_avg": 0.3069,
+        "similarity_max": 0.3495
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "system",
+        "G2": "system",
+        "G3": "method",
+        "G4": "method",
+        "G5": "system"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0020",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"The paper extracts 457 ITH-related radiomic features from multisequence MRI, fuses them with similarity network fusion and unsupervised clustering to define three RITH phenotypes, and validates and interprets these phenotypes with pathology, RNA-seq, metabolomics, and single-cell RNA-seq.\"\n  M2: \"Stabl injects artificial noise features using MX knockoffs or random permutations, runs repeated subsampling with sparse learners such as Lasso, Elastic Net, SGL, or AL, computes feature selection frequencies, and sets a data-driven threshold by minimizing a surrogate false discovery proportion before training the final model on retained features.\"\n  M3: \"MILTON trains phenotype-specific balanced ensemble XGBoost classifiers on biomarker features, identifies likely undiagnosed or misclassified cases among controls, augments case cohorts with these predictions, and then reruns rare-variant collapsing, ExWAS, and GWAS analyses.\"\n  M4: \"The method extracts tile embeddings from pretrained digital pathology foundation models and applies attention mechanism-based multiple instance learning with weakly supervised multi-task regression to infer 30 TME signature scores, which are then used with clustering and supervised models for stratification and outcome prediction.\"\n  M5: \"DeepSTARR uses a multitask convolutional neural network adapted from Basset to map one-hot encoded DNA sequences to enhancer activity scores, then applies DeepSHAP/DeepExplainer and TF-MoDISco plus in silico perturbation to recover motif importance, flanking context, and inter-motif distance rules.\"\n\nLimitations (shuffled):\n  L1: \"The framework still depends on the quality of the injected artificial features and the chosen sparse base learner, so reliability may degrade when knockoff or permutation noise poorly matches the data structure or when model assumptions are violated.\"\n  L2: \"The framework depends on available biomarker coverage and model-derived pseudo-labels, so errors in prediction or cohort-specific biomarker patterns could propagate into augmented genetic association results.\"\n  L3: \"The study remains primarily retrospective and associational, so the biological mechanisms and treatment implications of the RITH phenotypes are not prospectively or experimentally confirmed in clinical intervention settings.\"\n  L4: \"The paper remains limited by indirect inference from morphology rather than direct molecular measurement and by dependence on retrospective multi-cohort validation in NSCLC rather than broad prospective validation across cancers and clinical workflows.\"\n  L5: \"Because the approach is trained and validated in specific assay and cell-type contexts, its learned regulatory rules and predictive performance may not fully generalize across broader biological conditions or capture mechanisms outside sequence-encoded enhancer logic.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L3",
+        "M2": "L1",
+        "M3": "L2",
+        "M4": "L4",
+        "M5": "L5"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "life_science",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 2,
+        "same_contribution_type": 4,
+        "similarity_min": 0.2347,
+        "similarity_avg": 0.2796,
+        "similarity_max": 0.3218
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0021",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"The authors analyze the classical motion of an open string coupled to a constant electric field and map it via the double-copy prescription to a closed string propagating in the corresponding double-copied spacetime background, then compare the resulting dynamics and pathologies.\"\n  M2: \"It constructs a symmetry-representation-based real-space Hamiltonian that treats the electric field as a vector in near and far fields, can deform between tight-binding and long-range photonic limits, and independently tunes symmetry-resolved mode energies at high-symmetry Brillouin-zone points.\"\n  M3: \"It analyzes the infinite-permeability limit of the Laplace boundary-value problem to show that the exterior solution is fixed entirely by the body's outer boundary geometry, regardless of interior details.\"\n  M4: \"It analyzes the generalized magnetic field \\(\\vec{\\mathcal{B}} = \\vec{B} + \\nabla\\times((c/\\omega_{pe})^2\\mu_0\\vec{j})\\) and proves in 3D that this field is Lie-dragged by an evolution velocity even when ordinary magnetic field lines reconnect.\"\n  M5: \"The paper develops a time-domain Method of Auxiliary Sources coupled with a first-order Standard Impedance Boundary Condition to model scattering through surface fields only, avoiding computation of internal fields.\"\n\nLimitations (shuffled):\n  L1: \"The approach is restricted to two-dimensional geometries and to conductivity-frequency-permittivity regimes where a first-order SIBC is accurate, so it may fail for low-conductivity, strongly penetrable, or fully three-dimensional problems.\"\n  L2: \"The main limitation is that the result is exact only in the ideal infinite-permeability limit, with finite-permeability support provided mainly by numerical approximation rather than broad experimental validation or sharp error bounds.\"\n  L3: \"The study is restricted to a case-study setting with an abelian constant electric field and does not yet provide a fully systematic or general framework for classical double copy of arbitrary string motions or backgrounds.\"\n  L4: \"The paper is limited by its idealized assumption that electron inertia is the only non-ideal effect, leaving realistic competition with resistivity and other dissipative processes largely outside the formal treatment.\"\n  L5: \"The work appears primarily theoretical and abstract-level, leaving open how broadly and robustly the framework performs under experimental imperfections, material losses, and full-wave validation in concrete devices.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L3",
+        "M2": "L5",
+        "M3": "L2",
+        "M4": "L4",
+        "M5": "L1"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "physics",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 3,
+        "similarity_min": 0.2799,
+        "similarity_avg": 0.3053,
+        "similarity_max": 0.3186
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "theory",
+        "G2": "theory",
+        "G3": "theory",
+        "G4": "theory",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0022",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"FermiNet uses a deep neural network that maps electron coordinates and spins to an antisymmetric, permutation-equivariant wavefunction by replacing Slater determinant orbitals with learned multi-electron neural orbitals and training the Ansatz with variational Monte Carlo using natural-gradient-style optimization.\"\n  M2: \"The paper extends FermiNet to solids by building a complex antisymmetric periodic ansatz with periodic distance features and Bloch-phase factors, then trains it with variational Monte Carlo using KFAC and finite-size corrections including twist averaging.\"\n  M3: \"It builds a periodic FermiNet-style neural wave function and replaces the usual Slater-determinant antisymmetrization with an antisymmetrized geminal power parameterization whose neural outputs define pairing functions, then optimizes the ansatz with variational Monte Carlo using KFAC.\"\n  M4: \"BETE-NET represents crystals as atomistic graphs with atomic and distance features, optionally injects site-projected phonon density of states as domain knowledge, and trains a bootstrapped ensemble of tempered equivariant graph neural networks to exploit double descent for better generalization.\"\n  M5: \"The paper introduces a supervised two-stage machine learning pipeline in which an ensemble classifier using static structural and dynamical features first detects double-well candidates and an ensemble gradient-boosting regressor then predicts quantum splitting for those candidates, with iterative retraining to improve coverage.\"\n\nLimitations (shuffled):\n  L1: \"The approach still requires expensive variational Monte Carlo training and evaluation, which can limit scalability and practical use on larger systems.\"\n  L2: \"The framework depends on labeled training data from model-glass simulations and feature representations tied to inherent-structure pairs, which may limit direct transfer to other materials or unseen regimes without retraining.\"\n  L3: \"The method still inherits the high computational cost and scaling challenges of variational Monte Carlo neural-wavefunction training for large or more complex solid systems.\"\n  L4: \"The paper remains limited by the computational cost and optimization complexity of variational Monte Carlo neural ansätze and is demonstrated primarily on the unitary Fermi gas rather than broadly across many fermionic systems.\"\n  L5: \"The approach still depends on scarce high-fidelity supervision and optional site-projected PhDOS inputs, which may limit applicability when such physics-informed features or labels are unavailable.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L1",
+        "M2": "L3",
+        "M3": "L4",
+        "M4": "L5",
+        "M5": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "physics",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 2,
+        "same_contribution_type": 4,
+        "similarity_min": 0.2521,
+        "similarity_avg": 0.329,
+        "similarity_max": 0.4271
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0023",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"DeepTCNet uses a VGGNet-style deep convolutional backbone with multitask learning and auxiliary physics-informed inputs such as TC fullness to jointly predict intensity metrics and multiple wind radii from preprocessed IR images.\"\n  M2: \"MTCIE uses a dual-branch encoder with CNNs, Vision Transformers, and CBAM/self-attention mechanism to extract modality-specific features, fuses them with a convolutional feature fusion module, and predicts Gaussian mean and standard deviation trained by negative log-likelihood.\"\n  M3: \"The method builds a 3-D convolutional architecture without pooling or dropout, fuses IR/WV/PMW channels with 3-D convolutions, applies CBAM channel and spatial attention mechanism sequentially, and uses fully connected layers for end-to-end regression after normalization, center cropping, and rotation augmentation.\"\n  M4: \"DeepMicroNet uses an AlexNet-inspired convolutional neural network with convolution, max-pooling, batch normalization, Leaky ReLU, and fully connected layers to map one- or two-channel microwave images to a softmax distribution over discrete MSW classes, trained with cross-entropy against uncertainty-aware target distributions and augmented by translations and rotations.\"\n  M5: \"The PMW-IE algorithm uses basin-specific stepwise multiple linear regression to fuse selected inner-core 85-GHz ice-scattering and passive microwave rain-rate metrics, with predictor and core-radius choices optimized for correlation and low collinearity.\"\n\nLimitations (shuffled):\n  L1: \"The paper remains limited by dependence on available labeled satellite intensity data and by a task-specific architecture whose generalization beyond the studied cyclone imagery setup is not established.\"\n  L2: \"The method is limited by its reliance on statistical linear relationships calibrated for specific basins and sensors, which may restrict generalization across regions, platforms, and storm structures.\"\n  L3: \"The paper remains constrained by the assumptions of its constructed dataset and Gaussian output formulation, which may not fully capture real-world uncertainty and distributional complexity.\"\n  L4: \"The approach still depends on the quality and availability of handcrafted auxiliary physical inputs and is constrained by the representativeness of historical IR-based training data.\"\n  L5: \"The approach depends on labeled passive microwave imagery and discretized wind classes, which may limit generalization, calibration, and precision outside the training distribution or beyond the available sensor configurations.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L4",
+        "M2": "L3",
+        "M3": "L1",
+        "M4": "L5",
+        "M5": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "earth_science",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 4,
+        "similarity_min": 0.3529,
+        "similarity_avg": 0.3726,
+        "similarity_max": 0.3846
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0024",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"The paper calibrates multivariate area-volume scaling laws against observed glacier volumes using area, elevation range, and continentality, separates models by glacier type and size, optimizes parameters by minimizing absolute volume error, and propagates uncertainty with cross-validation and Monte Carlo analysis.\"\n  M2: \"The method applies direct volume-area scaling to fully inventoried regions and, for incomplete regions, statistically upscales glacier area distributions by size class to known regional glacierized area while explicitly adding the largest glaciers from external sources and correcting resulting volume bias with Monte Carlo split-sample tests.\"\n  M3: \"It applies a community intercomparison pipeline that collects and quality-controls four observation-method datasets, homogenizes them across units and coverage, separates long-term trends from temporal anomalies, combines regional series with weighted averaging and expert confidence, and aggregates them into global annual estimates with uncertainty quantification.\"\n  M4: \"The paper extends JULES with subgrid glaciated and unglaciated elevation-band tiles and computes glacier mass balance using a physically based energy-balance snowpack scheme forced by bias-corrected high-resolution climate projections and regionally calibrated against in situ mass-balance profiles.\"\n  M5: \"It harmonizes multiple state-of-the-art gridded ocean products with enhanced quality control, improved bias correction, explicit uncertainty comparison, and multi-indicator computation against a 1981-2010 baseline.\"\n\nLimitations (shuffled):\n  L1: \"The approach still depends on the validity of empirical volume-area scaling and on the completeness and accuracy of regional glacier area totals and external large-glacier information.\"\n  L2: \"The method remains an empirical scaling approach whose accuracy is constrained by the representativeness and coverage of observed-volume calibration data and by inventory-level assumptions in the Randolph Glacier Inventory.\"\n  L3: \"The study remains limited by dependence on high-end scenario forcing, regional parameter calibration from sparse in situ observations, and uncertainty in bias-corrected climate inputs and glacier process parameterizations.\"\n  L4: \"Its results remain limited by uneven regional observational coverage, dependence on expert judgment in method weighting and confidence assessment, and residual uncertainty from sparse or biased input data.\"\n  L5: \"The paper remains constrained by the observational coverage, product-dependent assumptions, and residual uncertainty of existing ocean reanalyses and gridded datasets, especially for gap filling and historical reconstruction.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L2",
+        "M2": "L1",
+        "M3": "L4",
+        "M4": "L3",
+        "M5": "L5"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "earth_science",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 3,
+        "same_contribution_type": 2,
+        "similarity_min": 0.266,
+        "similarity_avg": 0.3099,
+        "similarity_max": 0.342
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "method",
+        "G3": "analysis",
+        "G4": "method",
+        "G5": "analysis"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0025",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"It introduces the K-norm mechanism, which samples noise according to the Minkowski norm induced by the query polytope, and a recursive variant that decomposes non-isotropic polytopes via covariance eigenspaces to apply the mechanism adaptively in lower-dimensional subspaces.\"\n  M2: \"It defines f-differential privacy using convex hypothesis-testing trade-off functions, instantiates Gaussian differential privacy when the trade-off comes from normal distributions, and derives exact algebraic rules for composition, amplification, group privacy, and conversion to (ε,δ)-DP via convex duality.\"\n  M3: \"The paper analyzes three private release procedures—sampling from a smoothed histogram, sampling from a histogram with Laplace-perturbed counts, and the exponential mechanism with utility based on distances between empirical distributions or density estimators—using convergence-rate bounds and small ball probability arguments.\"\n  M4: \"The paper introduces objective perturbation, which adds calibrated noise directly to a strongly convex regularized ERM objective before optimization, alongside output perturbation and random-feature approximations for kernels plus a privacy-preserving parameter tuning procedure.\"\n  M5: \"It derives sufficient geometric conditions by comparing corresponding sections or projections of the nested pair and by analyzing support cones or point-source shadow boundaries with apexes on the boundary of K.\"\n\nLimitations (shuffled):\n  L1: \"The paper relies on sophisticated convex-geometric assumptions and machinery, and its guarantees are only nearly tight or require recursive decomposition for arbitrary non-isotropic query sets rather than giving a uniformly simple exact characterization.\"\n  L2: \"The paper is primarily asymptotic and theoretical, offering limited practical guidance or empirical validation for finite-sample performance and for broader classes of private mechanisms beyond the three studied.\"\n  L3: \"The approach relies on strong convexity and smooth loss conditions and handles nonlinear kernels only approximately through random feature mappings.\"\n  L4: \"The results are specialized to nested convex-body pairs under particular geometric relations and do not provide a general characterization framework for arbitrary convex bodies or broader non-nested settings.\"\n  L5: \"The paper's main limitation is that its framework is primarily analytical and may be less immediately practical or intuitive for practitioners accustomed to simple scalar privacy parameters despite offering richer guarantees.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L1",
+        "M2": "L5",
+        "M3": "L2",
+        "M4": "L3",
+        "M5": "L4"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "mathematics",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 3,
+        "same_contribution_type": 3,
+        "similarity_min": 0.2484,
+        "similarity_avg": 0.2954,
+        "similarity_max": 0.3599
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "theory",
+        "G2": "theory",
+        "G3": "theory",
+        "G4": "method",
+        "G5": "theory"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0026",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"It derives similarity variables and an analytical local self-similar solution by reducing general strictly hyperbolic dynamics near shock onset to Burgers-like behavior.\"\n  M2: \"It combines variational analysis via optimizers of an interpolation Hardy-Gagliardo-Nirenberg inequality, Pohozaev identity arguments, and a compactness method to derive ground states, nonexistence results, global/blow-up criteria, and minimal-mass blow-up characterization.\"\n  M3: \"It proves structural results by analyzing spherical conjugacy classes and growth in abelian-by-cyclic semidirect products, then contrasts these with an explicit one-sided Følner sequence construction in BS(1,2).\"\n  M4: \"It defines a little mu-function as a degeneration of the generalized mu-function and derives it via q-Borel summation of a divergent solution to the Ramanujan difference equation, then develops symmetry, connection, contiguous, and Wronskian formulas for this new object.\"\n  M5: \"It defines this new operator class through measure-induced matrix entries and derives boundedness criteria by analyzing the interaction between the measure and the underlying weighted sequence norms.\"\n\nLimitations (shuffled):\n  L1: \"The results are restricted to the energy-subcritical setting and rely on structural variational identities, leaving more general regimes or broader classes of nonlinearities untreated.\"\n  L2: \"The results are restricted to first-order strictly hyperbolic systems in one spatial dimension and focus on local behavior near shock formation rather than broader classes of PDEs or post-shock evolution.\"\n  L3: \"The results are restricted to the abelian-by-cyclic setting and a specific BS(1,2) example, so they do not resolve the behavior of conjugacy ratios for broader classes of non-virtually-abelian groups or arbitrary generating/Følner sequences.\"\n  L4: \"The work appears primarily theoretical and specialized to a particular degenerate q-difference setting, with no indication of broader computational validation, applications, or extension beyond this class of equations.\"\n  L5: \"The work appears limited to boundedness questions for operators induced by positive finite Borel measures on (0,1) and does not indicate broader treatment of other operator properties or more general measures and spaces.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L2",
+        "M2": "L1",
+        "M3": "L3",
+        "M4": "L4",
+        "M5": "L5"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "mathematics",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 4,
+        "similarity_min": 0.3372,
+        "similarity_avg": 0.3668,
+        "similarity_max": 0.4023
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "theory",
+        "G2": "theory",
+        "G3": "theory",
+        "G4": "theory",
+        "G5": "theory"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0027",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"Using Gaia DR3 astrometry, the authors compare HV 11417's proper motion and inferred transverse motion to the SMC and to nearby massive and evolved stellar populations to assess membership and runaway status.\"\n  M2: \"It constructs a unified Combined CMB baseline from Planck, ACT DR6, and SPT-3G and compares that reference against compiled 2019-2026 measurements from weak lensing, cluster counts, galaxy-galaxy lensing, and redshift-space distortions while examining likely survey systematics.\"\n  M3: \"It constructs period-luminosity diagrams from stars with parallax errors below 20 percent and well-determined periods, then compares the resulting sequences with the standard Mira relation and the Whitelock evolutionary track.\"\n  M4: \"It systematically recomputes and compares DB white dwarf analyses under different He I profile assumptions, including frequency sampling, Doppler broadening, line dissolution, neutral broadening, 3D hydrodynamical corrections, and semi-analytical versus simulation-based Stark-broadened profiles.\"\n  M5: \"The authors use time-series photometry followed by spectroscopy to track changes in WOH G64's optical behavior and reinterpret the system as a massive symbiotic binary undergoing a state transition.\"\n\nLimitations (shuffled):\n  L1: \"The paper is a theoretical and comparative modeling study, so its conclusions are limited by the adopted atmosphere-model assumptions and by validation being tied primarily to existing SDSS DR17 observations rather than independent experimental benchmarks.\"\n  L2: \"The paper cannot decisively distinguish whether the transition was caused by partial pseudo-atmosphere ejection during a common-envelope phase or by recovery from a decades-long eruption.\"\n  L3: \"As a review-level synthesis, the paper cannot by itself resolve whether the discrepant probe behavior is caused by survey-specific systematics or genuine physics beyond LambdaCDM.\"\n  L4: \"The kinematic evidence supports a past dynamical disruption but does not by itself confirm that HV 11417 is a genuine Thorne-Zytkow Object.\"\n  L5: \"The study is limited by a relatively selective nearby sample and cannot decisively determine whether the sequence transition is caused by a pulsation-mode change or by altered stellar structure.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L4",
+        "M2": "L3",
+        "M3": "L5",
+        "M4": "L1",
+        "M5": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "astronomy",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 3,
+        "same_contribution_type": 4,
+        "similarity_min": 0.2457,
+        "similarity_avg": 0.3037,
+        "similarity_max": 0.345
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "analysis",
+        "G3": "analysis",
+        "G4": "analysis",
+        "G5": "analysis"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0028",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"It proposes a broadband SETI strategy that interprets existing wide-area radio and optical astronomical surveys, plus the lack of detected solar-system probes, as indirect tests of nearby intentionally communicative alien civilizations.\"\n  M2: \"The authors compare acceleration profiles for 17 early-type galaxies, previously derived via Jeans modeling of globular cluster systems, against both the standard galaxy RAR and the cluster-specific acceleration relation.\"\n  M3: \"The authors examine ACS/WFC bias frames from different anneal periods and compare read-noise behavior in science arrays, physical pre-scan regions, early columns, and columns containing unstable hot pixels for each amplifier.\"\n  M4: \"It uses multiple-lens-plane simulations with Monte Carlo generated cluster light cones modeled by truncated NFW halos, combined with semi-numerical and EOS source light cones, and measures lensed versus unlensed bubble size distributions via the Mean Free Path method.\"\n  M5: \"It takes CompOSE tabulated equations of state with a first-order hadron-quark transition, smooths them via a percolation construction into two second- or third-order transitions, and compares merger simulations across binaries matched in single-star mass, radius, and tidal deformability.\"\n\nLimitations (shuffled):\n  L1: \"The paper is limited by relying on speculative assumptions about alien intentions and communication strategies rather than presenting a new dedicated observational campaign or direct detection method.\"\n  L2: \"The conclusions are limited by reliance on phenomenologically modified tabulated equations of state and simulation-based comparisons rather than a fully microphysical derivation or direct observational validation.\"\n  L3: \"The study is limited by its small sample of 17 early-type galaxies and by reliance on previously modeled globular-cluster-based acceleration profiles rather than new direct measurements across broader galaxy types.\"\n  L4: \"The study is limited by its reliance on simulated deflector populations and specific halo/profile and source-model assumptions rather than direct observational validation or a fully general treatment of all foreground structures.\"\n  L5: \"The study is observational and instrument-specific, offering no new predictive model for the row-dependent noise mechanism and limited generality beyond ACS/WFC bias-frame behavior.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L1",
+        "M2": "L3",
+        "M3": "L5",
+        "M4": "L4",
+        "M5": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "astronomy",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 2,
+        "same_contribution_type": 4,
+        "similarity_min": 0.2932,
+        "similarity_avg": 0.3253,
+        "similarity_max": 0.3738
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "analysis",
+        "G3": "analysis",
+        "G4": "analysis",
+        "G5": "analysis"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0029",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"It defines several aura-specific compactness and connectedness notions, constructs subspace and product aura topologies, and proves implication, preservation, and equivalence theorems under conditions such as transitivity and aura separation axioms.\"\n  M2: \"The paper builds a terahertz time-domain spectroscopy setup integrated with a Bluefors dilution refrigerator and a 7 T split-coil magnet, then measures terahertz waveforms from a GaAs single quantum well between 0 and 6 T at 145 mK.\"\n  M3: \"It introduces pyzentropy, an open-source Python package that computes total thermodynamic entropy by recursively decomposing contributions from high-probability configurations in a first-principles framework.\"\n  M4: \"It proposes PLANCK, a physics-inspired deep reinforcement learning solver built on hypergraph neural networks that directly models arbitrary high-order interactions and exploits gauge symmetry during training and inference.\"\n  M5: \"The paper applies Bayesian optimization over five TFT pulse-operation parameters using normalized degree of separation as the objective, then validates the resulting settings on 4-bit and 6-bit temporal encoding and image-sequence reconstruction, with SHAP used for parameter-importance analysis.\"\n\nLimitations (shuffled):\n  L1: \"The demonstration is limited to a single sample system and mainly validates instrument capability rather than providing broad material comparisons or a detailed explanation of the mass enhancement.\"\n  L2: \"The study is demonstrated mainly on a single case material and depends on identifying key high-probability configurations, which may limit robustness or transferability to more complex systems.\"\n  L3: \"The study is demonstrated on a single TFT material/device platform and relatively constrained encoding tasks, so generalization to other reservoirs, larger-scale datasets, and broader operating regimes is not yet established.\"\n  L4: \"The strongest results depend on transitivity or additional aura separation assumptions, and the paper mainly provides structural theory and counterexamples rather than broader applications or complete equivalence among the new compactness notions.\"\n  L5: \"The evidence is primarily empirical on tested synthetic benchmarks and does not establish theoretical guarantees, full optimality certification, or robustness across all possible p-spin instance families.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L4",
+        "M2": "L1",
+        "M3": "L2",
+        "M4": "L5",
+        "M5": "L3"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "chemistry",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 0,
+        "similarity_min": 0.2198,
+        "similarity_avg": 0.2255,
+        "similarity_max": 0.229
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "theory",
+        "G2": "system",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0030",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"The paper synthesizes Cu(OH)F and electrochemically reduces it to fluorine-modified Cu, then combines flow-cell CO2RR experiments, spectroscopy, kinetics, and DFT to show that surface fluorine enhances water activation and CO adsorption, accelerating hydrogen-assisted C–C coupling of CHO intermediates.\"\n  M2: \"It uses a universal host-guest strategy in which metal acetylacetonate precursors are encapsulated in ZIF-8, then high-temperature pyrolysis converts the host into nitrogen-doped carbon that anchors isolated metal atoms as M-Nx sites.\"\n  M3: \"The authors combine in situ multiscale microscopy and spectroscopy on Pt(111) under controlled NO2/O2 atmospheres with DFT, molecular dynamics, and machine-learning force-field simulations to build and validate an atomic model of the oxide phase.\"\n  M4: \"It combines NiCo2O4 nanoparticle synthesis and catalytic testing with in situ AP-XPS, in situ IR, isotope labeling, and periodic DFT slab calculations to map active cations, lattice oxygen participation, vacancies, intermediates, and reaction energetics.\"\n  M5: \"The core method uses freeze-thaw synthesized PVA hydrogels loaded with optimized NaOH and then dry-annealed at 100°C to stabilize strong Na+–PVA coordination domains while preserving OH− hydration interactions after reswelling.\"\n\nLimitations (shuffled):\n  L1: \"The study is limited by catalyst-specific mechanistic evidence derived mainly from model calculations and operando-correlative measurements, leaving long-term stability, generality across reactor conditions, and direct proof of every proposed intermediate unresolved.\"\n  L2: \"The paper is limited by its emphasis on one benchmark reaction and one standout metal system, leaving the practical breadth, long-term durability, and full universality of the strategy across metals and operating conditions only partially validated.\"\n  L3: \"The paper is limited by its focus on one PVA–NaOH chemistry under controlled hydration conditions, leaving long-term environmental stability, broader material generality, and practical deployment durability insufficiently resolved.\"\n  L4: \"The study is limited by its focus on a specific Pt(111) single-crystal surface and gas environment, leaving the generality of the phase and its direct catalytic performance under broader practical conditions only indirectly established.\"\n  L5: \"The main limitation is that the mechanistic conclusions are derived from model spectroscopy and DFT on a specific spinel system, which may not fully capture catalyst complexity or guarantee transferability across operating conditions and related oxides.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L1",
+        "M2": "L2",
+        "M3": "L4",
+        "M4": "L5",
+        "M5": "L3"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "materials",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 3,
+        "same_contribution_type": 2,
+        "similarity_min": 0.2689,
+        "similarity_avg": 0.3041,
+        "similarity_max": 0.3553
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "analysis",
+        "G4": "analysis",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0031",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"The authors use an artificial market simulation that injects price-plummeting shocks into either the leveraged ETF market or the futures market and compares liquidity metrics with and without arbitrage trading.\"\n  M2: \"It synthesizes prior empirical results into seven stylized facts and evaluates cryptocurrency returns, cross-sectional factors, jumps, and blockchain-based information through the lens of standard asset-pricing analysis.\"\n  M3: \"Using Japanese survey data, the authors compare pre-pandemic and post-pandemic attitudes toward redistribution and analyze how these attitudes vary with institutional trust and income level.\"\n  M4: \"The authors extend a prior agent-based artificial financial market model by adding additional agents, split into additional fundamental agents and additional technical agents, each following a simple one-parameter strategy, and then vary their population to measure earnings effects.\"\n  M5: \"It identifies Normal, High, and Extreme market regimes using an EMD-based Hilbert–Huang Transform with instantaneous energy, profiles them via Holo–Hilbert Spectral Analysis, and models discretized return transitions within each regime using variable-length Markov chains estimated by context trees.\"\n\nLimitations (shuffled):\n  L1: \"Its conclusions are constrained by data quality problems, the rapidly changing market structure, and uncertainty about future regulation and the broader crypto environment.\"\n  L2: \"The study relies on discretized daily index returns and a specific unsupervised regime-partitioning pipeline, which may miss finer intraday structure, cross-asset interactions, and sensitivity to modeling choices.\"\n  L3: \"The study is limited by its reliance on Japanese attitudinal data, which may not identify causal mechanisms cleanly or generalize to other countries and institutional settings.\"\n  L4: \"The study relies on a simplified simulated market with very simple one-parameter strategies and no real-market validation, which limits how strongly the results generalize to actual investors.\"\n  L5: \"Because the study relies on simulated artificial markets focused on a specific leveraged ETF–futures setting, its conclusions may not fully generalize to real-world market microstructure or other asset classes.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L5",
+        "M2": "L1",
+        "M3": "L3",
+        "M4": "L4",
+        "M5": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "economics",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 1,
+        "same_contribution_type": 4,
+        "similarity_min": 0.2595,
+        "similarity_avg": 0.2907,
+        "similarity_max": 0.3159
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "analysis",
+        "G3": "analysis",
+        "G4": "analysis",
+        "G5": "analysis"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0032",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"It proposes a two-timescale dual-agent deep reinforcement learning scheme that jointly optimizes long-timescale AIRS deployment and short-timescale offloading ratios plus AIRS phase shifts under dynamic jammed channels.\"\n  M2: \"It proposes BeamCKMDiff, a diffusion mechanism-transformer architecture-based generative framework whose noise predictor uses adaptive layer normalization to inject continuous beam embeddings as global control parameters during CKM generation.\"\n  M3: \"The paper formulates driving as a potential-game GT-MPC problem and seeks Nash equilibria via potential-function optimization or best-response dynamics, using Newton and Newton–Kantorovich iterations distributed across sampling times for real-time computation.\"\n  M4: \"It uses a foreground-aware masked autoencoder to emphasize salient foreground regions for compact transmission and a semi-supervised autoencoder to reconstruct and refine semantic latents using complementary information before fine-tuning a pre-trained classifier.\"\n  M5: \"The paper learns the unknown Hamiltonian structure from data using a Gaussian Process distributed port-Hamiltonian model and integrates its posterior uncertainty into boundary control by interconnection with an energy-based robustness analysis.\"\n\nLimitations (shuffled):\n  L1: \"The paper appears to validate the approach mainly through simulation and does not establish real-world deployment performance or robustness under practical measurement and environment mismatch.\"\n  L2: \"The validation appears limited to numerical experiments in a specific driving scenario and does not establish broad real-world robustness, scalability, or guarantees under more complex traffic settings.\"\n  L3: \"The work appears limited to simulation-based image foreground classification with dependence on pre-trained models, leaving generalization to other tasks, channels, and real-world deployments unclear.\"\n  L4: \"The approach is demonstrated only on a simulated shallow water system and provides boundedness guarantees rather than stronger performance or stability guarantees for broad real-world settings.\"\n  L5: \"The work appears limited to simulation-based evaluation with assumed channel and jammer models, leaving real-world robustness, training cost, and deployment practicality insufficiently validated.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L5",
+        "M2": "L1",
+        "M3": "L2",
+        "M4": "L3",
+        "M5": "L4"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "energy",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 3,
+        "same_contribution_type": 4,
+        "similarity_min": 0.2864,
+        "similarity_avg": 0.3227,
+        "similarity_max": 0.3546
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0033",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"The paper implements mixture-of-experts distributional regression in an R package using TensorFlow-based stochastic first-order optimization with adaptive learning-rate schedules and robust estimation procedures across multiple response families.\"\n  M2: \"The paper uses optically excited gold-silica Janus nanoparticles whose asymmetric photothermal heating generates self-thermophoretic propulsion, quantified by single-particle tracking.\"\n  M3: \"It uses a probabilistic analysis of evidentiary value to formally contrast profiling evidence with case-specific evidence and assess what each can rationally support.\"\n  M4: \"It proposes a simulation-based imputation procedure that combines Markov chain transition modeling with random-walk principles to fill in unobserved fish positions over time.\"\n  M5: \"The paper computes second-order reliability method estimates by finding the most probable path and numerically evaluating the associated infinite-dimensional fluctuation corrections, including operator traces and Carleman-Fredholm determinants, using scalable discretization-aware algorithms implemented with automatic differentiation in JAX.\"\n\nLimitations (shuffled):\n  L1: \"Because the paper is primarily conceptual and probabilistic rather than empirical, it does not test its claims on real legal cases or model the full complexity of courtroom fact patterns.\"\n  L2: \"The work appears focused on implementation and empirical robustness rather than providing new theoretical guarantees or broad evidence beyond the tested settings.\"\n  L3: \"The work is mainly a proof-of-concept on a specific nanoparticle design and does not yet demonstrate complex navigation, cargo function, or in vivo applicability.\"\n  L4: \"The paper appears to focus on an initial imputation step rather than a full validated end-to-end inference framework, leaving uncertainty about accuracy and robustness across species and environments.\"\n  L5: \"The approach is tailored to small-noise diffusion mechanism settings where precise Laplace asymptotics apply and depends on successfully identifying the relevant optimal path and local second-order structure, which may limit robustness outside this regime.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L2",
+        "M2": "L3",
+        "M3": "L1",
+        "M4": "L4",
+        "M5": "L5"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "statistics",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 4,
+        "same_contribution_type": 1,
+        "similarity_min": 0.2542,
+        "similarity_avg": 0.2737,
+        "similarity_max": 0.3309
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "system",
+        "G2": "system",
+        "G3": "theory",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0034",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"The paper extends a prior dynamical system cancer-treatment model by incorporating virotherapy, proves existence, boundedness, and nonnegativity of solutions, and uses a time-stepping simulation algorithm to test treatment scenarios.\"\n  M2: \"It introduces conjunctive dynamical networks built from AND-gate modules and uses combinatorial analysis of the wiring diagram to determine the resulting number of stable steady states.\"\n  M3: \"It combines a quantitative machine-learning world model trained on GDSC colorectal data with an LLM-based neuro-symbolic agentic layer that injects clinical context such as MSI status and performs inverse reasoning via in silico CRISPR-style genomic perturbations.\"\n  M4: \"MAT-Cell uses a neuro-symbolic multi-agent tree-structured reasoning framework that combines adaptive retrieval-augmented generation with biological axioms and dialectic verification by rebuttal agents to build and prune syllogistic derivation trees.\"\n  M5: \"It proposes SeqCLIP for sequence-level contrastive semantic alignment and OneVocab for early fusion by inserting genomic k-mers directly into the language model vocabulary.\"\n\nLimitations (shuffled):\n  L1: \"The main limitation is the very small sample size (N=83) and reliance on retrospective cell-line-derived data, which constrains generalizability and clinical validation of the causal interpretations.\"\n  L2: \"The paper mainly compares fusion strategies within its evaluated tasks and does not establish whether the proposed integration approach generalizes broadly across diverse genomic settings, model scales, or downstream applications.\"\n  L3: \"The framework is specialized to AND-gate-based systems and does not directly cover more general nonlinear regulatory logic or experimentally validated performance in real cells.\"\n  L4: \"The model does not account for practical limitations, incompatibilities, or clinical validation of jointly applying chemotherapy, immunotherapy, and virotherapy.\"\n  L5: \"The abstract does not clarify the computational cost, dependence on retrieval quality and biological knowledge sources, or failure modes of the multi-agent reasoning pipeline.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L4",
+        "M2": "L3",
+        "M3": "L1",
+        "M4": "L5",
+        "M5": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "biology",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 2,
+        "same_contribution_type": 2,
+        "similarity_min": 0.2414,
+        "similarity_avg": 0.2544,
+        "similarity_max": 0.2625
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "theory",
+        "G3": "system",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-04_mech_lim_match_0035",
+    "task_type": "C-04_mech_lim_match",
+    "prompt": "Match each mechanism to its correct limitation. All 5 are from different papers in the same domain.\n\nMechanisms:\n  M1: \"The method builds relation-centric training examples by masking or abstracting entity mentions in sentences, encodes the resulting contexts for entity pairs, and learns an embedding space with similarity-based objectives so that contexts expressing the same underlying relation are close together.\"\n  M2: \"The method instruction-tunes a large generative language model to perform biomedical NER as an instruction-following text generation task, using natural-language task definitions, annotation guidelines, and output format constraints to directly generate entity spans and types instead of token-level labels.\"\n  M3: \"UniversalNER uses targeted distillation from an instruction-following large language model by prompting it to generate structured open-entity annotations, filtering and normalizing those outputs, and training a compact discriminative NER model on the resulting supervision for span and type prediction.\"\n  M4: \"Fin-R1 adapts a strong general LLM to finance via staged continued pre-training on finance corpora, supervised instruction tuning on finance task formats, and reinforcement learning that optimizes answer correctness and reasoning consistency on financial prompts.\"\n  M5: \"ACT builds dynamic winning-losing response pairs from dialogue actions and simulated multi-turn trajectories, then trains the policy with a DPO-style objective using quasi-online on-policy sampling, an action classifier, and a user simulator.\"\n\nLimitations (shuffled):\n  L1: \"The paper description leaves unclear how the reinforcement learning reward is defined and validated for financial correctness, making it uncertain which aspects of the reported gains come from true domain reasoning improvement versus reward shaping.\"\n  L2: \"Because the approach relies on generated structured outputs rather than constrained token-level decoding, it leaves unresolved how reliably the model preserves exact span boundaries and output validity in dense biomedical text.\"\n  L3: \"The method depends on the quality of the action classifier and user simulator, so errors or mismatch in these components can bias the constructed preferences and simulated trajectories.\"\n  L4: \"Because the approach learns from contextual similarity rather than explicit structured supervision, it can conflate distinct relations that occur in similar textual environments and does not directly resolve fine-grained relation labeling.\"\n  L5: \"The method depends on the quality and consistency of teacher-generated annotations, so errors or normalization mismatches in the LLM outputs can be inherited by the student and constrain performance.\"\nAnswer with exactly one line per mapping:\nM1 = [L1|L2|L3|L4|L5]\nM2 = [L1|L2|L3|L4|L5]\nM3 = [L1|L2|L3|L4|L5]\nM4 = [L1|L2|L3|L4|L5]\nM5 = [L1|L2|L3|L4|L5]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "M1": "L4",
+        "M2": "L2",
+        "M3": "L5",
+        "M4": "L1",
+        "M5": "L3"
+      }
+    },
+    "metadata": {
+      "baseline": "0.00027%",
+      "domain": "information_science",
+      "intrinsic_hardness": {
+        "strategy": "hard_negative_genome_similarity",
+        "atom_key": "limitation_genome_field",
+        "n_distractors": 4,
+        "same_domain": 4,
+        "same_subfield": 3,
+        "same_contribution_type": 4,
+        "similarity_min": 0.2159,
+        "similarity_avg": 0.3048,
+        "similarity_max": 0.3736
+      },
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-3_mechanism_limitation_match",
+      "display_title": "Mechanism-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method",
+        "G5": "method"
+      }
+    }
+  }
+]

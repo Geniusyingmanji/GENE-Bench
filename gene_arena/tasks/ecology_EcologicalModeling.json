@@ -1,0 +1,207 @@
+{
+  "trace_id": "ecology_EcologicalModeling",
+  "domain": "ecology",
+  "direction": "AI for Ecological Modeling",
+  "subfield": "Ecology / Deep Learning for Species Distribution and Ecosystem Dynamics Modeling",
+  "frontier_justification": "This direction remains a May 2026 frontier because deep learning is now competitive with or better than classic species-distribution models, but biodiversity science needs forecasts under climate and land-use change. The unresolved frontier is moving from static correlative maps to mechanistic, uncertainty-calibrated predictions of community reassembly.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "Maximum entropy modeling of species geographic distributions",
+      "authors": [
+        "Steven J. Phillips",
+        "Robert P. Anderson",
+        "Robert E. Schapire"
+      ],
+      "year": 2006,
+      "venue": "Ecological Modelling 190(3-4), 231-259 (2006)",
+      "arxiv_id": "N/A",
+      "paper_type": "research",
+      "key_contribution": "Introduced Maxent as a principled machine learning framework for species distribution modeling from presence-only data, establishing the dominant paradigm for ecological niche modeling that would persist for nearly two decades.",
+      "idea_genome": {
+        "problem_genome": "How to predict the geographic distribution of species using only presence records and environmental covariates, without requiring absence data that is difficult to obtain in ecological surveys.",
+        "mechanism_genome": "Applies the maximum entropy principle to estimate species distributions by finding the probability distribution over environmental space that is maximally spread subject to constraints from observed presence locations.",
+        "observation_genome": "Demonstrated superior performance over GARP and other methods on case studies of Neotropical mammals, showing that Maxent produces well-calibrated, ecologically interpretable distribution maps from presence-only data.",
+        "limitation_genome": "Maxent treats each location as an independent point sample of environmental covariates, ignoring the spatial structure, landscape context, and spatial autocorrelation of species-environment relationships."
+      }
+    },
+    {
+      "title": "A scalable model of vegetation transitions using deep neural networks",
+      "authors": [
+        "Werner Rammer",
+        "Rupert Seidl"
+      ],
+      "year": 2019,
+      "venue": "Methods in Ecology and Evolution 10(6), 879-890 (2019)",
+      "arxiv_id": "N/A",
+      "paper_type": "research",
+      "key_contribution": "Demonstrated that deep neural networks can serve as fast surrogate models for computationally expensive process-based ecological simulations, enabling landscape-scale vegetation dynamics modeling at previously intractable spatial extents.",
+      "idea_genome": {
+        "problem_genome": "How to scale detailed process-based forest ecosystem models to continental or global extents without sacrificing the ecological realism captured in individual-based simulations.",
+        "mechanism_genome": "Trains deep neural networks as meta-models on simulation outputs from the process-based model iLand, learning to predict vegetation state transitions as a function of current state and environmental drivers.",
+        "observation_genome": "The DNN-based scalable vegetation dynamics (SVD) model achieved good agreement with the process-based model trajectories while running orders of magnitude faster, enabling landscape-scale ecological simulation.",
+        "limitation_genome": "The DNN surrogate inherits the biases and domain of the training process-based model and cannot extrapolate beyond the simulation conditions it was trained on; it also does not discover new ecological mechanisms from data."
+      }
+    },
+    {
+      "title": "Convolutional neural networks improve species distribution modelling by capturing the spatial structure of the environment",
+      "authors": [
+        "Benjamin Deneu",
+        "Maximilien Servajean",
+        "Pierre Bonnet",
+        "Christophe Botella",
+        "Francois Munoz",
+        "Alexis Joly"
+      ],
+      "year": 2021,
+      "venue": "PLOS Computational Biology 17(4), e1008856 (2021)",
+      "arxiv_id": "N/A",
+      "paper_type": "research",
+      "key_contribution": "Proved that CNNs can fundamentally improve species distribution modeling by learning from spatial patches of environmental data rather than point-wise covariates, capturing landscape structure that classical SDMs like Maxent completely miss.",
+      "idea_genome": {
+        "problem_genome": "How to incorporate the spatial structure and landscape context of environmental variables into species distribution models, which classical approaches treat as independent point samples.",
+        "mechanism_genome": "Replaces point-wise environmental feature extraction with CNN-based processing of spatial environmental patches centered on each observation, using Inception-v3 architecture to learn spatial patterns in environmental covariates at multiple scales.",
+        "observation_genome": "CNNs trained on spatial environmental patches significantly outperformed Maxent and other point-based SDMs, demonstrating that landscape-level spatial patterns contain strong predictive signal for species occurrences that classical methods cannot capture.",
+        "limitation_genome": "The approach models each species independently and does not exploit inter-species ecological relationships or community-level structure; it also requires high-resolution environmental raster data and is computationally expensive at continental scales."
+      }
+    },
+    {
+      "title": "SatBird: Bird Species Distribution Modeling with Remote Sensing and Citizen Science Data",
+      "authors": [
+        "Melisande Teng",
+        "Amna Elmustafa",
+        "Benjamin Akera",
+        "Yoshua Bengio",
+        "Hager Radi Abdelwahed",
+        "Hugo Larochelle",
+        "David Rolnick"
+      ],
+      "year": 2023,
+      "venue": "NeurIPS 2023 Datasets and Benchmarks",
+      "arxiv_id": "2311.00936",
+      "paper_type": "benchmark",
+      "key_contribution": "Established the first benchmark for predicting bird species encounter rates directly from satellite imagery combined with citizen science data, demonstrating that remote sensing captures habitat information predictive of bird community composition at continental scale.",
+      "idea_genome": {
+        "problem_genome": "How to predict multi-species bird encounter rates at any location by combining satellite remote sensing with citizen science observation data, bridging the gap between species distribution modeling and habitat mapping.",
+        "mechanism_genome": "Pairs Sentinel-2 satellite image patches with eBird presence-absence survey data and environmental covariates to train deep learning models that predict species encounter rates directly from remote sensing inputs.",
+        "observation_genome": "Demonstrated that satellite imagery provides informative habitat features for predicting bird species distributions and that combining remote sensing with environmental covariates outperforms either data source alone, establishing strong baselines for this new task.",
+        "limitation_genome": "Focuses only on bird species in limited geographic regions (USA, Kenya); does not model temporal dynamics or seasonal variation in species distributions; and baseline model performance remains far below ecological expert assessments."
+      }
+    },
+    {
+      "title": "Multispecies deep learning using citizen science data produces more informative plant community models",
+      "authors": [
+        "Philipp Brun",
+        "Dirk N. Karger",
+        "Damaris Zurell",
+        "Patrice Descombes",
+        "Lucienne C. de Witte",
+        "Riccardo de Lutio",
+        "Jan Dirk Wegner",
+        "Niklaus E. Zimmermann"
+      ],
+      "year": 2024,
+      "venue": "Nature Communications 15, 4421 (2024)",
+      "arxiv_id": "N/A",
+      "paper_type": "research",
+      "key_contribution": "Demonstrated that jointly modeling 2,477 plant species with deep neural networks using 6.7 million citizen science observations produces significantly better species distribution and community composition predictions than independent single-species models.",
+      "idea_genome": {
+        "problem_genome": "How to jointly model thousands of plant species distributions and community composition at national scale using citizen science presence-only data, overcoming the limitations of single-species modeling approaches.",
+        "mechanism_genome": "Trains an ensemble of deep neural networks that simultaneously predict occurrence probabilities for 2,477 plant species across Switzerland, sharing learned representations across species to capture community-level ecological structure.",
+        "observation_genome": "Multispecies DNNs predicted both individual species distributions and community composition more accurately than commonly used approaches; additionally, the model captured flowering phenology patterns and enabled mapping of canopy-dominant tree species nationwide.",
+        "limitation_genome": "Limited to a single country (Switzerland) with relatively dense observation data; generalization to data-sparse regions and tropical ecosystems remains untested; the model does not incorporate mechanistic ecological processes or temporal population dynamics."
+      }
+    },
+    {
+      "title": "Convolutional neural networks outperform other presence-only species distribution modeling algorithms",
+      "authors": [
+        "Akash Anand",
+        "Benjamin Deneu",
+        "Volker C. Radeloff"
+      ],
+      "year": 2026,
+      "venue": "PNAS 123(10), e2514886123 (2026)",
+      "arxiv_id": "N/A",
+      "paper_type": "research",
+      "key_contribution": "Provided definitive large-scale evidence that CNNs consistently outperform Maxent and all other presence-only SDM algorithms across 225 species in multiple taxonomic groups, with data augmentation proving especially critical for rare species with fewer than 30 observations.",
+      "idea_genome": {
+        "problem_genome": "Whether CNN-based species distribution models can conclusively outperform established SDM algorithms including Maxent across diverse taxonomic groups, geographic regions, and data availability regimes.",
+        "mechanism_genome": "Conducts a comprehensive benchmark of CNN-based SDMs against Maxent, ensemble models, and other machine learning algorithms across 225 species from diverse taxonomic groups (birds, bats, reptiles, vascular plants), with systematic evaluation of data augmentation strategies.",
+        "observation_genome": "CNNs consistently and significantly outperformed all other presence-only SDM algorithms across all taxonomic groups, with data augmentation dramatically improving performance for rare species with limited occurrence records, conclusively establishing deep learning as the new state of the art for SDMs.",
+        "limitation_genome": "The benchmark focuses on presence-only modeling and does not address the integration of absence data, temporal dynamics, or mechanistic ecological processes; scaling to global coverage with consistent environmental data layers remains challenging."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "Maxent established the paradigm of statistical species distribution modeling from presence-only data. Rammer and Seidl diverged into an entirely different ecological niche: using deep learning not for correlative SDMs but as fast surrogates for process-based ecosystem simulations. This speciation event split the field into data-driven distribution modeling and simulation-accelerated dynamics modeling, each pursuing fundamentally different ecological questions with neural networks."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Hybridization",
+      "evolution_focus": "Deneu et al. hybridized the deep learning methodology proven useful for ecological simulation by Rammer and Seidl with the species distribution modeling paradigm established by Maxent. Rather than using DNNs as simulation surrogates, they applied CNNs directly to environmental spatial patches for species occurrence prediction, combining the spatial learning power of deep learning with the correlative SDM problem formulation. This fusion produced a new approach that captures landscape structure that point-based Maxent fundamentally cannot."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "SatBird radiated from using processed environmental covariates as CNN inputs to directly ingesting satellite imagery as the primary data source for species distribution modeling. While Deneu et al. fed spatial patches of environmental rasters to CNNs, SatBird expanded the data modality to include raw Sentinel-2 satellite images combined with citizen science data, opening up the possibility of mapping biodiversity from space at any location without pre-computed environmental layers."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "Brun et al. mutated the single-species or single-location focus of SatBird into a multispecies community-level modeling framework. The key advance is training a single deep learning system on millions of citizen science observations to jointly predict 2,477 species simultaneously, discovering that shared representations across species capture emergent community-level ecological structure including phenology and dominance patterns that single-species models miss."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Niche Competition",
+      "evolution_focus": "Anand et al. directly competed with the 20-year-old Maxent paradigm by running a definitive large-scale benchmark showing CNNs conclusively outperform Maxent and all other SDM algorithms across 225 species in multiple taxonomic groups. This niche competition settled the long-standing debate about whether deep learning methods genuinely surpass traditional ecological modeling approaches, with data augmentation emerging as the critical factor for rare species."
+    }
+  ],
+  "open_question": "The 2026 CNN result shows deep learning can outperform classic presence-only species distribution models, but static correlations still fail under climate and land-use novelty, dispersal limits, and biotic interactions. What hybrid ecological model would combine remote sensing, mechanistic dispersal and demography, species interactions, and uncertainty calibration to forecast community reassembly rather than just current distributions?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in Ecology / Deep Learning for Species Distribution and Ecosystem Dynamics Modeling."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 6 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2026,
+  "dynamics_distribution": {
+    "Speciation": 1,
+    "Hybridization": 1,
+    "Adaptive Radiation": 1,
+    "Mutation": 1,
+    "Niche Competition": 1
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "Convolutional neural networks outperform other presence-only species distribution modeling algorithms",
+      "year": 2026,
+      "venue": "PNAS 123(10), e2514886123 (2026)",
+      "identifier": "N/A",
+      "unresolved_gap": "Deep learning improves species-distribution mapping, but forecasting future community change still requires mechanisms for demography, dispersal, interactions, novelty, and uncertainty.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a still-open limitation at the endpoint of this lineage, not a solved benchmark task."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: task-pool trace excluded from the current main arena configuration has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

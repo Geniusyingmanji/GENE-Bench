@@ -1,0 +1,827 @@
+[
+  {
+    "instance_id": "C-05_delta_lim_match_0001",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with earlier discussions centered on explicit disparate treatment or simply removing sensit [text omitted]\"\n  D2: \"Compared with prior malware categorization based on byte signatures, imports, or expensive trace ali [text omitted]\"\n  D3: \"Compared with prior supervised imitation methods that train once on expert trajectories or treat rou [text omitted]\"\n  D4: \"Compared with prior neural repair systems that used hand-crafted edit templates, token tagging, or c [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"Because the framework depends on observed runtime traces and heavily abstracted event representations, it can miss behaviors not triggered during execution and may lose discriminative temporal detail between samples with similar event sets.\"\n  L2: \"Because TFix generates repairs directly from source text rather than enforcing explicit edit constraints or program semantics, it may produce unconstrained outputs whose correctness depends on learned patterns rather than guaranteed validity.\"\n  L3: \"The method requires repeated expert action queries on states encountered during iterative rollouts, making it dependent on an available and affordable expert during training.\"\n  L4: \"Because the work is primarily conceptual and legal-analytic, it does not provide a single fully specified optimization procedure or broad empirical benchmark demonstrating how the proposed interventions trade off fairness and utility in practice.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L4",
+        "D2": "L1",
+        "D3": "L3",
+        "D4": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "cs",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0002",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior architecture descriptions and earlier GPU microbenchmark studies, this work exte [text omitted]\"\n  D2: \"Compared with prior transformer architecture-based trackers that trained specialized tracking backbones or full task-s [text omitted]\"\n  D3: \"Compared with predecessor AQP systems centered on maintaining offline stratified samples or fixed sy [text omitted]\"\n  D4: \"Compared with prior work centered on in-context learning in autoregressive LMs, this paper shifts ta [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"Because the characterization is entirely empirical and device-specific, the paper cannot directly explain the internal design causes of the measured behaviors or guarantee that the inferred properties generalize across all Volta variants, firmware versions, or future GPUs.\"\n  L2: \"Because the method keeps the foundation model largely frozen and relies on lightweight adaptation modules, its tracking behavior may be constrained by the representational biases of the chosen pre-trained backbone and not fully optimized for tracking-specific dynamics.\"\n  L3: \"Because Quickr avoids heavy ahead-of-time optimization and builds approximations on demand, it may not match the lowest latency of prior sample-based systems when a query happens to align well with existing precomputed samples.\"\n  L4: \"The approach depends on access to a broad, manually curated collection of supervised instruction-formatted tasks, leaving open how well it scales to truly novel capabilities or domains not represented in the tuning mixture.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L1",
+        "D2": "L2",
+        "D3": "L3",
+        "D4": "L4"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "cs",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "method",
+        "G3": "system",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0003",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior work centered on general client-side cross-context payload synthesis, this paper [text omitted]\"\n  D2: \"Compared with prior CRF-style and other statistical NER systems built on handcrafted lexical, orthog [text omitted]\"\n  D3: \"Compared with prior exact or stateful traffic accounting approaches, it replaces explicit per-flow s [text omitted]\"\n  D4: \"Compared with prior sparse landmark and keyframe bundle-adjustment SLAM systems, this work replaces [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"Its detection accuracy depends sensitively on filter size, hash count, and update granularity because hash collisions in the counting Bloom filters can blur true traffic changes and distort anomaly statistics.\"\n  L2: \"Although it reduces manual feature design, the approach still depends on supervised labeled NER data and does not fully resolve domain shift when entity distributions and surface forms differ strongly across corpora.\"\n  L3: \"The system is computationally heavy and depends on brightness-consistent, mostly static scenes with enough texture, making it less robust to lighting change, dynamic objects, and low-texture regions despite GPU acceleration.\"\n  L4: \"The approach is intentionally narrow, focusing on a specific family of Node.js runtime and application-layer flaws and therefore not covering broader vulnerability classes outside those modeled platform and framework semantics.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L4",
+        "D2": "L2",
+        "D3": "L1",
+        "D4": "L3"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "cs",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "system",
+        "G2": "method",
+        "G3": "method",
+        "G4": "system"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0004",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with earlier SiamRPN-style trackers using shallow AlexNet-like backbones and simple cross-c [text omitted]\"\n  D2: \"Compared with prior fairness approaches centered on statistical parity or blindness to sensitive att [text omitted]\"\n  D3: \"Compared with prior document-recognition systems built from handcrafted descriptors, heuristic segme [text omitted]\"\n  D4: \"Compared with earlier monocular SLAM and direct methods, this work replaces photometric tracking or [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"Because the system is built around sparse ORB keypoints and feature matching, its performance depends on the presence of repeatable textured features and does not exploit direct photometric information in low-texture regions.\"\n  L2: \"The framework depends critically on an externally provided, normatively valid task-specific similarity metric, but the paper does not solve how to construct, validate, or contest that metric in practice.\"\n  L3: \"The method still depends on training-time shift augmentation to compensate for translation inconsistency in deep architectures rather than fully eliminating the architectural source of that bias.\"\n  L4: \"The approach still depends on surrounding pipeline components such as normalization and sequence-level decoding, so the full reading system is not entirely learned end to end beyond the recognizer itself.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L3",
+        "D2": "L2",
+        "D3": "L4",
+        "D4": "L1"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "cs",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "system"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0005",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior secure analytics systems built on trusted hypervisors or library operating syste [text omitted]\"\n  D2: \"Compared with prior health AI evaluations centered on benchmark accuracy or isolated automation bene [text omitted]\"\n  D3: \"Compared with the prior work's end-to-end recipe and headline metric reporting, this paper replaces [text omitted]\"\n  D4: \"Compared with earlier self-supervised manipulation work that learned single-step grasps or generic v [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"Because the work is a re-examination of one contemporaneous approach and benchmark regime, its conclusions may not fully transfer to other architectures, tasks, or larger-scale settings not included in the controlled study.\"\n  L2: \"Because VC3 confines trusted execution to SGX enclaves, it is constrained by enclave memory and enclave integration overheads, limiting efficiency and requiring adaptation of analytics pipelines rather than completely transparent protection.\"\n  L3: \"Because the study is primarily a framework-level comparative analysis rather than a deployment study with realized outcome data, it leaves the magnitude of many cost, oversight, and equity effects dependent on assumptions about local institutions and reimbursement environments.\"\n  L4: \"The framework is restricted to a small set of predefined planar pushing and top-down grasping primitives evaluated from overhead heightmap observations, limiting the range of manipulations and scene geometries it can handle.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L2",
+        "D2": "L3",
+        "D3": "L1",
+        "D4": "L4"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "cs",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "system",
+        "G2": "analysis",
+        "G3": "analysis",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0006",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with earlier heuristic grasp quality rules, this work replaces ad hoc criteria with an expl [text omitted]\"\n  D2: \"Compared with prior successive halving and black-box hyperparameter search methods, Hyperband replac [text omitted]\"\n  D3: \"Compared with prior convolution-heavy or single-resolution restoration approaches, this work replace [text omitted]\"\n  D4: \"Compared with prior work that mainly relied on prompting pretrained language models or supervised in [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"Because the framework abstracts grasping to low-dimensional rigid-body statics with idealized contact models, it does not address embodiment-specific hand kinematics, compliance, or dynamic manipulation effects.\"\n  L2: \"The paper's multi-stage diffusion mechanism pipeline likely remains computationally expensive and slower at inference because restoration requires iterative denoising across multiple resolutions.\"\n  L3: \"The method relies on partial-budget performance being predictive enough for early stopping, so it is less well matched to problems where low-budget rankings are noisy or misleading.\"\n  L4: \"The approach depends on expensive and potentially narrow human annotation and reward-model supervision, so the learned behavior is constrained by annotator preferences and can inherit reward-model imperfections.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L1",
+        "D2": "L3",
+        "D3": "L2",
+        "D4": "L4"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "cs",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0007",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior soft-robot morphological computation that mainly encoded fixed or preprogrammed [text omitted]\"\n  D2: \"Compared with prior systems that handle AI inference, data processing, and hardware acceleration as [text omitted]\"\n  D3: \"Compared with earlier column-store work that mainly established vertical partitioning and column-at- [text omitted]\"\n  D4: \"Compared with prior graph VAEs that generate atoms and bonds directly and often produce invalid mole [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The paper analyzes and compares early, late, and hybrid materialization strategies but does not provide a fully general automatic optimizer that robustly chooses the best reconstruction points for all query patterns and hardware conditions.\"\n  L2: \"The approach depends on carefully tuned morphology and coupling conditions, leaving unclear how robust the synchronization and gait formation are across broader body designs, terrains, and operating regimes.\"\n  L3: \"A main limitation is that the method depends on a predefined vocabulary and decomposition of substructures, which can restrict expressivity and transfer to chemistries outside the extracted motifs.\"\n  L4: \"The paper leaves unclear how much overhead and decision quality are introduced by its runtime adaptivity and plugin abstraction when scaling to many operators, models, and backend targets.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L2",
+        "D2": "L4",
+        "D3": "L1",
+        "D4": "L3"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "cs",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "system",
+        "G2": "system",
+        "G3": "analysis",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0008",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior work centered on outdated datasets such as KDD-style benchmarks, this paper repl [text omitted]\"\n  D2: \"Compared with earlier conceptual interoperability work and tightly coupled federated databases, this [text omitted]\"\n  D3: \"Compared with earlier heuristic or domain-specific security evaluations, this work replaces ad hoc a [text omitted]\"\n  D4: \"Compared with earlier score matching and energy-based methods that estimate scores on raw data or us [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The system still depends on manually built wrappers and application-specific mediators, so scaling to many new sources or domains requires substantial hand-engineered source and integration knowledge.\"\n  L2: \"The method depends on having a usable differentiable objective or approximation and operates in feature space, so the realism of the produced attacks is limited by how faithfully feature constraints capture valid manipulations in the original application domain.\"\n  L3: \"The paper's novelty is concentrated in dataset construction and evaluation setup rather than a new detection algorithm, so its results remain tied to the specific simulated environment, attack schedule, and chosen flow features.\"\n  L4: \"The method depends on computationally expensive iterative annealed Langevin sampling and careful choice of noise scales and step sizes, making generation slower and more tuning-sensitive than direct one-shot generators.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L3",
+        "D2": "L1",
+        "D3": "L2",
+        "D4": "L4"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "cs",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "dataset",
+        "G2": "system",
+        "G3": "method",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0009",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior dynamic malware approaches centered mainly on handcrafted behavior signatures or [text omitted]\"\n  D2: \"Compared with prior AFL-style fuzzers that reward only new edge coverage, this work changes the feed [text omitted]\"\n  D3: \"Compared with earlier imitation approaches that either replay trajectories, use unconstrained regres [text omitted]\"\n  D4: \"Compared with earlier defense papers that evaluated robustness using standard attacks, this work rep [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"Its stability guarantee depends on a fixed attractor-centered mixture of locally linear components, which limits the class of behaviors to motions converging to one equilibrium and does not naturally handle richer tasks with multiple goals, cycles, or contact-driven mode switches.\"\n  L2: \"Its path sensitivity is only a lightweight approximation based on compact branch information, so executions that differ in deeper semantic state but map to the same encoded path variant can still be conflated.\"\n  L3: \"The paper mainly provides a negative evaluation framework and attack toolkit rather than a constructive defense, leaving open how to design models that remain robust under these stronger white-box evaluations.\"\n  L4: \"The framework still depends on sandboxed runtime trace collection and preprocessing quality, so its effectiveness is constrained by the fidelity and coverage of the instrumented analysis environment.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L4",
+        "D2": "L2",
+        "D3": "L1",
+        "D4": "L3"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "cs",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "analysis"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0015",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior biomarker studies centered on static PD-L1 expression or bulk immune density, th [text omitted]\"\n  D2: \"Compared with prior de novo sequencing models that mainly map spectra to sequences, this work adds d [text omitted]\"\n  D3: \"Compared with prior EV studies that mainly catalog proteins with limited sensitivity and little func [text omitted]\"\n  D4: \"Compared with prior medical pretraining that relied on expert labels, Data-I transfer, or text-deriv [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The method depends on access to paired image-text data and may inherit noise, incompleteness, and reporting biases from clinical descriptions without explicit grounding of fine-grained visual findings.\"\n  L2: \"The paper still depends on engineered mass constraints and decoder design, which may limit generalization and leave some spectrum-peptide relationships only partially modeled.\"\n  L3: \"The paper is limited by its biomarker focus in metastatic melanoma and by reliance on biopsy-based correlative measurements that may not fully capture broader tumor heterogeneity or establish causality.\"\n  L4: \"Despite broad validation and functional follow-up, the work remains centered on one cancer context and a single prioritized target, leaving generalizability and clinical translation of the classifiers and inhibitor incompletely established.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L3",
+        "D2": "L2",
+        "D3": "L4",
+        "D4": "L1"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "life_science",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "method",
+        "G3": "system",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0016",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior work that typically analyzes isolated modalities such as radiomics or genomics a [text omitted]\"\n  D2: \"Compared with prior de novo sequencing systems that combine convolutional architecture/recurrent architecture components, discretized sp [text omitted]\"\n  D3: \"Unlike prior EUS AI work centered on static image diagnosis or offline annotation, this paper delive [text omitted]\"\n  D4: \"Compared with prior large-scale homology- or template-dependent structure resources, this work deliv [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The paper is focused on procedural standardization rather than lesion-level diagnosis and appears limited to the specific biliopancreatic EUS workflow and validation setting studied.\"\n  L2: \"The paper is limited by dependence on prediction rather than experimental validation and by uneven confidence across proteins or regions, especially where sequence information or structural constraints are weak.\"\n  L3: \"Although simpler and faster, the method still depends on autoregressive decoding and post-inference precursor-mass filtering, which can leave mass-consistency and long-sequence errors insufficiently constrained during generation.\"\n  L4: \"As a systematic review and evaluative framework rather than a newly benchmarked model, the paper is limited by dependence on heterogeneous prior studies and lacks a single unified prospective experimental validation.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L4",
+        "D2": "L3",
+        "D3": "L1",
+        "D4": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "life_science",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "system",
+        "G2": "method",
+        "G3": "system",
+        "G4": "system"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0017",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior MLIPs that are domain-specific or require fine-tuning, UMA introduces a single m [text omitted]\"\n  D2: \"Compared with prior work that proposed and experimentally used inverse-designed metainterfaces under [text omitted]\"\n  D3: \"Compared with prior work focused on relativistic formulations or two-coordinate geometries, this pap [text omitted]\"\n  D4: \"Compared with prior structure-to-property models that need larger datasets and largely omit explicit [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"Despite broad coverage, UMA still depends on massive curated multi-domain DFT data and its universality may remain limited for regimes, tasks, or chemistries underrepresented in the training corpus.\"\n  L2: \"The approach still depends on scarce high-fidelity supervision and optional site-projected PhDOS inputs, which may limit applicability when such physics-informed features or labels are unavailable.\"\n  L3: \"The paper is limited by relying on numerical assessment of normal-contact-based friction surrogates for dry elastic systems rather than directly solving broader frictional, material, or dynamic contact behaviors in experiments.\"\n  L4: \"The paper is limited by its idealized assumption that electron inertia is the only non-ideal effect, leaving realistic competition with resistivity and other dissipative processes largely outside the formal treatment.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L1",
+        "D2": "L3",
+        "D3": "L4",
+        "D4": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "physics",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "analysis",
+        "G3": "theory",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0018",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior work focused on more common χc1(3872) decay modes such as J/ψπ+π−, this study ne [text omitted]\"\n  D2: \"Unlike prior work that improves HGP codes through local transformations or machine-learning-based se [text omitted]\"\n  D3: \"Compared with prior work that relied either on expensive high-throughput DFT or composition-only mac [text omitted]\"\n  D4: \"Compared with prior PINN solvers that learn directly in physical space, NNfoil integrates mesh trans [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The approach remains constrained by the cost and coverage of DFT-PT labels and is limited to conventional superconductors where Tc is governed by electron-phonon coupling and McMillan-Allen-Dynes-style physics.\"\n  L2: \"The gains come with larger block lengths and the study is confined to cyclic-code-based HGP families rather than more general quantum LDPC constructions.\"\n  L3: \"The paper is limited to subsonic inviscid airfoil flows and therefore does not establish performance for viscous, turbulent, transonic, or shock-dominated regimes.\"\n  L4: \"The paper reports only a relative branching fraction for a single newly observed channel, so it does not by itself determine the absolute decay rate or fully resolve the internal structure of χc1(3872).\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L4",
+        "D2": "L2",
+        "D3": "L1",
+        "D4": "L3"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "physics",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0019",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior more narrowly focused studies, this work unifies concentration records, mechanis [text omitted]\"\n  D2: \"Compared with prior work that typically evaluates a single UAV or remote-sensing biomass method in n [text omitted]\"\n  D3: \"Compared with prior NDVI-style indices and earlier informal nonlinear variants, this work introduces [text omitted]\"\n  D4: \"Compared with prior species-based inversions that optimize total emissions separately for each speci [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The method depends on careful tuning of the kernel parameter sigma and its validation is still tied to the tested sensors, ecosystems, and benchmark tasks rather than proving universal superiority.\"\n  L2: \"Its main limitation is dependence on fragmented prior studies that are spatially and temporally uneven, urban-biased, and often missing vertically resolved and precursor-speciated measurements.\"\n  L3: \"Its main limitation is dependence on satellite column information and assumed sectoral structure, which may leave residual ambiguity in separating sectoral activity changes from emission-factor errors and may not fully resolve all sectors equally well.\"\n  L4: \"A main limitation is that the work still depends on ground-truth biomass sampling and relatively involved UAV processing workflows, which may constrain scalability and transfer to settings lacking ancillary field data.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L2",
+        "D2": "L4",
+        "D3": "L1",
+        "D4": "L3"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "earth_science",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "analysis",
+        "G3": "method",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0020",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior work, it provides a more unified and cross-validated annual update by jointly bi [text omitted]\"\n  D2: \"Compared with prior monthly-mean satellite inversions, this work moves to a daily assimilated invers [text omitted]\"\n  D3: \"Compared with prior work using single products or less complete corrections, this study reconciles s [text omitted]\"\n  D4: \"Compared with prior seismic pickers based on hand-crafted features or simpler classifiers, this work [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The method depends on large quantities of analyst-labeled picks and is presented primarily as a supervised phase-picking model rather than a broader interpretable or physics-informed seismic analysis framework.\"\n  L2: \"The framework still depends on the accuracy and coverage of OMI NO2 retrievals and model transport-chemistry assumptions, which can propagate biases into the inferred daily emissions.\"\n  L3: \"The paper remains constrained by the observational coverage, product-dependent assumptions, and residual uncertainty of existing ocean reanalyses and gridded datasets, especially for gap filling and historical reconstruction.\"\n  L4: \"Its conclusions remain constrained by observational coverage gaps, residual instrument and mapping uncertainties, and dependence on reconstruction methods for sparsely sampled ocean regions.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L4",
+        "D2": "L2",
+        "D3": "L3",
+        "D4": "L1"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "earth_science",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "method",
+        "G3": "analysis",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0021",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior methods needing more samples or stronger structural assumptions, this work gives [text omitted]\"\n  D2: \"Compared with prior work on standard NLS, Hardy-singular NLS, or Choquard equations separately, this [text omitted]\"\n  D3: \"Compared with prior classical metric-space approaches, the paper replaces set-like distance notions [text omitted]\"\n  D4: \"Compared with prior primal or generic dual SVM solvers, this work exploits the explicit linear-kerne [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"A main limitation is that the paper appears to validate the approach mainly through an illustrative duplicate-detection example rather than broad large-scale empirical benchmarking across many datasets and baselines.\"\n  L2: \"The guarantees depend on random sampling and incoherence assumptions and do not directly cover matrices with highly aligned singular vectors or adversarially missing entries.\"\n  L3: \"The results are restricted to the energy-subcritical setting and rely on structural variational identities, leaving more general regimes or broader classes of nonlinearities untreated.\"\n  L4: \"The approach is specialized to linear-kernel SVMs and does not directly extend to general nonlinear kernel settings or broader dual decomposition scenarios.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L2",
+        "D2": "L3",
+        "D3": "L1",
+        "D4": "L4"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "mathematics",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "theory",
+        "G2": "theory",
+        "G3": "theory",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0022",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with IAG it adds incremental Hessian-based curvature correction to improve convergence, and [text omitted]\"\n  D2: \"Compared with prior differential privacy work that emphasized privacy guarantees or ad hoc utility a [text omitted]\"\n  D3: \"Compared with prior RTP resetting studies that typically use purely absorbing or reflecting boundari [text omitted]\"\n  D4: \"Compared with prior ad hoc proof-mining case studies, this work provides the first general logical m [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The framework is mainly foundational and metatheoretic, so its practical scope is limited to probabilistic arguments that can be encoded within the proposed tame logical systems and transfer principles.\"\n  L2: \"The approach still requires storing and updating Hessian information with O(d^2) per-iteration cost, which can be burdensome in high-dimensional settings and is less attractive than purely first-order methods when curvature is expensive to maintain.\"\n  L3: \"The paper is primarily asymptotic and theoretical, offering limited practical guidance or empirical validation for finite-sample performance and for broader classes of private mechanisms beyond the three studied.\"\n  L4: \"The model is restricted to a one-dimensional RTP with constant tumbling and resetting rates, a single sticky boundary, and analytically idealized desorption/absorption kinetics, which may limit direct applicability to more complex geometries or heterogeneous environments.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L2",
+        "D2": "L3",
+        "D3": "L4",
+        "D4": "L1"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "mathematics",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "theory",
+        "G3": "theory",
+        "G4": "theory"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0023",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior EoR bubble-statistics work that typically ignored lensing, this paper explicitly [text omitted]\"\n  D2: \"Compared with prior astronomical classifiers that mainly optimize predictive accuracy with opaque mo [text omitted]\"\n  D3: \"Compared with prior merger studies centered on sharp first-order deconfinement transitions, this wor [text omitted]\"\n  D4: \"Compared with standard single-fluid Jeans-type instability treatments, the paper extends the theory [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The study is limited by its reliance on simulated deflector populations and specific halo/profile and source-model assumptions rather than direct observational validation or a fully general treatment of all foreground structures.\"\n  L2: \"The conclusions are limited by reliance on phenomenologically modified tabulated equations of state and simulation-based comparisons rather than a fully microphysical derivation or direct observational validation.\"\n  L3: \"Because the symbolic model is discovered on only a subset and then constrained to a simple analytic form with few tunable parameters, the approach may miss more complex decision boundaries that higher-capacity black-box models can capture.\"\n  L4: \"The analysis is limited by its Newtonian, largely linearized fluid treatment and therefore does not capture fully relativistic effects, detailed microphysics, or nonlinear structure formation.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L1",
+        "D2": "L3",
+        "D3": "L2",
+        "D4": "L4"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "astronomy",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "method",
+        "G3": "analysis",
+        "G4": "theory"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0024",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior foundational work on aura topological spaces, this paper extends the framework f [text omitted]\"\n  D2: \"Compared with earlier molecule generators that often operate in 2D, generate ligands without explici [text omitted]\"\n  D3: \"Compared with prior genetic algorithms and generative methods, RGA adds an MDP formulation plus E(3) [text omitted]\"\n  D4: \"Compared with prior treatments emphasizing steady-state or long-time semiclassical Bloch acceleratio [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The strongest results depend on transitivity or additional aura separation assumptions, and the paper mainly provides structural theory and counterexamples rather than broader applications or complete equivalence among the new compactness notions.\"\n  L2: \"The method still depends on docking-based rewards and structure availability, so its real-world performance may be limited by docking fidelity, computational cost, and target-structure quality.\"\n  L3: \"The method still depends on accurate pocket structures and benchmark-based evaluation, leaving open questions about real-world synthesizability, docking reliability, and prospective experimental success.\"\n  L4: \"The work is primarily an idealized single-electron analytical treatment in a homogeneous field and does not incorporate scattering, disorder, many-body effects, or direct experimental validation.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L1",
+        "D2": "L3",
+        "D3": "L2",
+        "D4": "L4"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "chemistry",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "theory",
+        "G2": "method",
+        "G3": "method",
+        "G4": "theory"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0025",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior work that neglected explicit electrode atomic structure or used simplified elect [text omitted]\"\n  D2: \"Compared with prior UHV or ex situ studies that reported incomplete and lower-temperature pictures o [text omitted]\"\n  D3: \"Compared with prior work that treated automation or AI as isolated tools for individual MOF tasks, t [text omitted]\"\n  D4: \"Compared with prior DFRs that mainly rely on free-radical curing, this study introduces pendant oxet [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"As a review, the paper does not itself implement or experimentally validate a fully integrated self-driving laboratory for MOFs and therefore cannot directly demonstrate end-to-end performance gains.\"\n  L2: \"The work appears focused on formulation-level performance in a specific PCB photoresist setting and does not establish broad generality, long-term reliability, or process scalability across diverse manufacturing conditions.\"\n  L3: \"A main limitation is that the analysis is specialized to the Pt(111)/water interface and a fitted mean-field adsorption model, which may limit transferability to other electrodes, electrolytes, and nonideal interfacial conditions.\"\n  L4: \"The study is limited by its focus on a specific Pt(111) single-crystal surface and gas environment, leaving the generality of the phase and its direct catalytic performance under broader practical conditions only indirectly established.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L3",
+        "D2": "L4",
+        "D3": "L1",
+        "D4": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "materials",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "analysis",
+        "G3": "analysis",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0026",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior work that mainly recognized cross-market arbitrage as a price-stabilizing force, [text omitted]\"\n  D2: \"Compared with prior work that mainly computed the ISEW retrospectively from historical data, this pa [text omitted]\"\n  D3: \"Compared with prior SEMamba-based speech denoising, the paper adds speech-tailored frequency feature [text omitted]\"\n  D4: \"Compared with standard calibration work that evaluates forecasts pointwise or marginally, this paper [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The paper’s guarantees are benchmark-theoretic and focused on binary-outcome martingale calibration, so applicability may weaken for richer outcome spaces, model-based causal explanations, or settings where forecast paths violate the bounded-martingale idealization.\"\n  L2: \"The main limitation is that although the ISEW captures policy effects better than GDP, it still omits the full environmental costs of growth and therefore provides an incomplete sustainability assessment.\"\n  L3: \"A main limitation is that the abstract does not establish robustness boundaries or trade-offs across distortion types, model scales, or deployment constraints beyond reporting strong aggregate performance.\"\n  L4: \"Because the study relies on simulated artificial markets focused on a specific leveraged ETF–futures setting, its conclusions may not fully generalize to real-world market microstructure or other asset classes.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L4",
+        "D2": "L2",
+        "D3": "L3",
+        "D4": "L1"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "economics",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "analysis",
+        "G3": "method",
+        "G4": "theory"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0027",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior GaBP-based rigid body localization methods that required an accurate orientation [text omitted]\"\n  D2: \"Compared with prior wrapper-based FCM that trains with a differentiable proxy codec but deploys a st [text omitted]\"\n  D3: \"Compared with prior GSC methods that process whole images and require labeled data, this approach fo [text omitted]\"\n  D4: \"Compared with earlier recovery networks, it replaces generic end-to-end designs with a lightweight u [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The method still depends on approximation-based linearization and evaluation is presented numerically rather than with guarantees or broad real-world validation, so robustness outside the tested conditions is unclear.\"\n  L2: \"The approach still depends on learned priors and adaptation procedures, so its performance may remain sensitive to distribution shift and the assumptions of the modulo imaging model.\"\n  L3: \"The work appears limited to simulation-based image foreground classification with dependence on pre-trained models, leaving generalization to other tasks, channels, and real-world deployments unclear.\"\n  L4: \"The approach depends on wrapper-, architecture-, and task-specific offline-trained weights and is demonstrated within a wrapper-based FCM pipeline on HEVC, which may limit generality across changing models or deployment settings.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L1",
+        "D2": "L4",
+        "D3": "L3",
+        "D4": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "energy",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0028",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior model-free RL and FRL methods that either incur superlinear burn-in in S and A o [text omitted]\"\n  D2: \"Compared with prior work that often promotes neural methods for scientific modeling, this paper dire [text omitted]\"\n  D3: \"Compared with prior atomistic studies that explained mixed-salt effects in PNIPAM using favorable po [text omitted]\"\n  D4: \"Compared with classical HMM filtering, Online EM, and Sequential Monte Carlo, the paper shifts the o [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The paper evaluates only a narrow pair of representative methods on a small set of benchmark dynamical systems, limiting how broadly its conclusions can be generalized to all deep learning and statistical approaches.\"\n  L2: \"The approach assumes access to regime-specific predictive models and a fixed transition prior, so it does not address learning the full generative HMM structure or adapting transition dynamics online.\"\n  L3: \"Because the model is intentionally generic and qualitative, it does not establish quantitative agreement with specific polymers such as PNIPAM or directly resolve all chemistry-dependent interaction details underlying experimental LCST shifts.\"\n  L4: \"The results are restricted to parallel finite-horizon episodic MDPs and are presented as theoretical guarantees without evidence here of broader applicability or practical empirical validation beyond that setting.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L4",
+        "D2": "L1",
+        "D3": "L3",
+        "D4": "L2"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "statistics",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "theory",
+        "G2": "analysis",
+        "G3": "analysis",
+        "G4": "method"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0029",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior work such as Pallett et al. (2010) on female faces, this study extends the avera [text omitted]\"\n  D2: \"Compared with prior work that often treats the Warburg effect mainly as a growth-maximizing or cance [text omitted]\"\n  D3: \"Unlike prior reinforcement-learning studies of cooperation that assume all individuals observe the s [text omitted]\"\n  D4: \"Compared with earlier GRN reviews, it shifts focus toward the opportunities and challenges created b [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"Because comparisons were restricted to within-group manipulated averages to control confounds, the study cannot make clean direct cross-condition or broader real-world generalization claims.\"\n  L2: \"Because this is a conceptual review, it does not provide new experimental data or a validated quantitative model that decisively tests the proposed framework against competing explanations of the Warburg effect.\"\n  L3: \"The study appears limited to a simplified two-player Prisoner's Dilemma with Q-learning and stylized perception settings, which may restrict generalization to richer agents, games, and real human behavior.\"\n  L4: \"As a review, the paper does not introduce a new inference algorithm or benchmark dataset and is limited by the current incompleteness, heterogeneity, and validation challenges of available single-cell GRN methods.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L1",
+        "D2": "L2",
+        "D3": "L3",
+        "D4": "L4"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "biology",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "analysis",
+        "G2": "theory",
+        "G3": "analysis",
+        "G4": "analysis"
+      }
+    }
+  },
+  {
+    "instance_id": "C-05_delta_lim_match_0030",
+    "task_type": "C-05_delta_lim_match",
+    "prompt": "Each delta (improvement) addresses a specific limitation from its predecessor paper. Match each delta to the limitation it addresses.\n\nDeltas (truncated):\n  D1: \"Compared with prior instruction-tuned NER work in general domains, this paper transfers the paradigm [text omitted]\"\n  D2: \"Compared with prior work that mainly used large language models directly for zero-shot or few-shot N [text omitted]\"\n  D3: \"Unlike prior EMI field prediction methods that require phase-resolved measurements, restrictive assu [text omitted]\"\n  D4: \"Compared with prior code models focused on completion or short synthesis, AlphaCode targets end-to-e [text omitted]\"\n\nLimitations (shuffled):\n  L1: \"The method depends on the quality and consistency of teacher-generated annotations, so errors or normalization mismatches in the LLM outputs can be inherited by the student and constrain performance.\"\n  L2: \"The approach depends on predetermined source configurations and supervised training data, which may limit generalization when source layouts or operating conditions differ substantially from those seen during training.\"\n  L3: \"The approach is computationally expensive because it relies on massive pretraining and inference-time generation of millions of candidate programs with imperfect correctness guarantees beyond available tests.\"\n  L4: \"Because the approach relies on generated structured outputs rather than constrained token-level decoding, it leaves unresolved how reliably the model preserves exact span boundaries and output validity in dense biomedical text.\"\nAnswer with exactly one line per mapping:\nD1 = [L1|L2|L3|L4]\nD2 = [L1|L2|L3|L4]\nD3 = [L1|L2|L3|L4]\nD4 = [L1|L2|L3|L4]",
+    "choices": {},
+    "gold_answer": {
+      "mapping": {
+        "D1": "L4",
+        "D2": "L1",
+        "D3": "L2",
+        "D4": "L3"
+      }
+    },
+    "metadata": {
+      "baseline": "0.0067%",
+      "domain": "information_science",
+      "capability": "Inheritance Tracing",
+      "original_task_type": "L0-5_claim_evidence",
+      "display_title": "Delta-Limitation Match"
+    },
+    "split": "test",
+    "response_format": "multi_slot",
+    "core_split": "calibrated_core",
+    "capability_axis": "pairwise_inheritance",
+    "diagnostic_gold": {
+      "multi_contrib_types": {
+        "G1": "method",
+        "G2": "method",
+        "G3": "method",
+        "G4": "system"
+      }
+    }
+  }
+]

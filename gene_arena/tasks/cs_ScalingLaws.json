@@ -1,0 +1,225 @@
+{
+  "trace_id": "cs_ScalingLaws",
+  "domain": "cs",
+  "direction": "ScalingLaws",
+  "subfield": "Large Language Models / Scaling Theory",
+  "frontier_justification": "Test-time compute scaling (o1, DeepSeek-R1, s1) and the theory of when training-time vs inference-time scaling is optimal is the hottest open question in LLM research in 2025-2026. The lineage from Kaplan to s1 defines the conceptual frontier.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "Scaling Laws for Neural Language Models",
+      "authors": [
+        "Jared Kaplan",
+        "Sam McCandlish",
+        "Tom Henighan",
+        "Tom B. Brown",
+        "Benjamin Chess",
+        "Rewon Child",
+        "Scott Gray",
+        "Alec Radford",
+        "Jeffrey Wu",
+        "Dario Amodei"
+      ],
+      "year": 2020,
+      "venue": "arXiv 2020",
+      "arxiv_id": "2001.08361",
+      "paper_type": "research",
+      "key_contribution": "Power-law scaling: LLM loss decreases as power law in compute C, parameters N, and data D; optimal allocation: scale N faster than D.",
+      "idea_genome": {
+        "problem_genome": "No principled theory for how to allocate compute budget between model size, dataset size, and training time.",
+        "mechanism_genome": "Empirically fit power laws L(N,D) = (N_c/N)^α_N + (D_c/D)^α_D + L_∞ across 5 orders of magnitude; compute-optimal frontier.",
+        "observation_genome": "Loss ∝ C^{-0.05}; optimal N ∝ C^{0.73}; optimal D ∝ C^{0.27}; bigger models are far more sample-efficient.",
+        "limitation_genome": "Recommends under-training large models (too little data); data allocation prescription later shown suboptimal by Chinchilla."
+      }
+    },
+    {
+      "title": "Training Compute-Optimal Large Language Models",
+      "authors": [
+        "Jordan Hoffmann",
+        "Sebastian Borgeaud",
+        "Arthur Mensch",
+        "Elena Buchatskaya",
+        "Trevor Cai",
+        "Eliza Rutherford",
+        "Diego de las Casas",
+        "Lisa Anne Hendrycks",
+        "Johannes Welbl",
+        "Aidan Clark",
+        "et al."
+      ],
+      "year": 2022,
+      "venue": "NeurIPS 2022",
+      "arxiv_id": "2203.15556",
+      "paper_type": "research",
+      "key_contribution": "Chinchilla: corrects Kaplan — optimal scaling requires equal scaling of N and D; Chinchilla 70B (trained on 1.4T tokens) outperforms Gopher 280B.",
+      "idea_genome": {
+        "problem_genome": "Kaplan's prescription leads to over-parameterized, under-trained models (GPT-3, Gopher); data is as important as model size.",
+        "mechanism_genome": "Three approaches to compute-optimal frontier: fix C vary N/D, IsoFLOP analysis, parametric loss modeling; fit L(N,D) = A/N^α + B/D^β.",
+        "observation_genome": "Optimal: N_opt ∝ C^{0.5} and D_opt ∝ C^{0.5}; Chinchilla 70B on 1.4T tokens beats Gopher 280B across most benchmarks.",
+        "limitation_genome": "Only predicts training-time compute optimum; does not account for inference cost; ignores downstream task performance (only perplexity)."
+      }
+    },
+    {
+      "title": "Scaling Laws for Reward Model Overoptimization",
+      "authors": [
+        "Leo Gao",
+        "John Schulman",
+        "Jacob Hilton"
+      ],
+      "year": 2023,
+      "venue": "ICML 2023",
+      "arxiv_id": "2210.10760",
+      "paper_type": "research",
+      "key_contribution": "Reward model overoptimization follows predictable scaling laws: gold RM score peaks then degrades as proxy RM score increases; models the reward hacking dynamics.",
+      "idea_genome": {
+        "problem_genome": "RLHF reward models are imperfect proxies; optimizing too hard against them degrades true quality (Goodhart's law); no theory for when to stop.",
+        "mechanism_genome": "Empirically measure gold vs proxy RM scores as function of KL divergence from SFT; fit functional form showing peak and degradation.",
+        "observation_genome": "Gold RM score peaks at KL ∼ 5-10 nats; larger policy models overoptimize more slowly; larger reward models are more robust.",
+        "limitation_genome": "Only covers single-round RLHF; doesn't address multi-turn dialogue; doesn't extend to test-time compute scaling."
+      }
+    },
+    {
+      "title": "Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters",
+      "authors": [
+        "Charlie Snell",
+        "Jaehoon Lee",
+        "Kelvin Xu",
+        "Aviral Kumar"
+      ],
+      "year": 2024,
+      "venue": "ICLR 2025 (Oral)",
+      "arxiv_id": "2408.03314",
+      "paper_type": "research",
+      "key_contribution": "Test-time compute is most efficiently spent on harder problems; beam search + process reward models outperform sequential revision; a compute-optimal inference policy exists.",
+      "idea_genome": {
+        "problem_genome": "How to optimally allocate additional inference compute: sequential refinement vs beam search vs sampling? Which strategy is compute-optimal?",
+        "mechanism_genome": "Theoretical analysis + empirical comparison of: (1) sequential revision, (2) best-of-N sampling, (3) beam search with PRM; compute-optimal allocation per difficulty level.",
+        "observation_genome": "Compute-optimal test-time scaling matches or exceeds 14× more training compute; harder problems benefit more from test-time compute.",
+        "limitation_genome": "Requires PRM for beam search; PRM training is expensive; theory is for math domains; unclear generalization to open-ended tasks."
+      }
+    },
+    {
+      "title": "s1: Simple Test-Time Scaling",
+      "authors": [
+        "Niklas Muennighoff",
+        "Zitong Yang",
+        "Weijia Shi",
+        "Xiang Lisa Li",
+        "Li Fei-Fei",
+        "Hannaneh Hajishirzi",
+        "Luke Zettlemoyer",
+        "Percy Liang",
+        "Emmanuel Candès",
+        "Tatsunori Hashimoto"
+      ],
+      "year": 2025,
+      "venue": "arXiv 2025",
+      "arxiv_id": "2501.19393",
+      "paper_type": "research",
+      "key_contribution": "s1: 1K curated high-quality problems + budget forcing (append 'Wait' tokens) achieves competitive test-time scaling with minimal compute; demonstrates data quality > quantity.",
+      "idea_genome": {
+        "problem_genome": "Test-time scaling requires expensive RL training (o1, DeepSeek-R1) or large PRM supervision; can simpler methods achieve similar scaling?",
+        "mechanism_genome": "Curate 1K diverse, high-quality reasoning problems; fine-tune Qwen2.5-32B; budget forcing: append 'Wait' to force extended thinking; test-time compute scales with think length.",
+        "observation_genome": "s1-32B achieves 56.7% on AIME 2024 with budget forcing; competitive with o1-mini; demonstrates that data quality dominates for test-time scaling.",
+        "limitation_genome": "Budget forcing is brittle; model may repeat itself; limited to math/reasoning domains; 1K problems may not generalize broadly."
+      }
+    },
+    {
+      "title": "Test-Time Scaling Makes Overtraining Compute-Optimal",
+      "authors": [
+        "Nicholas Roberts",
+        "Sungjun Cho",
+        "Zhiqi Gao",
+        "Tzu-Heng Huang",
+        "Albert Wu",
+        "Gabriel Orlanski",
+        "Avi Trost",
+        "Kelly Buchanan",
+        "Aws Albarghouthi",
+        "Frederic Sala"
+      ],
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "arxiv_id": "2604.01411",
+      "paper_type": "research",
+      "key_contribution": "Train-to-Test (T²) scaling laws jointly optimize model size, training tokens, and inference samples under fixed end-to-end budgets; proves that accounting for inference cost shifts optimal pretraining toward heavy overtraining across eight downstream tasks.",
+      "idea_genome": {
+        "problem_genome": "s1 and Chinchilla optimize training compute in isolation from inference cost; no unified theory jointly allocating budget across pretraining, data, and test-time compute.",
+        "mechanism_genome": "T² scaling laws: empirically fit joint power laws across model size, training tokens, and inference samples; derive compute-optimal allocation as a function of total training+inference budget; validate on eight tasks.",
+        "observation_genome": "Accounting for inference cost shifts compute-optimal allocation toward heavy overtraining — small models trained on more data are cheaper to serve while achieving same performance after test-time compute; predictions hold after post-training.",
+        "limitation_genome": "T² scaling laws are fit for a fixed task; different tasks have radically different inference compute requirements; no mechanism to dynamically route problems to task-optimally pretrained models."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "Chinchilla corrects Kaplan's compute-optimal prescription; same power-law framework, different allocation ratio recommendation; seminal mutation that changed LLM training practice."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "Scaling law framework radiates from pretraining to RLHF alignment: models reward overoptimization dynamics with the same empirical power-law methodology."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "Shifts scaling paradigm from training-time compute to test-time compute; fundamentally new dimension of the scaling landscape, orthogonal to Chinchilla's training allocation."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "s1 simplifies test-time scaling from complex beam search + PRM to simple budget forcing + data curation; same test-time scaling insight, minimal implementation."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Hybridization",
+      "evolution_focus": "T² scaling laws hybridize Chinchilla's pretraining scaling framework with the test-time compute scaling dimension; first unified theory jointly optimizing training and inference compute allocation."
+    }
+  ],
+  "open_question": "T² scaling laws optimize the pretraining-inference tradeoff for a fixed task, but different tasks have radically different inference compute requirements. What mechanism would enable task-adaptive T² scaling — dynamically routing problems to models optimally pretrained for the expected inference compute budget of that task type?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in Large Language Models / Scaling Theory."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 6 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2026,
+  "dynamics_distribution": {
+    "Mutation": 2,
+    "Adaptive Radiation": 1,
+    "Speciation": 1,
+    "Hybridization": 1
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "Test-Time Scaling Makes Overtraining Compute-Optimal",
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "identifier": "2604.01411",
+      "unresolved_gap": "T² scaling laws are fit for a fixed task; different tasks have radically different inference compute requirements; no mechanism to dynamically route problems to task-optimally pretrained models.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a limitation that remains unresolved at the endpoint of this lineage."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: active arena trace has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "trace_id": "cs_RLAlignment",
+  "domain": "cs",
+  "direction": "RLAlignment",
+  "subfield": "Reinforcement Learning / LLM Alignment",
+  "frontier_justification": "RL-based LLM alignment is the dominant paradigm for producing capable, safe AI systems in 2025-2026. GRPO/DAPO variants are actively iterating, with open questions around reward hacking, value alignment at scale, and constitutional AI.",
+  "verified": true,
+  "papers": [
+    {
+      "title": "Proximal Policy Optimization Algorithms",
+      "authors": [
+        "John Schulman",
+        "Filip Wolski",
+        "Prafulla Dhariwal",
+        "Alec Radford",
+        "Oleg Klimov"
+      ],
+      "year": 2017,
+      "venue": "arXiv 2017",
+      "arxiv_id": "1707.06347",
+      "paper_type": "research",
+      "key_contribution": "PPO: clip-based policy gradient that maintains stable updates within a trust region without second-order optimization.",
+      "idea_genome": {
+        "problem_genome": "Policy gradient methods are unstable; TRPO is too computationally expensive for large-scale RL.",
+        "mechanism_genome": "Clipped surrogate objective: clip(r_t, 1-ε, 1+ε) bounds policy update size; simple first-order optimization.",
+        "observation_genome": "PPO outperforms TRPO and A3C on continuous control benchmarks; widely adopted as default RL algorithm.",
+        "limitation_genome": "Requires a well-shaped scalar reward signal; reward must be human-designed; does not scale naturally to language generation."
+      }
+    },
+    {
+      "title": "Learning to summarize from human feedback",
+      "authors": [
+        "Nisan Stiennon",
+        "Long Ouyang",
+        "Jeff Wu",
+        "Daniel M. Ziegler",
+        "Ryan Lowe",
+        "Chelsea Voss",
+        "Alec Radford",
+        "Dario Amodei",
+        "Paul F. Christiano"
+      ],
+      "year": 2020,
+      "venue": "NeurIPS 2020",
+      "arxiv_id": "2009.01325",
+      "paper_type": "research",
+      "key_contribution": "First demonstration that RLHF (PPO + human preference reward model) substantially improves LLM output quality on summarization.",
+      "idea_genome": {
+        "problem_genome": "Language model outputs optimized for likelihood diverge from human quality judgments; no objective reward function for text quality.",
+        "mechanism_genome": "Collect pairwise human preferences on model outputs; train reward model from preferences; fine-tune LM with PPO against reward model.",
+        "observation_genome": "RLHF-trained summarization model preferred 7:3 over supervised baseline by humans; reward model generalizes across domains.",
+        "limitation_genome": "Human annotation expensive; reward model can be hacked (overoptimization); reward model and LM may diverge at scale."
+      }
+    },
+    {
+      "title": "Training language models to follow instructions with human feedback",
+      "authors": [
+        "Long Ouyang",
+        "Jeff Wu",
+        "Xu Jiang",
+        "Diogo Almeida",
+        "Carroll L. Wainwright",
+        "Pamela Mishkin",
+        "Chong Zhang",
+        "Sandhini Agarwal",
+        "Katarina Slama",
+        "Alex Ray",
+        "et al."
+      ],
+      "year": 2022,
+      "venue": "NeurIPS 2022",
+      "arxiv_id": "2203.02155",
+      "paper_type": "research",
+      "key_contribution": "InstructGPT: scales RLHF to instruction following with 1.3B-175B parameter GPT-3 models; defines the RLHF recipe for chat LLMs.",
+      "idea_genome": {
+        "problem_genome": "GPT-3 follows literal prompts but not user intent; misaligned outputs: toxic, hallucinated, or unhelpful.",
+        "mechanism_genome": "SFT on demonstrator data → reward model from preference data → PPO fine-tuning against reward model with KL penalty.",
+        "observation_genome": "InstructGPT 1.3B preferred over GPT-3 175B by human evaluators 85% of time; reduces toxicity and hallucinations.",
+        "limitation_genome": "Requires expensive human labeler workforce; reward model overoptimization at high KL; reward model captures labeler biases."
+      }
+    },
+    {
+      "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+      "authors": [
+        "Rafael Rafailov",
+        "Archit Sharma",
+        "Eric Mitchell",
+        "Stefano Ermon",
+        "Christopher D. Manning",
+        "Chelsea Finn"
+      ],
+      "year": 2023,
+      "venue": "NeurIPS 2023",
+      "arxiv_id": "2305.18290",
+      "paper_type": "research",
+      "key_contribution": "DPO: eliminates the reward model and PPO RL loop by directly optimizing the LLM on preference data via a reparameterized loss.",
+      "idea_genome": {
+        "problem_genome": "RLHF requires a separate reward model and unstable PPO training; computational overhead and reward hacking.",
+        "mechanism_genome": "Derive closed-form objective equivalent to RLHF optimum; optimize LM directly on (chosen, rejected) pairs via binary cross-entropy.",
+        "observation_genome": "DPO matches or exceeds PPO-based RLHF on summarization, dialogue, and sentiment tasks; 10x simpler implementation.",
+        "limitation_genome": "DPO does not generate on-policy samples; distribution shift from reference model; lacks reward signal for exploration."
+      }
+    },
+    {
+      "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+      "authors": [
+        "Qiying Yu",
+        "Zheng Zhang",
+        "Ruofei Zhu",
+        "Yufeng Yuan",
+        "Xiaochen Zuo",
+        "Yu Yao",
+        "Hao Liu",
+        "Weiran Xu",
+        "Weiran Xu",
+        "et al."
+      ],
+      "year": 2025,
+      "venue": "arXiv 2025",
+      "arxiv_id": "2503.14476",
+      "paper_type": "research",
+      "key_contribution": "DAPO: Decoupled Clip and Dynamic sAmPling policy Optimization — four algorithmic improvements over GRPO that stabilize RL training for LLM reasoning at scale.",
+      "idea_genome": {
+        "problem_genome": "GRPO training is unstable at scale: entropy collapse, token-level credit assignment issues, and training instability.",
+        "mechanism_genome": "Clip-Higher (asymmetric clipping), Dynamic Sampling (filter zero-advantage samples), Token-level gradient, Overlong reward shaping.",
+        "observation_genome": "DAPO achieves 50 points on AIME 2024 with 32B model; stable training curves; open-source full recipe.",
+        "limitation_genome": "Still requires verifiable reward signal; open-domain text generation rewards remain unsolved; compute-intensive RL training."
+      }
+    },
+    {
+      "title": "Prune as You Generate: Online Rollout Pruning for Faster and Better RLVR",
+      "authors": [
+        "Haobo Xu",
+        "Sirui Chen",
+        "Ruizhong Qiu",
+        "Yuchen Yan",
+        "Chen Luo",
+        "Monica Cheng",
+        "Jingrui He",
+        "Hanghang Tong"
+      ],
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "arxiv_id": "2603.24840",
+      "paper_type": "research",
+      "key_contribution": "ARRoL: online rollout pruning during RLVR training eliminates low-signal rollouts mid-generation; achieves +2.3-2.99% accuracy gains and 1.7× training speedup over DAPO/GRPO.",
+      "idea_genome": {
+        "problem_genome": "RLVR training wastes compute on rollouts that become nearly all-correct or all-incorrect, producing weak learning signals due to low variance within groups.",
+        "mechanism_genome": "Lightweight quality head trained on-the-fly predicts partial rollout success; prunes low-signal rollouts mid-generation while steering surviving rollouts to be correctness-balanced.",
+        "observation_genome": "ARRoL achieves +2.30 to +2.99 percentage point accuracy improvements and 1.7× training speedup across 1B-8B models; additional test-time scaling gains of +8.33 percentage points.",
+        "limitation_genome": "Pruning heuristic is fixed and does not adapt to problem difficulty; hard problems requiring broad exploration may be over-pruned; does not model problem-level compute allocation."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_idx": 0,
+      "to_idx": 1,
+      "taxonomy_type": "Adaptive Radiation",
+      "evolution_focus": "PPO algorithm applied to the NLP/human feedback domain; same RL core mechanism, new application niche of language generation quality."
+    },
+    {
+      "from_idx": 1,
+      "to_idx": 2,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "Scales RLHF recipe to instruction following at 175B scale; improves reward model and SFT data quality; same RLHF paradigm."
+    },
+    {
+      "from_idx": 2,
+      "to_idx": 3,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "Eliminates reward model and RL loop entirely via reparameterization; new optimization paradigm that achieves RLHF-equivalent results without PPO."
+    },
+    {
+      "from_idx": 3,
+      "to_idx": 4,
+      "taxonomy_type": "Speciation",
+      "evolution_focus": "DAPO returns to on-policy RL (GRPO lineage), fundamentally different from DPO's offline preference optimization approach; this is a paradigm shift — DPO eliminates RL entirely, while DAPO re-embraces online RL with four algorithmic innovations for stability at scale."
+    },
+    {
+      "from_idx": 4,
+      "to_idx": 5,
+      "taxonomy_type": "Mutation",
+      "evolution_focus": "ARRoL adds online rollout pruning during RLVR training to DAPO's on-policy RL framework; same RLVR paradigm with dynamic sample selection to eliminate low-signal rollouts mid-generation."
+    }
+  ],
+  "open_question": "ARRoL prunes low-signal rollouts but uses a fixed pruning heuristic. What mechanism would enable adaptive, problem-aware rollout allocation — dynamically investing more compute on hard problems where exploration diversity is critical while preserving unbiased learning signals, verifier reliability, and bounded training cost?",
+  "genesis_settings": {
+    "question": {
+      "name": "Question",
+      "description": "Present only the domain/subfield and the curated May-2026 research question; ask the model to propose a next-step research direction in Reinforcement Learning / LLM Alignment."
+    },
+    "library": {
+      "name": "Library",
+      "description": "Present the curated research frontier plus 6 trace papers in random order with paper titles and brief abstracts, but without explicit lineage order, genome fields, or dynamics labels; ask the model to propose the next research direction."
+    },
+    "lineage": {
+      "name": "Lineage",
+      "description": "Present the curated research frontier plus the ordered trace with genome metadata, GenomeDiff-style change evidence, and parent-child relationships; ask the model to predict the next evolutionary step without naming predefined category labels."
+    }
+  },
+  "frontier_year": 2026,
+  "dynamics_distribution": {
+    "Adaptive Radiation": 1,
+    "Mutation": 2,
+    "Speciation": 2
+  },
+  "frontier_evidence": [
+    {
+      "role": "latest_lineage_endpoint",
+      "title": "Prune as You Generate: Online Rollout Pruning for Faster and Better RLVR",
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "identifier": "2603.24840",
+      "unresolved_gap": "Pruning heuristic is fixed and does not adapt to problem difficulty; hard problems requiring broad exploration may be over-pruned; does not model problem-level compute allocation.",
+      "why_frontier": "Used as the May 2026 frontier anchor: the arena question targets a limitation that remains unresolved at the endpoint of this lineage."
+    }
+  ],
+  "frontier_status": {
+    "curated_as_of": "2026-05-05",
+    "status": "open_research_frontier",
+    "manual_review": "Re-audited on 2026-05-05 for appendix release: active arena trace has a 2025/2026 frontier endpoint, a non-solved open research question, valid forward lineage edges, and generation settings aligned with post-hoc dynamics evaluation.",
+    "prompt_role": "The same research question is shown in Question, Library, and Lineage settings; only the supporting literature/lineage context changes."
+  }
+}
